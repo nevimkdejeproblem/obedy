@@ -1,0 +1,31 @@
+# ============================================================
+#  PREFERENCE K OBĚDŮM
+#  Upravíš tady na GitHubu: ikonka tužky ✏️ vpravo nahoře → změnit → "Commit changes".
+#  Za 1–2 minuty se to projeví na stránce u všech.
+#
+#  Formát:
+#    Jméno:
+#      nejí: věc, věc, věc        ← tohle se ztlumí
+#      chce: věc, věc             ← tohle se zvýrazní
+#      max cena: 200              ← dražší jídla jdou dolů
+#      poznámka: cokoliv
+#
+#  Stránka rozumí těmto skupinám:
+#    smažené, maso, ryba, bezmasé, sladké, těžké přílohy, smetanové, polévka,
+#    bílkoviny (např. "chce: hodně bílkovin"), vegetarián
+#  Cokoliv jiného (např. "houby", "knedlík", "rajská") hledá přímo v názvu jídla.
+#  Řádky začínající # se ignorují.
+# ============================================================
+
+Klčo:
+  nejí: smažené, hranolky, krokety, sladké
+  chce: maso, hodně masa, hodně bílkovin
+  poznámka: Jí zdravě – jde o makra, ne o kalorie. Salát ≠ automaticky zdravé.
+
+Ing. Bazuki:
+  nejí:
+  chce:
+
+Na vždycky blázen:
+  nejí:
+  chce:

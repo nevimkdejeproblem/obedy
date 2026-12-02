@@ -1,0 +1,65 @@
+name: Obědy – stáhnout menu a zveřejnit
+
+on:
+  schedule:
+    # časy jsou v UTC: 8:00 a 9:15 UTC = 9:00 a 10:15 v zimě (10:00 a 11:15 v létě), po–pá
+    - cron: "0 8 * * 1-5"
+    - cron: "15 9 * * 1-5"
+  workflow_dispatch:        # tlačítko "Run workflow" = ruční načtení
+  push:
+    branches: [main]
+    paths: ["preference.txt", "web/**", "scraper/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: obedy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+
+      - name: Nainstalovat knihovny
+        run: |
+          pip install -r scraper/requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Stáhnout menu
+        run: python scraper/scrape.py
+
+      - name: Uložit menu do repozitáře
+        run: |
+          git config user.name "obedy-bot"
+          git config user.email "obedy-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Menu $(date +'%Y-%m-%d %H:%M')"
+          git push || echo "push se nepovedl, nevadí"
+
+      - name: Sestavit stránku
+        run: |
+          mkdir -p site
+          cp web/* site/
+          cp data/menu.json preference.txt site/
+          echo "{\"editUrl\": \"https://github.com/${{ github.repository }}/edit/${{ github.ref_name }}/preference.txt\"}" > site/config.json
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
