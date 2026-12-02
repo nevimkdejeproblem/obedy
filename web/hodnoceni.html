@@ -30,6 +30,10 @@ input[type=text],textarea{font:inherit;padding:9px 12px;border:1px solid var(--l
 .alerg label{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:9px 10px;cursor:pointer;font-size:15px}
 .alerg input{width:18px;height:18px}
 .alerg label:has(input:checked){border-color:var(--ink);background:#fbe7e3}
+#kocka{width:112px;height:104px;flex:none}
+#kocka svg{width:100%;height:100%;display:block;transition:transform .18s}
+#kocka.hop svg{transform:translateY(-6px) scale(1.05)}
+.hlava{display:flex;gap:12px;align-items:center;margin-top:10px}
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;display:none}
 </style></head><body>
 <main>
@@ -81,7 +85,38 @@ const SUROVINY=[
 const VOLBY=[["chce","😍 Miluju"],["spíš ano","🙂 Spíš ano"],["","😐 Je mi to jedno"],["spíš ne","😕 Spíš ne"],["nejí","🙅 Nejím"],["NEEXISTUJE","💀 NEEXISTUJE"]];
 const ALERGENY=[["lepek","Lepek",1],["laktóza","Laktóza / mléko",7],["vejce","Vejce",3],["ryby","Ryby",4],["korýši","Korýši a měkkýši",2],["arašídy","Arašídy",5],["ořechy","Ořechy",8],["sója","Sója",6],["celer","Celer",9],["hořčice","Hořčice",10],["sezam","Sezam",11],["siřičitany","Siřičitany",12],["vlčí bob","Vlčí bob",13]];
 
-let JMENA=[], kdo=null, st=null, krok=0;
+
+/* ---------- kočička ---------- */
+function kocka(m){ // m: null (zvědavá), "chce","spíš ano","","spíš ne","nejí","NEEXISTUJE"
+  const fuj=m==="NEEXISTUJE", ne=m==="nejí"||fuj;
+  const srst=fuj?"#b9d39a":"#f5b865", tmava=fuj?"#6f8f4e":"#d98a35", obrys="#3b2a1a";
+  const usi=ne?`<path d="M22 46 L10 30 L38 36 Z" fill="${srst}" stroke="${obrys}" stroke-width="2.5" stroke-linejoin="round"/><path d="M98 46 L110 30 L82 36 Z" fill="${srst}" stroke="${obrys}" stroke-width="2.5" stroke-linejoin="round"/>`
+     :`<path d="M26 44 L24 10 L50 30 Z" fill="${srst}" stroke="${obrys}" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 36 L29 19 L43 30 Z" fill="#f7a5a5"/>
+       <path d="M94 44 L96 10 L70 30 Z" fill="${srst}" stroke="${obrys}" stroke-width="2.5" stroke-linejoin="round"/><path d="M90 36 L91 19 L77 30 Z" fill="#f7a5a5"/>`;
+  const srd=(x,y)=>`<path d="M${x} ${y+5} C${x-9} ${y-2} ${x-6} ${y-10} ${x} ${y-4} C${x+6} ${y-10} ${x+9} ${y-2} ${x} ${y+5} Z" fill="#e8455b"/>`;
+  let oci, pusa, navic="", cervenani=0.35;
+  if(m==="chce"){ oci=srd(42,58)+srd(78,58); pusa=`<path d="M50 70 Q60 86 70 70 Z" fill="#7a2e2e" stroke="${obrys}" stroke-width="2" stroke-linejoin="round"/><path d="M55 76 Q60 82 65 76 Z" fill="#f28b8b"/>`; cervenani=0.8; navic=srd(104,22)+srd(14,26);}
+  else if(m==="spíš ano"){ oci=`<path d="M35 60 Q42 52 49 60" fill="none" stroke="${obrys}" stroke-width="3" stroke-linecap="round"/><path d="M71 60 Q78 52 85 60" fill="none" stroke="${obrys}" stroke-width="3" stroke-linecap="round"/>`; pusa=`<path d="M50 70 Q55 77 60 71 Q65 77 70 70" fill="none" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/>`; cervenani=0.55;}
+  else if(m===""){ oci=`<path d="M35 58 H49" stroke="${obrys}" stroke-width="3" stroke-linecap="round"/><path d="M71 58 H85" stroke="${obrys}" stroke-width="3" stroke-linecap="round"/><circle cx="42" cy="61" r="3" fill="${obrys}"/><circle cx="78" cy="61" r="3" fill="${obrys}"/>`; pusa=`<path d="M53 73 H67" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/>`; cervenani=0.15;}
+  else if(m==="spíš ne"){ oci=`<circle cx="45" cy="60" r="5" fill="${obrys}"/><circle cx="81" cy="60" r="5" fill="${obrys}"/><path d="M34 50 L50 53" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/><path d="M86 50 L70 53" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/>`; pusa=`<path d="M51 75 Q55 71 60 74 Q65 77 69 72" fill="none" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/>`; cervenani=0.1;}
+  else if(m==="nejí"){ oci=`<path d="M36 54 L47 59 L36 64" fill="none" stroke="${obrys}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 54 L73 59 L84 64" fill="none" stroke="${obrys}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`; pusa=`<path d="M51 72 Q60 70 69 72" fill="none" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/><path d="M56 72 Q56 82 61 82 Q66 82 65 72 Z" fill="#f28b8b" stroke="${obrys}" stroke-width="2"/>`; cervenani=0;}
+  else if(fuj){ const x=(cx)=>`<path d="M${cx-6} ${54} L${cx+6} ${66} M${cx+6} ${54} L${cx-6} ${66}" stroke="${obrys}" stroke-width="3" stroke-linecap="round"/>`; oci=x(42)+x(78); pusa=`<path d="M49 76 Q53 70 57 76 Q61 82 65 76 Q69 70 72 76" fill="none" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/>`; cervenani=0; navic=`<path d="M100 36 Q104 44 100 48 Q96 44 100 36 Z" fill="#7cc7e8" stroke="#3b6d86" stroke-width="1.2"/>`;}
+  else { oci=`<circle cx="42" cy="59" r="6.5" fill="${obrys}"/><circle cx="78" cy="59" r="6.5" fill="${obrys}"/><circle cx="44.5" cy="56.5" r="2.2" fill="#fff"/><circle cx="80.5" cy="56.5" r="2.2" fill="#fff"/>`; pusa=`<path d="M52 71 Q56 76 60 71 Q64 76 68 71" fill="none" stroke="${obrys}" stroke-width="2.5" stroke-linecap="round"/>`;}
+  return `<svg viewBox="0 0 120 108" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+   ${usi}
+   <ellipse cx="60" cy="64" rx="44" ry="37" fill="${srst}" stroke="${obrys}" stroke-width="2.5"/>
+   <path d="M52 30 Q54 38 52 44 M60 28 V42 M68 30 Q66 38 68 44" stroke="${tmava}" stroke-width="3" stroke-linecap="round" fill="none"/>
+   <ellipse cx="32" cy="72" rx="7" ry="4.5" fill="#f28b8b" opacity="${cervenani}"/><ellipse cx="88" cy="72" rx="7" ry="4.5" fill="#f28b8b" opacity="${cervenani}"/>
+   ${oci}
+   <path d="M56 66 L64 66 L60 70 Z" fill="#e87a8a" stroke="${obrys}" stroke-width="1.5" stroke-linejoin="round"/>
+   ${pusa}
+   <path d="M20 66 L36 68 M20 74 L36 73 M100 66 L84 68 M100 74 L84 73" stroke="${obrys}" stroke-width="1.6" stroke-linecap="round"/>
+   ${navic}</svg>`;
+}
+let kockaT=null;
+function kockaNastav(m,hop){const e=$("#kocka"); if(!e) return; e.innerHTML=kocka(m); if(hop){e.classList.remove("hop");void e.offsetWidth;e.classList.add("hop");clearTimeout(kockaT);kockaT=setTimeout(()=>e.classList.remove("hop"),180)}}
+
+let JMENA=[], kdo=null, st=null, krok=0, ceka=false;
 const K=()=>"obedy_suroviny_"+kdo, uloz=()=>store.set(K(),st);
 const POCET=SUROVINY.length; // kroky: 0..POCET-1 suroviny, POCET alergie, POCET+1 poznámka, POCET+2 výsledek
 
@@ -109,14 +144,22 @@ function spolecne(){ const b=$("#jinyclovek"); if(b) b.onclick=obrazovkaJmeno; c
 function surovina(){
   const s=SUROVINY[krok], cur=st.v[s.n], pz=st.pozn[s.n]||"";
   $("#app").innerHTML=hlavicka()+`
-   <div class="nazev">${esc(s.n)}</div><div class="hint">${esc(s.h)}</div>
+   <div class="hlava"><div id="kocka"></div><div><div class="nazev" style="margin-top:0">${esc(s.n)}</div><div class="hint">${esc(s.h)}</div></div></div>
    <div class="volby">${VOLBY.map(([v,l],i)=>`<button class="v${i} ${cur===v?"on":""}" data-i="${i}">${l}</button>`).join("")}</div>
    <div style="margin-top:12px">${pz?"":`<button class="btn small" id="pzbtn">📝 Přidat poznámku</button>`}
      <div id="pzbox" style="${pz?"":"display:none"}"><input type="text" id="pz" maxlength="140" placeholder="např. jen čerstvý mi vadí, sušený ok" value="${esc(pz)}"></div></div>
    <div class="row" style="margin-top:14px">${krok?`<button class="btn" id="zpet">← Zpět</button>`:""}<div class="sp"></div>${cur!==undefined?`<button class="btn" id="dal">Dál →</button>`:""}</div>
    <p class="mut" style="font-size:12px;margin-bottom:0">Na počítači: klávesy 1–6.</p>`;
   const ulozPz=()=>{const v=($("#pz")?.value||"").trim(); if(v) st.pozn[s.n]=v; else delete st.pozn[s.n];};
-  $("#app").querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{ulozPz();st.v[s.n]=VOLBY[+b.dataset.i][0];uloz();krok++;ukaz()});
+  kockaNastav(cur===undefined?null:cur);
+  $("#app").querySelectorAll("[data-i]").forEach(b=>{
+    const m=VOLBY[+b.dataset.i][0];
+    b.onmouseenter=()=>{if(!ceka)kockaNastav(m)};
+    b.onmouseleave=()=>{if(!ceka)kockaNastav(st.v[s.n]===undefined?null:st.v[s.n])};
+    b.onclick=()=>{if(ceka)return; ceka=true; ulozPz();st.v[s.n]=m;uloz();
+      $("#app").querySelectorAll("[data-i]").forEach(x=>x.classList.toggle("on",x===b));
+      kockaNastav(m,true); setTimeout(()=>{ceka=false;krok++;ukaz()},550)};
+  });
   const pb=$("#pzbtn"); if(pb) pb.onclick=()=>{$("#pzbox").style.display="";pb.remove();$("#pz").focus()};
   $("#pz").oninput=()=>{ulozPz();uloz()};
   const d=$("#dal"); if(d) d.onclick=()=>{ulozPz();uloz();krok++;ukaz()};
@@ -161,11 +204,12 @@ function sestav(){
 function vysledek(){
   const text=sestav(), nevyplneno=SUROVINY.filter(s=>!(s.n in st.v)).length;
   $("#app").innerHTML=hlavicka()+`
-   <div class="nazev" style="font-size:24px">Hotovo, díky! 🎉</div>
+   <div class="hlava"><div id="kocka"></div><div class="nazev" style="font-size:24px;margin-top:0">Hotovo, díky! 🎉</div></div>
    <p class="mut">${nevyplneno?`(${nevyplneno} surovin jsi přeskočil – nevadí.) `:""}Tohle zkopíruj a pošli. Když chceš, můžeš to tu ještě přepsat.</p>
    <textarea id="vystup" rows="10" style="font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fbfaf7">${esc(text)}</textarea>
    <div class="row" style="margin-top:10px"><button class="btn pri" id="kopir">📋 Zkopírovat</button>${navigator.share?`<button class="btn" id="sdilet">📤 Poslat</button>`:""}<div class="sp"></div><button class="btn" id="zpet">← Upravit odpovědi</button></div>
    <div class="row" style="margin-top:14px"><button class="btn small" id="znovu">Začít znovu</button></div>`;
+  kockaNastav("chce");
   $("#kopir").onclick=async()=>{const t=$("#vystup").value;try{await navigator.clipboard.writeText(t);toast("Zkopírováno")}catch(e){$("#vystup").select();toast("Označeno – zkopíruj Ctrl+C")}};
   const sd=$("#sdilet"); if(sd) sd.onclick=()=>navigator.share({text:$("#vystup").value}).catch(()=>{});
   spolecne(); $("#zpet").onclick=()=>{krok=0;ukaz()};
