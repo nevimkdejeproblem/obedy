@@ -12,9 +12,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 RESTAURACE = [
-    {"id": "automata", "nazev": "Automat Aviatica", "url": "https://automataviatica.cz/"},
     {"id": "sodexo", "nazev": "Khlasickej Green", "url": "https://johnson-johnson.portal.sodexo.cz/",
      "zalozni_url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden"},
+    {"id": "automata", "nazev": "Automat Aviatica", "url": "https://automataviatica.cz/"},
     {"id": "abatis", "nazev": "Abatis", "url": "https://abatis.cz/restaurant/", "js": True},
     {"id": "waltrovka", "nazev": "Turnovská Pivnice Waltrovka", "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
      "konec": ["budeme se tesit", "predkrmy"]},
