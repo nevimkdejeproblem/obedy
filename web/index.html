@@ -92,13 +92,14 @@ function parsePrefs(txt){
     if(klic.startsWith("max")){const n=parseInt(val);if(n){p.max_cena=n;p.pravidla.push("max. "+n+" Kč")}continue}
     if(klic.startsWith("pozn")){p.poznamka=val;continue}
     const kk=klic.replace(/\s/g,"");
-    const z = /^spisne|^radejine|^mene/.test(kk) ? -0.25 : /^spisano|^radeji|^vice/.test(kk) ? 0.5
+    const fuj=/^fuj|^nikdy/.test(kk);
+    const z = fuj ? -1 : /^spisne|^radejine|^mene/.test(kk) ? -0.25 : /^spisano|^radeji|^vice/.test(kk) ? 0.5
             : /^(ne|neji|nechce|nemusi|nesnasi|vyhyba)/.test(kk) ? -1 : /^(chce|ji|miluje|preferuje|ano|rad)/.test(kk) ? 1 : 0;
     if(!z) continue;
     for(const term of val.split(/[,;]/).map(s=>s.trim()).filter(Boolean)){
       const t=norm(term); const sk=SKUPINY.find(([re])=>re.test(t));
       if(sk) sk[1](p,z);
-      else {p.slova.push({k:kmen(term),z,t:term}); p.pravidla.push(stitek(z)+term+" (hledá v názvu)")}
+      else {p.slova.push({k:kmen(term),z,t:term,fuj}); p.pravidla.push((fuj?"fuj 💀: ":stitek(z))+term+" (hledá v názvu)")}
       if(z<0 && /^(hranol|kroket|rizek)/.test(t)) {} // stačí slovo, smažené pokrývá skupina
     }
   }
@@ -119,14 +120,14 @@ function hlasuj(jidlo,h){
 
 /* ---------- hodnocení ---------- */
 function skore(j,p){
-  if(!p) return {s:0,why:[]};
-  const u=uceni(p.jmeno), why=[]; let s=0;
+  if(!p) return {s:0,why:[],fuj:false};
+  const u=uceni(p.jmeno), why=[]; let s=0, fuj=false;
   for(const [k,v] of Object.entries(j.f||{})) if(v){const w=(p.vahy[k]||0)+(u.vahy[k]||0); if(Math.abs(w)>=0.5) why.push((w>0?"+":"−")+POPISKY[k]); s+=w}
   const b=(p.bilkoviny+u.bilkoviny)*((j.makra?.b||0)/10); s+=b; if(b>=1) why.push("+bílkoviny");
   const n=norm(j.nazev);
-  for(const w of p.slova) if(w.k.length>=3 && n.includes(w.k)){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t)}
+  for(const w of p.slova) if(w.k.length>=3 && n.includes(w.k)){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t); if(w.fuj) fuj=true}
   if(p.max_cena && j.cena>p.max_cena){s-=3; why.push("−cena")}
-  return {s:Math.round(s*10)/10, why};
+  return {s:Math.round(s*10)/10, why, fuj};
 }
 
 /* ---------- vykreslení ---------- */
@@ -155,14 +156,14 @@ function render(){
     poradi.forEach(([j,ji])=>{
       const t=typ(j), soup=t==="pol";
       let html="";
-      const {s,why}=skore(j,p); const main=t==="hl"; let cls="";
+      const {s,why,fuj}=skore(j,p); const main=t==="hl"; let cls="";
       let hv=false;
       if(p&&!soup){ cls=s>=2?"good":s<=-1.5?"bad":"mid"; hv=top.has(ri+"/"+ji); if(main&&s>=2) nej.push({s,j,r}); }
       const chips=Object.entries(j.f||{}).filter(([k,v])=>v&&k!=="polevka"&&k!=="maso"&&!(k==="vege"&&j.f.sladke)).map(([k])=>{
         const w=p?(p.vahy[k]||0)+(uceni(kdo).vahy[k]||0):0; return `<span class="chip ${w<=-1?"neg":w>=1?"pos":""}">${POPISKY[k]}</span>`}).join("");
       const m=j.makra||{}, id=norm(j.nazev).slice(0,80);
       const plus=why.filter(w=>w[0]==="+"), minus=why.filter(w=>w[0]!=="+");
-      html+=`<div class="j ${cls}"><div class="top"><div class="nm">${hv?`<span class="star" title="v doporučení nahoře">⭐</span>`:""}${esc(j.nazev)}</div><div class="cn">${esc(j.cena)} Kč${p&&!soup?`<span class="vote"><button class="${hl[id]===1?"on":""}" data-v="1" data-r="${ri}" data-j="${ji}" title="tohle mi sedí">👍</button><button class="${hl[id]===-1?"on":""}" data-v="-1" data-r="${ri}" data-j="${ji}" title="tohle ne">👎</button></span>`:""}</div></div>
+      html+=`<div class="j ${cls}"><div class="top"><div class="nm">${p&&fuj?`<span class="star" title="obsahuje něco, co fakt nejí">💀</span>`:hv?`<span class="star" title="v doporučení nahoře">⭐</span>`:""}${esc(j.nazev)}</div><div class="cn">${esc(j.cena)} Kč${p&&!soup?`<span class="vote"><button class="${hl[id]===1?"on":""}" data-v="1" data-r="${ri}" data-j="${ji}" title="tohle mi sedí">👍</button><button class="${hl[id]===-1?"on":""}" data-v="-1" data-r="${ri}" data-j="${ji}" title="tohle ne">👎</button></span>`:""}</div></div>
         ${j.vaha||chips?`<div class="meta">${j.vaha?`<span>${esc(j.vaha)}</span>`:""}${chips}</div>`:""}
         <div class="meta"><span title="hrubý odhad">~B ${m.b} · S ${m.s} · T ${m.t} · ${m.kcal} kcal</span></div>
         ${p&&!soup&&why.length?`<div class="why">${plus.length?`<span class="wp">${esc(plus.join(" "))}</span>`:""}${minus.length?`<span class="wm">${esc(minus.join(" "))}</span>`:""}</div>`:""}</div>`;
