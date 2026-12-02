@@ -92,14 +92,14 @@ function parsePrefs(txt){
     if(klic.startsWith("max")){const n=parseInt(val);if(n){p.max_cena=n;p.pravidla.push("max. "+n+" Kč")}continue}
     if(klic.startsWith("pozn")){p.poznamka=val;continue}
     const kk=klic.replace(/\s/g,"");
-    const fuj=/^fuj|^nikdy/.test(kk);
+    const fuj=/^fuj|^nikdy|^neexistuje/.test(kk);
     const z = fuj ? -1 : /^spisne|^radejine|^mene/.test(kk) ? -0.25 : /^spisano|^radeji|^vice/.test(kk) ? 0.5
             : /^(ne|neji|nechce|nemusi|nesnasi|vyhyba)/.test(kk) ? -1 : /^(chce|ji|miluje|preferuje|ano|rad)/.test(kk) ? 1 : 0;
     if(!z) continue;
     for(const term of val.split(/[,;]/).map(s=>s.trim()).filter(Boolean)){
       const t=norm(term); const sk=SKUPINY.find(([re])=>re.test(t));
       if(sk) sk[1](p,z);
-      else {p.slova.push({k:kmen(term),z,t:term,fuj}); p.pravidla.push((fuj?"fuj 💀: ":stitek(z))+term+" (hledá v názvu)")}
+      else {p.slova.push({k:kmen(term),z,t:term,fuj}); p.pravidla.push((fuj?"NEEXISTUJE 💀: ":stitek(z))+term+" (hledá v názvu)")}
       if(z<0 && /^(hranol|kroket|rizek)/.test(t)) {} // stačí slovo, smažené pokrývá skupina
     }
   }

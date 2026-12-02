@@ -5,11 +5,11 @@
 #
 #  Formát:
 #    Jméno:
-#      nejí: věc, věc, věc        ← červeně
-#      fuj: věc, věc              ← červeně + 💀 lebka
-#      chce: věc, věc             ← tohle se zvýrazní
-#      spíš ne: věc, věc          ← jen mírně dolů (rozhoduje mezi podobnými jídly)
+#      chce: věc, věc             ← zeleně (zvýrazní)
 #      spíš ano: věc, věc         ← jen mírně nahoru
+#      spíš ne: věc, věc          ← jen mírně dolů (rozhoduje mezi podobnými jídly)
+#      nejí: věc, věc, věc        ← červeně
+#      NEEXISTUJE: věc, věc       ← červeně + 💀 lebka
 #      max cena: 200              ← dražší jídla jdou dolů
 #      poznámka: cokoliv
 #
@@ -21,10 +21,10 @@
 # ============================================================
 
 Klčo:
-  nejí: smažené, hranolky, krokety, sladké
-  fuj: kopr, olivy, koriandr
-  chce: maso, hodně masa, hodně bílkovin
+  chce: maso, hodně masa, hodně bílkovin, losos
   spíš ne: knedlíky, uzeniny, párky, klobásy, sekaná, salám, šunka, nugety, jaternice, jelita, tlačenka
+  nejí: smažené, hranolky, krokety, sladké
+  NEEXISTUJE: kopr, olivy, koriandr
   poznámka: Jí zdravě – jde o makra, ne o kalorie. Salát ≠ automaticky zdravé.
 
 Ing. Bazuki:
