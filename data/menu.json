@@ -1,18 +1,645 @@
 {
- "nacteno": "2026-12-02T11:26",
+ "nacteno": "2026-12-02T11:29",
  "dnes": "2026-12-02",
  "restaurace": [
   {
    "id": "automata",
    "nazev": "Automata Viatica",
    "url": "https://automataviatica.cz/",
-   "dny": {},
-   "chyba": "Menu se nepodařilo najít (možná se změnil web restaurace)."
+   "dny": {
+    "2026-11-30": [
+     {
+      "nazev": "Drůbeží vývar se zeleninou a masem",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Čočková polévka s uzeninou",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 17,
+       "s": 20,
+       "t": 10,
+       "kcal": 240
+      }
+     },
+     {
+      "nazev": "Segedínský vepřový guláš, houskový knedlík",
+      "cena": 175,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 28,
+       "s": 73,
+       "t": 19,
+       "kcal": 580
+      }
+     },
+     {
+      "nazev": "Zapečené lasagne s kuřecím masem a špenátem",
+      "cena": 179,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 28,
+       "s": 63,
+       "t": 25,
+       "kcal": 590
+      }
+     },
+     {
+      "nazev": "Obalovaný květák, petrželový brambor, tatarská omáčka",
+      "cena": 169,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 6,
+       "s": 63,
+       "t": 42,
+       "kcal": 650
+      }
+     },
+     {
+      "nazev": "Japonský řízek Tonkatsu z vepřové pečeně, zelný salát, jasmínová rýže a wasabi majonéza",
+      "cena": 229,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 28,
+       "s": 88,
+       "t": 53,
+       "kcal": 940
+      }
+     }
+    ],
+    "2026-12-01": [
+     {
+      "nazev": "Drůbeží vývar se zeleninou a masem",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Pórková polévka",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Pečené kuřecí stehno ala kachna, kysané zelí, bramborové knedlíky",
+      "cena": 175,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 33,
+       "s": 85,
+       "t": 31,
+       "kcal": 760
+      }
+     },
+     {
+      "nazev": "Mexické vege fazole, sázené vejce a podmáslový chléb",
+      "cena": 169,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 28,
+       "s": 43,
+       "t": 14,
+       "kcal": 410
+      }
+     },
+     {
+      "nazev": "Smažený holandský řízek, nakládaná okurka, bramborová kaše s máslem",
+      "cena": 189,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 33,
+       "s": 74,
+       "t": 36,
+       "kcal": 760
+      }
+     },
+     {
+      "nazev": "Japonský řízek Tonkatsu z vepřové pečeně, zelný salát, jasmínová rýže a wasabi majonéza",
+      "cena": 229,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 28,
+       "s": 88,
+       "t": 53,
+       "kcal": 940
+      }
+     }
+    ],
+    "2026-12-02": [
+     {
+      "nazev": "Drůbeží vývar se zeleninou a masem",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Gulášová polévka",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Hovězí pečeně s koprovou omáčkou a houskovými knedlíky",
+      "cena": 189,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 33,
+       "s": 73,
+       "t": 30,
+       "kcal": 700
+      }
+     },
+     {
+      "nazev": "Indický dhál z červené čočky a rýže basmati",
+      "cena": 169,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 21,
+       "s": 73,
+       "t": 8,
+       "kcal": 450
+      }
+     },
+     {
+      "nazev": "Kuřecí steak zapečený šunkou a sýrem, hranolky a tatarská omáčka",
+      "cena": 179,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 38,
+       "s": 68,
+       "t": 59,
+       "kcal": 960
+      }
+     },
+     {
+      "nazev": "Japonský řízek Tonkatsu z vepřové pečeně, zelný salát, jasmínová rýže a wasabi majonéza",
+      "cena": 229,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 28,
+       "s": 88,
+       "t": 53,
+       "kcal": 940
+      }
+     }
+    ],
+    "2026-12-03": [
+     {
+      "nazev": "Drůbeží vývar se zeleninou a masem",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Tradiční zelná s uzeninou",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 10,
+       "kcal": 190
+      }
+     },
+     {
+      "nazev": "Bramborové knedlíky plněné uzeným masem, kysané zelí a cibulka",
+      "cena": 175,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 28,
+       "s": 85,
+       "t": 27,
+       "kcal": 690
+      }
+     },
+     {
+      "nazev": "Kuřecí maso v teriyaki omáčce, brokolice a dušená rýže",
+      "cena": 179,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 33,
+       "s": 73,
+       "t": 14,
+       "kcal": 560
+      }
+     },
+     {
+      "nazev": "Smažený uzený sýr Eidam, tatarská omáčka a petrželový brambor",
+      "cena": 169,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 18,
+       "s": 63,
+       "t": 60,
+       "kcal": 860
+      }
+     },
+     {
+      "nazev": "Japonský řízek Tonkatsu z vepřové pečeně, zelný salát, jasmínová rýže a wasabi majonéza",
+      "cena": 229,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 28,
+       "s": 88,
+       "t": 53,
+       "kcal": 940
+      }
+     }
+    ],
+    "2026-12-04": [
+     {
+      "nazev": "Drůbeží vývar se zeleninou a masem",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Paprikový lusk plněný mletým masem v rajské omáčce, těstoviny",
+      "cena": 179,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 23,
+       "s": 88,
+       "t": 27,
+       "kcal": 680
+      }
+     },
+     {
+      "nazev": "Zapečené palačinky s jablky a tvarohem, slaný karamel",
+      "cena": 169,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": true,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 22,
+       "s": 85,
+       "t": 30,
+       "kcal": 700
+      }
+     },
+     {
+      "nazev": "Japonský řízek Tonkatsu z vepřové pečeně, zelný salát, jasmínová rýže a wasabi majonéza",
+      "cena": 229,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 28,
+       "s": 88,
+       "t": 53,
+       "kcal": 940
+      }
+     }
+    ]
+   },
+   "chyba": null
   },
   {
    "id": "sodexo",
    "nazev": "Sodexo J&J",
-   "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
+   "url": "https://johnson-johnson.portal.sodexo.cz/",
    "dny": {
     "2026-12-02": [
      {
@@ -62,7 +689,7 @@
      {
       "nazev": "Kančí výpečky, červené zelí, houskový knedlík",
       "cena": 192,
-      "vaha": null,
+      "vaha": "150g",
       "kategorie": "Menu",
       "f": {
        "polevka": false,
@@ -75,16 +702,16 @@
        "smetana": false
       },
       "makra": {
-       "b": 33,
+       "b": 38,
        "s": 73,
-       "t": 31,
-       "kcal": 710
+       "t": 35,
+       "kcal": 760
       }
      },
      {
       "nazev": "Hovězí roštěná, sázené vejce, bramborové hranolky, hořčičná majonéza, kyselé okurky, cibule",
       "cena": 215,
-      "vaha": null,
+      "vaha": "180g",
       "kategorie": "Menu",
       "f": {
        "polevka": false,
@@ -97,16 +724,16 @@
        "smetana": true
       },
       "makra": {
-       "b": 40,
+       "b": 51,
        "s": 80,
-       "t": 58,
-       "kcal": 1010
+       "t": 62,
+       "kcal": 1080
       }
      },
      {
       "nazev": "Vlažný kroupový salát s pečenou hlívou ústřičnou, hříbkami a grilovaným kuřecím masem, pečená cibule, kuřecí stock, parmezán",
       "cena": 194,
-      "vaha": null,
+      "vaha": "150g",
       "kategorie": "Heart dish",
       "f": {
        "polevka": false,
@@ -119,10 +746,10 @@
        "smetana": true
       },
       "makra": {
-       "b": 33,
+       "b": 42,
        "s": 53,
-       "t": 32,
-       "kcal": 630
+       "t": 34,
+       "kcal": 690
       }
      },
      {
@@ -155,12 +782,19 @@
    "id": "abatis",
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
+   "dny": {},
+   "chyba": "Načtení selhalo: Page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://abatis.cz/restaurant/\", waiting until \"networkidle\"\n"
+  },
+  {
+   "id": "waltrovka",
+   "nazev": "Turnovská pivnice Waltrovka",
+   "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
    "dny": {
     "2026-12-02": [
      {
-      "nazev": "Gulášová polévka 1, 9",
-      "cena": 65,
-      "vaha": null,
+      "nazev": "Kuřecí vývar s masem a zeleninou, bylinkové kapání",
+      "cena": 69,
+      "vaha": "0,3l",
       "kategorie": "Polévka",
       "f": {
        "polevka": true,
@@ -180,12 +814,12 @@
       }
      },
      {
-      "nazev": "Dančí hřbet s petrželovým pyré, růžičkovou kapustou a silnou omáčkou 1, 7, 9, 10",
-      "cena": 265,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
+      "nazev": "Rajská polévka s bylinkovou tarhoňou",
+      "cena": 69,
+      "vaha": "0,3l",
+      "kategorie": "Polévka",
       "f": {
-       "polevka": false,
+       "polevka": true,
        "smazene": false,
        "maso": false,
        "ryba": false,
@@ -195,16 +829,16 @@
        "smetana": false
       },
       "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
+       "b": 5,
+       "s": 20,
+       "t": 5,
+       "kcal": 140
       }
      },
      {
-      "nazev": "Vepřové výpečky s bramborovými knedlíky a špenátem 1, 3, 7",
-      "cena": 189,
-      "vaha": "180g",
+      "nazev": "Salát s kuřecím masem, čerstvou zeleninou a sýrem grana-padano, house dresink",
+      "cena": 255,
+      "vaha": "300g",
       "kategorie": "Hlavní jídlo",
       "f": {
        "polevka": false,
@@ -213,20 +847,42 @@
        "ryba": false,
        "sladke": false,
        "vege": false,
-       "tezka": true,
-       "smetana": false
+       "tezka": false,
+       "smetana": true
       },
       "makra": {
-       "b": 44,
-       "s": 85,
-       "t": 40,
-       "kcal": 880
+       "b": 29,
+       "s": 28,
+       "t": 31,
+       "kcal": 510
       }
      },
      {
-      "nazev": "Pečená kuřecí křídla BBQ s hranolkami a zelným salátem coleslaw 1, 3, 7, 10",
-      "cena": 189,
-      "vaha": "300g",
+      "nazev": "Vepřová krkovička s fazolkami na slanině, opečený brambor, demi-glace",
+      "cena": 245,
+      "vaha": "200g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 48,
+       "s": 48,
+       "t": 44,
+       "kcal": 780
+      }
+     },
+     {
+      "nazev": "Smažený karbanátek s máslovou bramborovou kaší a salátkem coleslaw",
+      "cena": 185,
+      "vaha": "200g",
       "kategorie": "Hlavní jídlo",
       "f": {
        "polevka": false,
@@ -235,64 +891,88 @@
        "ryba": false,
        "sladke": false,
        "vege": false,
-       "tezka": true,
+       "tezka": false,
        "smetana": false
       },
       "makra": {
-       "b": 24,
-       "s": 68,
-       "t": 34,
+       "b": 38,
+       "s": 63,
+       "t": 66,
+       "kcal": 1000
+      }
+     },
+     {
+      "nazev": "Vepřová panenka sous-vide s gratinovanými bramborami a smetanovými žampiony",
+      "cena": 285,
+      "vaha": "150g",
+      "kategorie": "Specialita",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 38,
+       "s": 48,
+       "t": 36,
        "kcal": 670
       }
      },
      {
-      "nazev": "Bramborové noky s gorgonzolou a listovým špenátem 1, 3, 7",
-      "cena": 185,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
+      "nazev": "Vdolek s našimi meruňkovými povidly a šlehaným tvarohem",
+      "cena": 115,
+      "vaha": "120g",
+      "kategorie": "Dezert",
       "f": {
        "polevka": false,
        "smazene": false,
        "maso": false,
        "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 90,
-       "t": 8,
-       "kcal": 460
-      }
-     },
-     {
-      "nazev": "Dezert: Panna cotta s mangovým chutney 7",
-      "cena": 75,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
+       "sladke": true,
        "vege": true,
        "tezka": false,
        "smetana": false
       },
       "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
+       "b": 22,
+       "s": 85,
+       "t": 20,
+       "kcal": 610
+      }
+     }
+    ],
+    "2026-12-03": [
+     {
+      "nazev": "Kuřecí vývar s masem a zeleninou, bylinkové kapání",
+      "cena": 69,
+      "vaha": "0,3l",
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
       }
      },
      {
-      "nazev": "Mrkvový krém s kokosovým mlékem 6, 9, 11",
-      "cena": 65,
-      "vaha": null,
+      "nazev": "Cuketový krém s modrým sýrem",
+      "cena": 69,
+      "vaha": "0,3l",
       "kategorie": "Polévka",
       "f": {
        "polevka": true,
@@ -312,349 +992,121 @@
       }
      },
      {
-      "nazev": "Candát po mlynářsku s máslovými grenaillemi a pažitkou 1, 4, 7, 9",
-      "cena": 265,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": true,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 40,
-       "s": 28,
-       "t": 17,
-       "kcal": 430
-      }
-     },
-     {
-      "nazev": "Jaternice s vařeným bramborem a kysaným zelím",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 48,
-       "t": 8,
-       "kcal": 290
-      }
-     },
-     {
-      "nazev": "Kuřecí pikantní směs se zeleninou a jasmínovou rýží 6, 7, 10, 11",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 44,
-       "s": 73,
-       "t": 17,
-       "kcal": 620
-      }
-     },
-     {
-      "nazev": "Polévka z pečené červené řepy 9, 12",
-      "cena": 65,
-      "vaha": null,
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 5,
-       "s": 12,
-       "t": 5,
-       "kcal": 110
-      }
-     },
-     {
-      "nazev": "Dušená vepřová plec na mrkvi s jasmínovou rýží 1, 7, 9",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 44,
-       "s": 73,
-       "t": 28,
-       "kcal": 720
-      }
-     },
-     {
-      "nazev": "Smažená gouda se šťouchanými bramborami a tatarskou omáčkou 1, 3, 7, 10",
-      "cena": 189,
+      "nazev": "Hovězí koprová pečeně s houskovým knedlíkem",
+      "cena": 245,
       "vaha": "150g",
       "kategorie": "Hlavní jídlo",
       "f": {
        "polevka": false,
-       "smazene": true,
-       "maso": false,
+       "smazene": false,
+       "maso": true,
        "ryba": false,
        "sladke": false,
-       "vege": true,
+       "vege": false,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 38,
+       "s": 73,
+       "t": 32,
+       "kcal": 730
+      }
+     },
+     {
+      "nazev": "Krůtí nudličky se zeleninou, pečená jasmínová rýže",
+      "cena": 195,
+      "vaha": "150g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 38,
+       "s": 98,
+       "t": 16,
+       "kcal": 680
+      }
+     },
+     {
+      "nazev": "Steak z vepřové pečeně se sázeným vejcem, pečeným bramborem a om. demi-glace",
+      "cena": 215,
+      "vaha": "200g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 55,
+       "s": 48,
+       "t": 36,
+       "kcal": 740
+      }
+     },
+     {
+      "nazev": "Vepřová panenka sous-vide s gratinovanými bramborami a smetanovými žampiony",
+      "cena": 285,
+      "vaha": "150g",
+      "kategorie": "Specialita",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
        "tezka": false,
        "smetana": true
       },
       "makra": {
-       "b": 6,
-       "s": 63,
-       "t": 42,
-       "kcal": 650
+       "b": 38,
+       "s": 48,
+       "t": 36,
+       "kcal": 670
+      }
+     },
+     {
+      "nazev": "Vdolek s našimi meruňkovými povidly a šlehaným tvarohem",
+      "cena": 115,
+      "vaha": "120g",
+      "kategorie": "Dezert",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": true,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 22,
+       "s": 85,
+       "t": 20,
+       "kcal": 610
       }
      }
-    ]
-   },
-   "chyba": null
-  },
-  {
-   "id": "waltrovka",
-   "nazev": "Turnovská pivnice Waltrovka",
-   "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
-   "dny": {
-    "2026-12-06": [
+    ],
+    "2026-12-04": [
      {
-      "nazev": "Hovězí tatarák z našeho vyzrálého masa, chlebové chipsy, topinky 100g …",
-      "cena": 285,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 43,
-       "t": 18,
-       "kcal": 470
-      }
-     },
-     {
-      "nazev": "Hovězí carpaccio, parmazán, rukola, citron, olivový olej, bylinková bagetka 100g …",
-      "cena": 289,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 18,
-       "kcal": 410
-      }
-     },
-     {
-      "nazev": "Nakládaný hermelín, náš domácí chléb 100g …",
-      "cena": 175,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 18,
-       "s": 43,
-       "t": 38,
-       "kcal": 590
-      }
-     },
-     {
-      "nazev": "Bramborové chipsy s chipotle majonézou 300g …",
-      "cena": 179,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 6,
-       "s": 48,
-       "t": 20,
-       "kcal": 400
-      }
-     },
-     {
-      "nazev": "Pivovarská topinka, pikantní maso 120g …",
-      "cena": 145,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Tlačenka s octem a cibulí, chléb 100g …",
-      "cena": 120,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 43,
-       "t": 8,
-       "kcal": 270
-      }
-     },
-     {
-      "nazev": "Buřty na našem černém pivu, zelenina a podmáslový chléb 150g …",
-      "cena": 165,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 43,
-       "t": 8,
-       "kcal": 270
-      }
-     },
-     {
-      "nazev": "Hot-dog s nakládanou zeleninou a pivovarským cigárem od našich řezníků 150g …",
-      "cena": 245,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Hovězí vývar s játrovými knedlíčky, kořenová zelenina, pažitka 0,33l …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 20,
-       "t": 5,
-       "kcal": 170
-      }
-     },
-     {
-      "nazev": "Zelná polévka s klobásou od našich řezníků 0,33l …",
-      "cena": 105,
-      "vaha": null,
+      "nazev": "Kuřecí vývar s masem a zeleninou, bylinkové kapání",
+      "cena": 69,
+      "vaha": "0,3l",
       "kategorie": "Polévka",
       "f": {
        "polevka": true,
@@ -669,14 +1121,36 @@
       "makra": {
        "b": 12,
        "s": 12,
-       "t": 10,
-       "kcal": 190
+       "t": 5,
+       "kcal": 140
       }
      },
      {
-      "nazev": "Svíčková na smetaně, karlovarské knedlíky, zakysaná smetana, brusinky 150g …",
-      "cena": 279,
-      "vaha": null,
+      "nazev": "Boršč se zakysanou smetanou",
+      "cena": 69,
+      "vaha": "0,3l",
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 5,
+       "s": 12,
+       "t": 13,
+       "kcal": 180
+      }
+     },
+     {
+      "nazev": "Segedínský guláš ,,speciál,, s houskovým knedlíkem",
+      "cena": 215,
+      "vaha": "150g",
       "kategorie": "Hlavní jídlo",
       "f": {
        "polevka": false,
@@ -686,3099 +1160,85 @@
        "sladke": false,
        "vege": false,
        "tezka": true,
-       "smetana": true
+       "smetana": false
       },
       "makra": {
-       "b": 33,
+       "b": 38,
        "s": 73,
-       "t": 30,
-       "kcal": 700
-      }
-     },
-     {
-      "nazev": "Pivovarský hovězí guláš, naše bramboráčky, červená cibule, křen 200g …",
-      "cena": 269,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 28,
-       "s": 48,
-       "t": 19,
-       "kcal": 480
-      }
-     },
-     {
-      "nazev": "Řízek z vepřové panenky, šťouchaný brambor se slaninou, citron 150g …",
-      "cena": 325,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 63,
-       "t": 53,
-       "kcal": 870
-      }
-     },
-     {
-      "nazev": "Kuřecí prsíčko balené v prosciuttu s gratinovaným bramborem, smetanová omáčka s tymiánem 200g …",
-      "cena": 285,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 48,
-       "t": 26,
-       "kcal": 560
-      }
-     },
-     {
-      "nazev": "Double smash burger s cheddarem, chipotle majonézou, dijon meruňka a karamelizovaná cibule 150g …",
-      "cena": 345,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 38,
-       "s": 28,
-       "t": 34,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Vepřová panenka s gratinovaným bramborem s tymiánem, silná pepřová omáčka se smetanou 200g …",
-      "cena": 325,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 48,
-       "t": 34,
-       "kcal": 630
-      }
-     },
-     {
-      "nazev": "Konfitovaná kachní čtvrtka, variace knedlíků, červené zelí 350g …",
-      "cena": 389,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 73,
-       "t": 31,
-       "kcal": 710
-      }
-     },
-     {
-      "nazev": "Košík plný kuřecích řízečků v cornflakes s naším chlebem, domací tatarská omáčka 300g …",
-      "cena": 269,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 43,
-       "t": 26,
-       "kcal": 540
-      }
-     },
-     {
-      "nazev": "Kuřecí křídla marinovaná v chilli, zeleninové crudité, zakysaná smetana, BBQ omáčka, bylinková bageta 600g …",
-      "cena": 275,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 26,
-       "kcal": 480
-      }
-     },
-     {
-      "nazev": "Smažený sýr gouda v panko strouhance, hranolky, domácí tatarská omáčka 120g …",
-      "cena": 275,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 18,
-       "s": 68,
-       "t": 60,
-       "kcal": 880
-      }
-     },
-     {
-      "nazev": "Pečená řepa marinovaná v bylinkách se šlehaným kozím sýrem, karamelizované pistácie, rukola 350g …",
-      "cena": 245,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 38,
-       "s": 28,
-       "t": 38,
-       "kcal": 610
-      }
-     },
-     {
-      "nazev": "Caesar salát s kuřecím masem, krutony a sýrem Grana Padano 350g …",
-      "cena": 289,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 32,
-       "kcal": 530
-      }
-     },
-     {
-      "nazev": "Filet z lososa s grilovano zeleninou a omáčkou z podmáslí 200g …",
-      "cena": 445,
-      "vaha": null,
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": true,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 31,
-       "s": 28,
-       "t": 25,
-       "kcal": 460
-      }
-     },
-     {
-      "nazev": "Ořechový dort s nugátem 1 ks …",
-      "cena": 129,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 85,
-       "t": 20,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Čokoládový fondán s malinovou omáčkou 100g …",
-      "cena": 135,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 85,
-       "t": 20,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Chipotle majonéza …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 20,
-       "kcal": 320
-      }
-     },
-     {
-      "nazev": "Demi-glace omáčka …",
-      "cena": 79,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Domácí tatarská omáčka …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 20,
-       "kcal": 320
-      }
-     },
-     {
-      "nazev": "Pepřová omáčka s koňakem …",
-      "cena": 99,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Blue cheese omáčka …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Smetanová omáčka s bylinkami …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 20,
-       "kcal": 320
-      }
-     },
-     {
-      "nazev": "Hranolky 250g …",
-      "cena": 79,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 68,
-       "t": 30,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Grilovaná zelenina 180g …",
-      "cena": 115,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Karlovarský knedlík 160g …",
-      "cena": 80,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 73,
-       "t": 8,
-       "kcal": 390
-      }
-     },
-     {
-      "nazev": "Bramboráčky 150g …",
-      "cena": 90,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 48,
-       "t": 8,
-       "kcal": 290
-      }
-     },
-     {
-      "nazev": "Vařené brambory 250g …",
-      "cena": 65,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 48,
-       "t": 8,
-       "kcal": 290
-      }
-     },
-     {
-      "nazev": "Šťouchané brambory se slaninou 150g …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 48,
-       "t": 31,
-       "kcal": 610
-      }
-     },
-     {
-      "nazev": "Gratinované brambory s tymiánem 150g …",
-      "cena": 135,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 6,
-       "s": 48,
-       "t": 20,
-       "kcal": 400
-      }
-     },
-     {
-      "nazev": "Malý míchaný salát 100g …",
-      "cena": 90,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 23,
-       "t": 8,
-       "kcal": 190
-      }
-     },
-     {
-      "nazev": "Ošatka našeho domácího pečiva 100g …",
-      "cena": 55,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Beef tartare made from our own dry-aged beef, bread chips, fried bread 100g …",
-      "cena": 285,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Beef carpaccio, Parmesan, arugula, lemon, olive oil, herb baguette 100g …",
-      "cena": 289,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Marinated Camembert-style cheese, our house-made bread 100g …",
-      "cena": 175,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Potato chips with chipotle mayonnaise 300g …",
-      "cena": 179,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Brewery-style fried bread with spicy meat topping 120g …",
-      "cena": 145,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Headcheese with vinegar and onion, bread 100g …",
-      "cena": 120,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Sausages in our dark beer, vegetables, and buttermilk bread 150g …",
-      "cena": 165,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Hot dog with pickled vegetables and a brewery-style sausage from our butchers 150g …",
-      "cena": 245,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Beef broth with liver dumplings, root vegetables, chives 0.33l …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Cabbage soup with sausage from our own butchers 0.33l …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Beef tenderloin in cream sauce (*svíčková*), Karlovy Vary-style dumplings, sour cream, cranberries 150g …",
-      "cena": 279,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 30,
-       "kcal": 520
-      }
-     },
-     {
-      "nazev": "Brewery-style beef goulash, house-made potato pancakes, red onion, horseradish 200g …",
-      "cena": 269,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Pork tenderloin schnitzel, mashed potatoes with bacon, lemon 150g …",
-      "cena": 325,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Prosciutto-wrapped chicken breast, potato gratin, creamy thyme sauce 200g …",
-      "cena": 285,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 26,
-       "kcal": 480
-      }
-     },
-     {
-      "nazev": "Double smash burger with cheddar, chipotle mayonnaise, Dijon-apricot spread, and caramelized onion 150g …",
-      "cena": 345,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 38,
-       "s": 28,
-       "t": 34,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Pork tenderloin with thyme-infused potato gratin, rich creamy pepper sauce 200g …",
-      "cena": 325,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 26,
-       "kcal": 480
-      }
-     },
-     {
-      "nazev": "Confit duck quarter, assorted dumplings, red cabbage 350g …",
-      "cena": 389,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Basket of cornflake-crusted chicken strips, served with house-made bread and homemade tartar sauce 300g …",
-      "cena": 269,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 43,
-       "t": 36,
-       "kcal": 630
-      }
-     },
-     {
-      "nazev": "Chili-marinated chicken wings, vegetable crudités, sour cream, BBQ sauce sauce, herb baguette 600g …",
-      "cena": 275,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Fried Gouda cheese in panko breadcrumbs, French fries, homemade tartar sauce 120g …",
-      "cena": 275,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Herb-marinated roasted beetroot with whipped goat cheese, caramelized pistachios, arugula 350g …",
-      "cena": 245,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 18,
-       "kcal": 410
-      }
-     },
-     {
-      "nazev": "Caesar salad with chicken, croutons, and Grana Padano cheese 350g …",
-      "cena": 289,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 38,
-       "s": 28,
-       "t": 34,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Salmon fillet with grilled vegetables and buttermilk sauce 200g …",
-      "cena": 445,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Nut cake with nougat (1 pc) …",
-      "cena": 129,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Chocolate fondant with raspberry sauce (100g) …",
-      "cena": 135,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Chipotle mayonnaise …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Demi-glace …",
-      "cena": 79,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Homemade tartar sauce …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Pepper sauce with cognac …",
-      "cena": 99,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Blue cheese sauce …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Creamy herb sauce …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "French fries (250g) …",
-      "cena": 79,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Grilled vegetables (180g) …",
-      "cena": 115,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Karlovy Vary-style dumpling (160g) …",
-      "cena": 80,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Potato pancakes (150g) …",
-      "cena": 90,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 85,
-       "t": 20,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Boiled potatoes (250g) …",
-      "cena": 65,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Mashed potatoes with bacon (150g) …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 14,
-       "kcal": 380
-      }
-     },
-     {
-      "nazev": "Gratin potatoes with thyme (150g) …",
-      "cena": 135,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 20,
-       "kcal": 320
-      }
-     },
-     {
-      "nazev": "Small mixed salad (100g) …",
-      "cena": 90,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Basket of our homemade bread (100g) …",
-      "cena": 55,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Rindertatar aus unserem gereiften Fleisch, Brotchips, geröstetes Brot 100g …",
-      "cena": 285,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Rindercarpaccio, Parmesan, Rucola, Zitrone, Olivenöl, Kräuterbaguette 100g …",
-      "cena": 289,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Eingelegter Camembert, unser hausgemachtes Brot 100g …",
-      "cena": 175,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Kartoffelchips mit Chipotle-Mayonnaise 300g …",
-      "cena": 179,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Griebenschmalz-Aufstrich, unser hausgemachtes Brot 100g …",
-      "cena": 135,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Presswurst mit Essig und Zwiebeln, Brot 100g …",
-      "cena": 120,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Eingelegte Wurst mit Zwiebeln und Peperoni, Brot 1 Stk. …",
-      "cena": 130,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Gekochte Turnover Würstchen, Senf, Meerrettich, Brot 2 Stk. …",
-      "cena": 155,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Gegrillte Turnover Wurst, Senf, Meerrettich, Brot 1 Stk. …",
-      "cena": 199,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Rinderbrühe mit Leberknödeln, Wurzelgemüse, Schnittlauch 0,33l …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Gulaschsuppe aus Fleisch von unserem Metzger 0,33l …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 28,
-       "s": 28,
-       "t": 19,
-       "kcal": 400
-      }
-     },
-     {
-      "nazev": "Rinderlende in Sahnesauce, Karlsbader Knödel, Sauerrahm, Preiselbeeren 150g …",
-      "cena": 279,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Brauerei-Rindergulasch, unsere Kartoffelpuffer, rote Zwiebel, Meerrettich 200g …",
-      "cena": 269,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 28,
-       "s": 28,
-       "t": 19,
-       "kcal": 400
-      }
-     },
-     {
-      "nazev": "Schnitzel vom Schweinefilet, leichter Salat, Zitrone 150g …",
-      "cena": 325,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 23,
-       "t": 8,
-       "kcal": 190
-      }
-     },
-     {
-      "nazev": "Gezupftes Rindfleisch mit Wurzelgemüse, unser hausgemachtes Brot 200g …",
-      "cena": 355,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Double Smash Burger mit Cheddar, Chipotle-Mayonnaise, Dijon-Senf, Aprikose, bierkaramellisierten Zwiebeln 150g …",
-      "cena": 345,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 38,
-       "s": 28,
-       "t": 34,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Halloumi-Burger, Tomate, Gewürzgurke, Salat, Schnittlauch, Sauerrahm 100g …",
-      "cena": 325,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 28,
-       "t": 20,
-       "kcal": 430
-      }
-     },
-     {
-      "nazev": "Konfierte Entenkeule, unsere gebackene Füllung, Rotkohl 350g …",
-      "cena": 389,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Brauerei-Schweinshaxe, Senf, Meerrettich, eingelegtes Gemüse, unser hausgemachtes Brot 1500g …",
-      "cena": 449,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "BBQ-Schweinerippchen, Maiskolben, saures Gemüse, unser Gebäck 600g …",
-      "cena": 489,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Chicken Strips, Steakhouse-Pommes, Tartarsauce 200g …",
-      "cena": 269,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 33,
-       "s": 43,
-       "t": 40,
-       "kcal": 670
-      }
-     },
-     {
-      "nazev": "In Chili marinierte Hähnchenflügel, Gemüse-Crudités, Sauerrahm, BBQ-Sauce, Kräuterbaguette 600g …",
-      "cena": 275,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Gebackener Gouda in Panko-Panade, Pommes frites, hausgemachte Tartarsauce 120g …",
-      "cena": 275,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Gebackene Rote Bete, in Kräutern mariniert, mit geschlagenem Ziegenkäse, karamellisierten Pistazien und Rucola 350g …",
-      "cena": 245,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 85,
-       "t": 30,
+       "t": 24,
        "kcal": 660
       }
      },
      {
-      "nazev": "Caesar Salat mit Hähnchenfleisch, Croutons und Grana Padano Käse 350g …",
-      "cena": 289,
-      "vaha": null,
-      "kategorie": "Dezert",
+      "nazev": "Těstoviny penne se sušenými rajčaty a kuřecím masem,bazalkové pesto, rukola",
+      "cena": 185,
+      "vaha": "300g",
+      "kategorie": "Hlavní jídlo",
       "f": {
        "polevka": false,
        "smazene": false,
-       "maso": false,
+       "maso": true,
        "ryba": false,
        "sladke": false,
-       "vege": true,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 24,
+       "s": 88,
+       "t": 12,
+       "kcal": 560
+      }
+     },
+     {
+      "nazev": "Tortilla s kuřecími stripsy, sýr cheddar, zeleninový salátek a zakysaná smetana",
+      "cena": 225,
+      "vaha": "200g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
        "tezka": true,
        "smetana": true
       },
       "makra": {
-       "b": 18,
-       "s": 43,
-       "t": 38,
-       "kcal": 590
+       "b": 53,
+       "s": 63,
+       "t": 59,
+       "kcal": 1000
       }
      },
      {
-      "nazev": "Zanderfilet, Beluga-Linsensalat, Kräuterbutter 180g …",
-      "cena": 439,
-      "vaha": null,
-      "kategorie": "Dezert",
+      "nazev": "Vepřová panenka sous-vide s gratinovanými bramborami a smetanovými žampiony",
+      "cena": 285,
+      "vaha": "150g",
+      "kategorie": "Specialita",
       "f": {
        "polevka": false,
        "smazene": false,
-       "maso": false,
+       "maso": true,
        "ryba": false,
        "sladke": false,
-       "vege": true,
+       "vege": false,
        "tezka": false,
-       "smetana": false
+       "smetana": true
       },
       "makra": {
-       "b": 6,
-       "s": 23,
-       "t": 8,
-       "kcal": 190
+       "b": 38,
+       "s": 48,
+       "t": 36,
+       "kcal": 670
       }
      },
      {
-      "nazev": "Nusstorte mit Nougat 1 Stk. …",
-      "cena": 129,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Eisbecher / drei Kugeln / mit Schlagsahne und Dekoration …",
-      "cena": 165,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Chipotle-Mayonnaise …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Demi-Glace-Sauce …",
-      "cena": 79,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Hausgemachte Tartarsauce …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Pfeffersauce …",
-      "cena": 89,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Blue-Cheese-Sauce …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Knoblauchsauce …",
-      "cena": 50,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Pommes frites 250g …",
-      "cena": 79,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Gegrilltes Gemüse 180g …",
+      "nazev": "Vdolek s našimi meruňkovými povidly a šlehaným tvarohem",
       "cena": 115,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Karlsbader Knödel 160g …",
-      "cena": 80,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Kartoffelpuffer 150g …",
-      "cena": 90,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Salzkartoffeln 250g …",
-      "cena": 65,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Bohnen mit Speck 180g …",
-      "cena": 105,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Leichter Kartoffelsalat 250g …",
-      "cena": 89,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 23,
-       "t": 8,
-       "kcal": 190
-      }
-     },
-     {
-      "nazev": "Kleiner gemischter Salat 100g …",
-      "cena": 90,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 23,
-       "t": 8,
-       "kcal": 190
-      }
-     },
-     {
-      "nazev": "Korb mit unserem hausgemachten Gebäck 100g …",
-      "cena": 55,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "8° Turnovská osmička",
-      "cena": 38,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "8° Turnovská osmička",
-      "cena": 54,
-      "vaha": "0,5l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "10° Turnovská desítka",
-      "cena": 40,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "10° Turnovská desítka",
-      "cena": 60,
-      "vaha": "0,5l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "12° Turnovský ležák",
-      "cena": 50,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "12° Turnovský ležák",
-      "cena": 68,
-      "vaha": "0,5l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "12° Turnovský ležák tmavý",
-      "cena": 50,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "12° Turnovský ležák tmavý",
-      "cena": 68,
-      "vaha": "0,5l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "12° Turnovský řezaný ležák",
-      "cena": 50,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "12° Turnovský řezaný ležák",
-      "cena": 68,
-      "vaha": "0,5l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Birell – nealkoholické",
-      "cena": 40,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Birell – nealkoholické",
-      "cena": 49,
-      "vaha": "0,5l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "BirGO – nealkoholické mango s limetkou",
-      "cena": 40,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "BirGO – nealkoholické mango s limetkou",
-      "cena": 49,
-      "vaha": "0,5l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "11º F.H. Prager Cider polosuchý 4,5%",
-      "cena": 85,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "13º F.H. Prager Cider suchý 6%",
-      "cena": 85,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "11º F.H. Prager Cider Višeň polosuchý 4,5%",
-      "cena": 85,
-      "vaha": "0,3l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "10° Turnovská desítka",
-      "cena": 135,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "12° Turnovský ležák",
-      "cena": 150,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Džbánek našeho ledového čaje – dle nabídky",
-      "cena": 69,
-      "vaha": "0,4l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Džbánek naší limonády – dle nabídky",
-      "cena": 69,
-      "vaha": "0,4l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Granini juice dle nabídky",
-      "cena": 55,
-      "vaha": "0,2l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Mattoni (neperlivá, jemně perlivá, perlivá)",
-      "cena": 40,
-      "vaha": "0,33l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Mattoni (neperlivá / jemně perlivá /perlivá)",
-      "cena": 75,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Turecká káva",
-      "cena": 65,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Čaj sypaný (černý, ovocný, zelený)",
-      "cena": 65,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Čaj z čerstvé máty s medem a citronem",
-      "cena": 70,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Čaj z čerstvého zázvoru s medem a citronem",
-      "cena": 70,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Horká čokoláda",
-      "cena": 85,
-      "vaha": null,
+      "vaha": "120g",
       "kategorie": "Dezert",
       "f": {
        "polevka": false,
@@ -3791,582 +1251,10 @@
        "smetana": false
       },
       "makra": {
-       "b": 12,
+       "b": 22,
        "s": 85,
        "t": 20,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Prosecco Luna, rosé",
-      "cena": 450,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Chardonnay Borga, Itálie, suché",
-      "cena": 75,
-      "vaha": "0,15l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Sauvignon Thaya, ČR, suché",
-      "cena": 490,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Tramín Červený Thaya, ČR, polosuché",
-      "cena": 490,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Chardonnay Thaya, ČR, suché",
-      "cena": 490,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Riesling Espenhof, Německo, suché",
-      "cena": 560,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Frankovka rosé, Filiberk, ČR",
-      "cena": 570,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Zweigeltrebe rosé, Špalek ČR, polosuché",
-      "cena": 425,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Primitivo Borga, Itálie, suché",
-      "cena": 75,
-      "vaha": "0,15l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Pinot Noir Kraus, ČR, suché",
-      "cena": 490,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Primitivo Cantina Sava, Itálie, suché",
-      "cena": 510,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Crianza DOCa Sendero Royal, Španělsko, suché",
-      "cena": 510,
-      "vaha": "0,75l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Horká čoko BUMBA se šlehačkou 16% 0,2l",
-      "cena": 145,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Ovocná bowle 0,2l",
-      "cena": 60,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Dlabka Višňovice 45%",
-      "cena": 120,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Dlabka Hruškovice z dubového sudu 45%",
-      "cena": 140,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Dlabka Jablkovice z dubového sudu 45%",
-      "cena": 140,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Bartida Original Tuzemák",
-      "cena": 85,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Božkov Republika Reserva",
-      "cena": 90,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Bartida Original Zelená",
-      "cena": 85,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Bartida Original Vaječňák 17%",
-      "cena": 85,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Karlovarská Becherovka 38%",
-      "cena": 80,
-      "vaha": null,
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Dlabka Zázvorka 25%",
-      "cena": 75,
-      "vaha": "0,04l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Dlabka Černý Rybíz 25%",
-      "cena": 70,
-      "vaha": "0,04l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": true,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 31,
-       "s": 28,
-       "t": 14,
-       "kcal": 370
-      }
-     },
-     {
-      "nazev": "Dlabka Kmínka 35%",
-      "cena": 85,
-      "vaha": "0,04l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
-      }
-     },
-     {
-      "nazev": "Dlabka Ořechovka 25%",
-      "cena": 75,
-      "vaha": "0,04l",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 28,
-       "t": 8,
-       "kcal": 210
+       "kcal": 610
       }
      }
     ]
