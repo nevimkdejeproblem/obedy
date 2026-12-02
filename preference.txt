@@ -27,6 +27,13 @@ Klčo:
   NEEXISTUJE: kopr, olivy, koriandr
   poznámka: Jí zdravě – jde o makra, ne o kalorie. Salát ≠ automaticky zdravé.
 
+Tomáš V.:
+  chce: vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího)
+  spíš ano: kopr, houby (žampiony, hříbky, hlíva, lišky), cibule (cibulka, cibulový), kmín, červená řepa (řepa, řepy, řepou), kysané zelí (zelí, zelný), kuřecí (kuře), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí), knedlíky, rýže (rizoto), těstoviny (špagety, penne, nudle, lasagne, gnocchi), smetanové omáčky (smetanová, smetaně, svíčková), luštěniny (čočka, fazole, cizrna)
+  spíš ne: sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), vnitřnosti (játra, jazyk, dršťky), česnek, losos, hranolky (krokety), smažené
+  nejí: olivy, plísňové sýry (hermelín, niva, gorgonzola, plísňový), avokádo (guacamole), brambory (kaše, pyré)
+  NEEXISTUJE: koriandr, mořské plody (krevety, mušle, kalamáry, chobotnice)
+
 Ing. Bazuki:
   nejí:
   chce:
