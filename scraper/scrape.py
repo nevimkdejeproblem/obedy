@@ -12,11 +12,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 RESTAURACE = [
-    {"id": "automata", "nazev": "Automata Viatica", "url": "https://automataviatica.cz/"},
-    {"id": "sodexo", "nazev": "Sodexo J&J", "url": "https://johnson-johnson.portal.sodexo.cz/",
+    {"id": "automata", "nazev": "Automat Aviatica", "url": "https://automataviatica.cz/"},
+    {"id": "sodexo", "nazev": "Khlasickej Green", "url": "https://johnson-johnson.portal.sodexo.cz/",
      "zalozni_url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden"},
     {"id": "abatis", "nazev": "Abatis", "url": "https://abatis.cz/restaurant/", "js": True},
-    {"id": "waltrovka", "nazev": "Turnovská pivnice Waltrovka", "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
+    {"id": "waltrovka", "nazev": "Turnovská Pivnice Waltrovka", "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
      "konec": ["budeme se tesit", "predkrmy"]},
 ]
 
@@ -254,7 +254,9 @@ def vlastnosti(j):
                         "zebr", "telec", "jehne", "slanin", "sunk", "sekan", "karbanat", "mlet", "uzenin",
                         "klobas", "burger", "cevap", "bucek", "kotlet", "libov", "vypeck", "biftek", "tatarak",
                         "gyros", "kebab", "chicken", "beef", "pork", "jatr", "srnci", "jelen", "masov",
-                        "drubez", "teriyaki s kur", "bacon", "salam", "parek", "rizek"]) \
+                        "drubez", "teriyaki s kur", "bacon", "salam", "parek", "rizek", "danci", "hrbet", "bazant",
+                        "kralik", "husa", "husi", "kozli", "ragu", "bolognes", "chili con", "kuratk", "jaternic",
+                        "jelit", "tlacenk", "prejt", "kapsalon", "wings", "kridla", "kridel", "pulled"]) \
            or re.search(r"\bmas(o|a|em|ove|ovy|ou)\b", t) is not None
     ryba = obsahuje(t, ["losos", "tresk", "ryb", "tunak", "pstruh", "candat", "kapr", "tilapi", "krevet",
                         "makrel", "sled", "pangas", "morsk", "okoun", "dorad"])
