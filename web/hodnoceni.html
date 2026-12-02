@@ -1,37 +1,40 @@
 <!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ohodnoť jídla · Obědy</title>
+<title>Co ti chutná · Obědy</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mut:#77746c;--line:#e4e1d8}
 *{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
 main{max-width:560px;margin:0 auto;padding:20px 16px 60px}
-a{color:inherit}
-h1{font-size:22px;margin:0 0 4px}
+a{color:inherit}h1{font-size:22px;margin:0 0 4px}
 .mut{color:var(--mut);font-size:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;margin-top:16px}
-.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 16px;cursor:pointer;font:inherit;color:inherit}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;cursor:pointer;font:inherit;color:inherit}
 .btn:hover{border-color:var(--ink)}.btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn.small{font-size:13px;padding:6px 10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sp{flex:1}
 .pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;cursor:pointer;font:inherit;color:inherit}
 .pill:hover{border-color:var(--ink)}
-input[type=text]{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:10px;width:220px}
-.dish{font-size:22px;font-weight:600;line-height:1.3;min-height:3.9em;display:flex;align-items:center}
-.src{font-size:13px;color:var(--mut);margin-top:6px}
-.stars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:18px}
-.stars button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 4px;cursor:pointer;font:inherit;color:inherit;display:flex;flex-direction:column;align-items:center;gap:2px}
-.stars button:hover{border-color:var(--ink);transform:translateY(-1px)}
-.stars b{font-size:20px}.stars span{font-size:12px;color:var(--mut);white-space:nowrap}
-.s1:hover{background:#fbe7e3}.s2:hover{background:#fdf1e2}.s3:hover{background:#f3f2ee}.s4:hover,.s5:hover{background:#e8f5ec}
-.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:14px}.bar i{display:block;height:100%;background:#1f8a4c;transition:width .2s}
-pre{background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:12px 14px;white-space:pre-wrap;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:12px 0}
-details{margin-top:10px}summary{cursor:pointer;color:var(--mut);font-size:14px}
-table{border-collapse:collapse;font-size:13px;margin-top:6px;width:100%}td{padding:3px 6px;border-bottom:1px solid var(--line)}
+input[type=text],textarea{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:10px;width:100%;background:#fff}
+.nazev{font-size:28px;font-weight:700;margin-top:16px}
+.hint{color:var(--mut);font-size:14px;min-height:1.4em}
+.volby{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}
+@media(min-width:480px){.volby{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.volby button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 6px;cursor:pointer;font:inherit;color:inherit}
+.volby button:hover{border-color:var(--ink)}
+.volby button.on{border:2px solid var(--ink);font-weight:600}
+.v0:hover,.v0.on{background:#e3f4e8}.v1:hover,.v1.on{background:#eef8f0}.v2:hover,.v2.on{background:#f3f2ee}
+.v3:hover,.v3.on{background:#fdf1e2}.v4:hover,.v4.on{background:#fbe7e3}.v5:hover,.v5.on{background:#f4d3cc}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;background:#1f8a4c;transition:width .2s}
+.alerg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:12px}
+.alerg label{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:9px 10px;cursor:pointer;font-size:15px}
+.alerg input{width:18px;height:18px}
+.alerg label:has(input:checked){border-color:var(--ink);background:#fbe7e3}
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;display:none}
 </style></head><body>
 <main>
- <div class="row"><h1>⭐ Ohodnoť jídla</h1><div style="flex:1"></div><a class="mut" href="./">← zpět na obědy</a></div>
- <p class="mut">Ukáže se vždy jedno jídlo – dej mu 1 až 5. Z hodnocení se pak samo sestaví, co máš a nemáš rád.</p>
+ <div class="row"><h1>⭐ Co ti chutná?</h1><div class="sp"></div><a class="mut" href="./">← zpět na obědy</a></div>
+ <p class="mut">30 surovin, u každé jedno kliknutí. Pak alergie a případná poznámka. Zabere to asi 3 minuty.</p>
  <div id="app" class="card"><p class="mut">Načítám…</p></div>
 </main>
 <div id="toast"></div>
@@ -39,187 +42,142 @@ table{border-collapse:collapse;font-size:13px;margin-top:6px;width:100%}td{paddi
 "use strict";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const norm=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(e._t);e._t=setTimeout(()=>e.style.display="none",2000)}
-const CIL=25;
 
-/* Vlastnosti, které se z hodnocení učí. out = slova, která pak rozumí preference.txt */
-const TAGY=[
- {id:"smazene", f:"smazene", out:"smažené"},
- {id:"maso",    f:"maso",    out:"maso"},
- {id:"ryba",    f:"ryba",    out:"ryba"},
- {id:"bezmase", f:"vege",    out:"bezmasé"},
- {id:"sladke",  f:"sladke",  out:"sladké"},
- {id:"tezka",   f:"tezka",   out:"těžké přílohy"},
- {id:"smetana", f:"smetana", out:"smetanové"},
- {id:"houby",   re:/houb|zampion|hrib|hliv|liskov/, out:"houby, žampiony, hříbky, hlíva"},
- {id:"kopr",    re:/kopr/, out:"kopr"},
- {id:"olivy",   re:/oliv/, out:"olivy"},
- {id:"koriandr",re:/koriand/, out:"koriandr"},
- {id:"knedliky",re:/knedl/, out:"knedlíky"},
- {id:"ryze",    re:/ryz|rizot|basmati/, out:"rýže, rizoto"},
- {id:"brambory",re:/bramb|grenail|batat/, out:"brambory"},
- {id:"hranolky",re:/hranol/, out:"hranolky"},
- {id:"testoviny",re:/testovin|penne|spaget|lasagn|nudle\b|nudlem|tagliat|gnocchi|noky/, out:"těstoviny, špagety, penne, nudle, noky"},
- {id:"kase",    re:/kase|pyre/, out:"kaše, pyré"},
- {id:"losos",   re:/losos/, out:"losos"},
- {id:"plody",   re:/krevet|tunak|chobot|sepi|kalamar|mus/, out:"krevety, tuňák"},
- {id:"kure",    re:/kure|kuri|chicken/, out:"kuřecí"},
- {id:"veprove", re:/vepr|krkovic|bucek|panenk|zebr|kotlet|vypeck/, out:"vepřové, vepřová, vepřový"},
- {id:"hovezi",  re:/hovez|rosten|svickov|steak|tatarak|biftek|roastbeef|licka/, out:"hovězí"},
- {id:"kachna",  re:/kach/, out:"kachna, kachní"},
- {id:"zverina", re:/zverin|kanc|danci|jelen|srnc/, out:"zvěřina, kančí, dančí, jelení"},
- {id:"vnitrnosti",re:/jatr|jazyk|drstk|srdc/, out:"játra, jazyk, dršťky"},
- {id:"uzeniny", re:/uzen|slanin|klobas|parek|park|salam|sunk|jatern|jelit|tlacenk|sekan/, out:"uzeniny, párky, klobásy, salám, šunka, sekaná"},
- {id:"syr",     re:/syr|hermelin|eidam|parmez|grana|cheddar|mozzarel|halloum|feta|gorgonz|brynz|gouda/, out:"sýr"},
- {id:"rajcata", re:/rajsk|rajc|tomat|bolognes/, out:"rajská, rajčata"},
- {id:"zeli",    re:/zeli|kysan|coleslaw|kimchi/, out:"zelí"},
- {id:"spenat",  re:/spenat/, out:"špenát"},
- {id:"lusteniny",re:/cock|fazol(?!k)|cizrn|hummus|falafel|hrach|dhal/, out:"čočka, fazole, cizrna"},
- {id:"vejce",   re:/vejc|vejce/, out:"vejce"},
- {id:"palive",  re:/chilli|pikant|paliv|kari|curry|jalapen|srirach/, out:"pikantní, chilli, kari"},
- {id:"asijske", re:/thaj|pad thai|wok|teriyaki|ramen|\bpho\b|sushi|poke|kimchi|korejsk|japonsk|indick/, out:"wok, thajské, teriyaki, ramen"},
- {id:"mexicke", re:/tortil|burrito|quesad|chilli con|nacho|mexick/, out:"tortilla, burrito, quesadilla"},
- {id:"burger",  re:/burger/, out:"burger"},
- {id:"pizza",   re:/pizza/, out:"pizza"},
- {id:"cesnek",  re:/cesn/, out:"česnek"},
- {id:"gulas",   re:/gulas|segedin|znojem|rajska omack/, out:"guláš"},
- {id:"omacky",  re:/omack|svickov|koprov|rajsk/, out:"omáčka"},
+/* n = název, h = nápověda, out = slova pro preference.txt (podle nich se hledá v názvech jídel) */
+const SUROVINY=[
+ {n:"Koriandr",h:"čerstvá bylinka v asijské a mexické kuchyni",out:"koriandr"},
+ {n:"Kopr",h:"koprovka, kulajda, kopr v salátech",out:"kopr"},
+ {n:"Olivy",h:"",out:"olivy"},
+ {n:"Houby",h:"žampiony, hříbky, hlíva, lišky",out:"houby (žampiony, hříbky, hlíva, lišky)"},
+ {n:"Sýrové omáčky",h:"sýrová, gorgonzolová, čtyři sýry",out:"sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry)"},
+ {n:"Plísňové sýry",h:"hermelín, niva, gorgonzola",out:"plísňové sýry (hermelín, niva, gorgonzola, plísňový)"},
+ {n:"Játra a vnitřnosti",h:"játra, jazyk, dršťky",out:"vnitřnosti (játra, jazyk, dršťky)"},
+ {n:"Krevety a mořské plody",h:"krevety, mušle, kalamáry, chobotnice",out:"mořské plody (krevety, mušle, kalamáry, chobotnice)"},
+ {n:"Pálivé",h:"chilli, kari, pikantní omáčky",out:"pálivé (pikantní, chilli, kari)"},
+ {n:"Česnek",h:"výrazně česnekové jídlo",out:"česnek"},
+ {n:"Cibule",h:"cibulka, cibulová omáčka, smažená cibulka",out:"cibule (cibulka, cibulový)"},
+ {n:"Kmín",h:"",out:"kmín"},
+ {n:"Červená řepa",h:"",out:"červená řepa (řepa, řepy, řepou)"},
+ {n:"Kysané zelí",h:"",out:"kysané zelí (zelí, zelný)"},
+ {n:"Avokádo",h:"avokádo, guacamole",out:"avokádo (guacamole)"},
+ {n:"Kuřecí",h:"",out:"kuřecí (kuře)"},
+ {n:"Vepřové",h:"krkovička, panenka, bůček, výpečky",out:"vepřové (krkovička, panenka, bůček, výpečky)"},
+ {n:"Hovězí",h:"svíčková, roštěná, steak, guláš",out:"hovězí (svíčková, roštěná, roastbeef, hovězího)"},
+ {n:"Zvěřina a kachna",h:"kančí, jelení, dančí, kachna",out:"zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí)"},
+ {n:"Uzeniny",h:"párky, klobása, šunka, slanina, salám",out:"uzeniny (párky, klobása, šunka, slanina, salám)"},
+ {n:"Losos",h:"",out:"losos"},
+ {n:"Ostatní ryby",h:"treska, pstruh, tuňák, candát",out:"ostatní ryby (treska, pstruh, tuňák, candát, kapr)"},
+ {n:"Knedlíky",h:"houskové, bramborové",out:"knedlíky"},
+ {n:"Rýže",h:"i rizoto",out:"rýže (rizoto)"},
+ {n:"Brambory a kaše",h:"vařené, pečené, kaše, pyré",out:"brambory (kaše, pyré)"},
+ {n:"Těstoviny",h:"špagety, penne, nudle, lasagne, gnocchi",out:"těstoviny (špagety, penne, nudle, lasagne, gnocchi)"},
+ {n:"Hranolky a krokety",h:"",out:"hranolky (krokety)"},
+ {n:"Smažené",h:"řízek, smažák, obalované, v trojobalu",out:"smažené"},
+ {n:"Smetanové omáčky",h:"svíčková, koprovka, na smetaně",out:"smetanové omáčky (smetanová, smetaně, svíčková)"},
+ {n:"Luštěniny",h:"čočka, fazole, cizrna",out:"luštěniny (čočka, fazole, cizrna)"},
 ];
-function tagyJidla(j){const n=norm(j.nazev);return TAGY.filter(t=>t.f?j.f&&j.f[t.f]:t.re.test(n)).map(t=>t.id)}
+const VOLBY=[["chce","😍 Miluju"],["spíš ano","🙂 Spíš ano"],["","😐 Je mi to jedno"],["spíš ne","😕 Spíš ne"],["nejí","🙅 Nejím"],["NEEXISTUJE","💀 NEEXISTUJE"]];
+const ALERGENY=[["lepek","Lepek",1],["laktóza","Laktóza / mléko",7],["vejce","Vejce",3],["ryby","Ryby",4],["korýši","Korýši a měkkýši",2],["arašídy","Arašídy",5],["ořechy","Ořechy",8],["sója","Sója",6],["celer","Celer",9],["hořčice","Hořčice",10],["sezam","Sezam",11],["siřičitany","Siřičitany",12],["vlčí bob","Vlčí bob",13]];
 
-let ZASOBNIK=[], JMENA=[], kdo=null, stav=null, aktualni=null;
-const klic=()=>"obedy_hodnoceni_"+kdo;
-function uloz(){store.set(klic(),stav)}
+let JMENA=[], kdo=null, st=null, krok=0;
+const K=()=>"obedy_suroviny_"+kdo, uloz=()=>store.set(K(),st);
+const POCET=SUROVINY.length; // kroky: 0..POCET-1 suroviny, POCET alergie, POCET+1 poznámka, POCET+2 výsledek
 
-function vyberDalsi(){
-  const hodnocene=new Set(Object.keys(stav.h)), preskocene=new Set(stav.skip||[]);
-  const videno={}; for(const id of hodnocene){const j=ZASOBNIK.find(x=>x.id===id); if(j) for(const t of j.tagy) videno[t]=(videno[t]||0)+1}
-  const kand=ZASOBNIK.filter(j=>!hodnocene.has(j.id)&&!preskocene.has(j.id));
-  if(!kand.length) return null;
-  let nej=null,nejS=-1;
-  for(const j of kand){ let s=Math.random()*0.6; for(const t of j.tagy) s+=1/(1+(videno[t]||0)*1.5); if(s>nejS){nejS=s;nej=j} }
-  return nej;
-}
-
-/* ---------- vyhodnocení ---------- */
-function resit(A,b){ // Gaussova eliminace, A je n×n
-  const n=b.length; A=A.map((r,i)=>[...r,b[i]]);
-  for(let c=0;c<n;c++){let p=c;for(let r=c+1;r<n;r++)if(Math.abs(A[r][c])>Math.abs(A[p][c]))p=r;[A[c],A[p]]=[A[p],A[c]];
-    const d=A[c][c]||1e-9;for(let r=0;r<n;r++)if(r!==c){const f=A[r][c]/d;for(let k=c;k<=n;k++)A[r][k]-=f*A[c][k]}}
-  return A.map((r,i)=>r[n]/(r[i]||1e-9));
-}
-function vyhodnot(){
-  const h=stav.h, ids=Object.keys(h).filter(id=>ZASOBNIK.some(x=>x.id===id)); if(!ids.length) return {text:"",tab:[],kand:[]};
-  const M=ids.reduce((a,id)=>a+h[id],0)/ids.length;
-  const per={}; ids.forEach(id=>{for(const t of ZASOBNIK.find(x=>x.id===id).tagy)(per[t]=per[t]||[]).push(h[id])});
-  // ridge regrese: hodnocení ≈ průměr + součet vah vlastností → vina se rozdělí mezi vlastnosti
-  const tg=TAGY.filter(t=>per[t.id]).map(t=>t.id), k=tg.length, L=0.5;
-  const X=ids.map(id=>{const s=new Set(ZASOBNIK.find(x=>x.id===id).tagy);return tg.map(t=>s.has(t)?1:0)}), y=ids.map(id=>h[id]-M);
-  const A=tg.map((_,i)=>tg.map((_,j)=>X.reduce((a,r)=>a+r[i]*r[j],0)+(i===j?L:0))), bb=tg.map((_,i)=>X.reduce((a,r,ri)=>a+r[i]*y[ri],0));
-  const w=k?resit(A,bb):[];
-  const sk={chce:[],"spíš ano":[],"spíš ne":[],nejí:[],NEEXISTUJE:[]}, tab=[], kand=[];
-  tg.forEach((id,i)=>{const t=TAGY.find(x=>x.id===id), r=per[id], n=r.length, avg=r.reduce((a,b)=>a+b,0)/n, wi=Math.round(w[i]*100)/100;
-    let kam=null;
-    const potv=(stav.potvrzeno||{})[id];
-    if(potv!==undefined){ if(potv) sk[potv].push({out:t.out,w:9}); tab.push({t:t.out.split(",")[0],n,avg:Math.round(avg*10)/10,w:wi,kam:(potv||"je mi to jedno")+" ✔"}); kand.push(null); return; }
-    if(n>=1&&(Math.abs(wi)>=0.4||avg<=1.5||avg>=4.6)) kand.push({id,label:t.out.split(",")[0],w:wi,n,avg,sila:Math.max(Math.abs(wi),Math.abs(avg-M))*(n>=2?1:0.7)});
-    if(n>=2&&wi<=-1.5&&avg<=1.5) kam="NEEXISTUJE";
-    else if(n>=2&&wi<=-1.0) kam="nejí";
-    else if(n>=2&&wi<=-0.5) kam="spíš ne";
-    else if(n>=2&&wi>=1.0&&avg>=4) kam="chce";
-    else if(n>=2&&wi>=0.5) kam="spíš ano";
-    if(kam) sk[kam].push({out:t.out,w:Math.abs(wi)});
-    tab.push({t:t.out.split(",")[0],n,avg:Math.round(avg*10)/10,w:wi,kam:kam||"–"});
-  });
-  const masoR=per.maso||[]; let veg=false;
-  if(masoR.length>=3&&masoR.reduce((a,b)=>a+b,0)/masoR.length<=1.6){veg=true;for(const k2 in sk)sk[k2]=sk[k2].filter(x=>x.out!=="maso")}
-  let text=kdo+":\n";
-  for(const k2 of ["chce","spíš ano","spíš ne","nejí","NEEXISTUJE"]){
-    let pol=sk[k2].sort((a,b)=>b.w-a.w).slice(0,6).map(x=>x.out);
-    if(k2==="nejí"&&veg) pol.unshift("vegetarián");
-    if(pol.length) text+=`  ${k2}: ${pol.join(", ")}\n`;
-  }
-  if(text===kdo+":\n") text+="  (zatím nic výrazného – ohodnoť ještě pár jídel)\n";
-  tab.sort((a,b)=>a.w-b.w);
-  const k3=kand.filter(Boolean).sort((a,b)=>b.sila-a.sila).slice(0,10);
-  return {text,tab,kand:k3};
-}
-
-/* ---------- obrazovky ---------- */
 function obrazovkaJmeno(){
   $("#app").innerHTML=`<b>Kdo jsi?</b><div class="row" style="margin-top:10px">${JMENA.map(j=>`<button class="pill" data-jm="${esc(j)}">${esc(j)}</button>`).join("")}</div>
-   <div class="row" style="margin-top:14px"><input type="text" id="jine" placeholder="nebo napiš svoje jméno" maxlength="40"><button class="btn" id="ok">Pokračovat</button></div>`;
+   <div class="row" style="margin-top:14px;flex-wrap:nowrap"><input type="text" id="jine" placeholder="nebo napiš svoje jméno" maxlength="40"><button class="btn" id="ok">Dál</button></div>`;
   $("#app").querySelectorAll("[data-jm]").forEach(b=>b.onclick=()=>start(b.dataset.jm));
   const go=()=>{const v=$("#jine").value.trim(); if(v) start(v)};
   $("#ok").onclick=go; $("#jine").onkeydown=e=>{if(e.key==="Enter")go()};
 }
-function start(j){kdo=j; store.set("obedy_hodnoti",kdo); stav=store.get(klic(),null)||{h:{},skip:[]}; dalsi()}
-function dalsi(){
-  const n=Object.keys(stav.h).length;
-  if(n>=CIL && !stav.pokracovat) return vysledek();
-  aktualni=vyberDalsi(); if(!aktualni) return vysledek();
-  const cil=stav.pokracovat?Math.max(n+1,CIL):CIL;
-  $("#app").innerHTML=`<div class="row mut"><span>${esc(kdo)} · ${n} / ${cil}</span><div style="flex:1"></div>${n>=8?`<button class="btn" id="hotovo" style="padding:6px 12px">Ukázat výsledek</button>`:""}</div>
-   <div class="bar"><i style="width:${Math.min(100,n/cil*100)}%"></i></div>
-   <div class="dish" style="margin-top:18px">${esc(aktualni.nazev)}</div>
-   <div class="src">${aktualni.zdroj?"z menu: "+esc(aktualni.zdroj):"typické polední jídlo"}</div>
-   <div class="stars">${[["Fuj",1],["Spíš ne",2],["Ujde",3],["Dobré",4],["Top",5]].map(([l,v])=>`<button class="s${v}" data-r="${v}"><b>${v}★</b><span>${l}</span></button>`).join("")}</div>
-   <div class="row" style="margin-top:14px"><button class="btn" id="skip">Nevím / přeskočit</button>${n?`<button class="btn" id="zpet">↶ Vrátit poslední</button>`:""}<div style="flex:1"></div><button class="btn" id="jinyclovek" style="font-size:13px;padding:6px 10px">Změnit jméno</button></div>
-   <p class="mut" style="margin-top:10px;font-size:12px">Tip: na počítači můžeš hodnotit klávesami 1–5, mezerník = přeskočit.</p>`;
-  $("#app").querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>hodnot(+b.dataset.r));
-  $("#skip").onclick=()=>{stav.skip.push(aktualni.id);uloz();dalsi()};
-  const z=$("#zpet"); if(z) z.onclick=()=>{const last=stav.poradi?.pop(); if(last){delete stav.h[last];uloz();dalsi()}};
-  const hb=$("#hotovo"); if(hb) hb.onclick=vysledek;
-  $("#jinyclovek").onclick=obrazovkaJmeno;
+function start(j){
+  kdo=j; store.set("obedy_hodnoti",kdo);
+  st=store.get(K(),null)||{v:{},pozn:{},alerg:[],alergJine:"",poznamka:""};
+  krok=SUROVINY.findIndex(s=>!(s.n in st.v)); if(krok<0) krok=POCET+2;
+  ukaz();
 }
-function hodnot(r){stav.h[aktualni.id]=r;(stav.poradi=stav.poradi||[]).push(aktualni.id);uloz();dalsi()}
+function ukaz(){ if(krok<POCET) surovina(); else if(krok===POCET) alergie(); else if(krok===POCET+1) poznamka(); else vysledek(); }
+function hlavicka(){
+  const hotovo=Math.min(krok,POCET+2);
+  return `<div class="row mut"><span>${esc(kdo)} · ${krok<POCET?`${krok+1} / ${POCET}`:krok===POCET?"alergie":krok===POCET+1?"poznámka":"hotovo"}</span><div class="sp"></div><button class="btn small" id="jinyclovek">Změnit jméno</button></div>
+   <div class="bar"><i style="width:${hotovo/(POCET+2)*100}%"></i></div>`;
+}
+function spolecne(){ const b=$("#jinyclovek"); if(b) b.onclick=obrazovkaJmeno; const z=$("#zpet"); if(z) z.onclick=()=>{krok=Math.max(0,krok-1);ukaz()}; }
+
+function surovina(){
+  const s=SUROVINY[krok], cur=st.v[s.n], pz=st.pozn[s.n]||"";
+  $("#app").innerHTML=hlavicka()+`
+   <div class="nazev">${esc(s.n)}</div><div class="hint">${esc(s.h)}</div>
+   <div class="volby">${VOLBY.map(([v,l],i)=>`<button class="v${i} ${cur===v?"on":""}" data-i="${i}">${l}</button>`).join("")}</div>
+   <div style="margin-top:12px">${pz?"":`<button class="btn small" id="pzbtn">📝 Přidat poznámku</button>`}
+     <div id="pzbox" style="${pz?"":"display:none"}"><input type="text" id="pz" maxlength="140" placeholder="např. jen čerstvý mi vadí, sušený ok" value="${esc(pz)}"></div></div>
+   <div class="row" style="margin-top:14px">${krok?`<button class="btn" id="zpet">← Zpět</button>`:""}<div class="sp"></div>${cur!==undefined?`<button class="btn" id="dal">Dál →</button>`:""}</div>
+   <p class="mut" style="font-size:12px;margin-bottom:0">Na počítači: klávesy 1–6.</p>`;
+  const ulozPz=()=>{const v=($("#pz")?.value||"").trim(); if(v) st.pozn[s.n]=v; else delete st.pozn[s.n];};
+  $("#app").querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{ulozPz();st.v[s.n]=VOLBY[+b.dataset.i][0];uloz();krok++;ukaz()});
+  const pb=$("#pzbtn"); if(pb) pb.onclick=()=>{$("#pzbox").style.display="";pb.remove();$("#pz").focus()};
+  $("#pz").oninput=()=>{ulozPz();uloz()};
+  const d=$("#dal"); if(d) d.onclick=()=>{ulozPz();uloz();krok++;ukaz()};
+  spolecne();
+}
 document.addEventListener("keydown",e=>{
-  if(!aktualni||!document.querySelector(".stars")||e.target.tagName==="INPUT") return;
-  if(/^[1-5]$/.test(e.key)) hodnot(+e.key); else if(e.key===" "){e.preventDefault();stav.skip.push(aktualni.id);uloz();dalsi()}
+  if(krok>=POCET||!kdo||!$(".volby")||e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA") return;
+  if(/^[1-6]$/.test(e.key)) $(`.volby [data-i="${+e.key-1}"]`).click();
 });
-const VOLBY=[["chce","😍 Miluju"],["spíš ano","🙂 Spíš ano"],[null,"😐 Je mi to jedno"],["spíš ne","😕 Spíš ne"],["nejí","🙅 Nejím"],["NEEXISTUJE","💀 NEEXISTUJE"]];
-function odhad(k){return k.w>=1&&k.avg>=4?"chce":k.w>=0.4?"spíš ano":k.w<=-1.5&&k.avg<=1.5?"NEEXISTUJE":k.w<=-1||k.avg<=1.5?"nejí":k.w<=-0.4?"spíš ne":null}
-function doptej(){
-  const MAXQ=10, hotovo=stav.doptano||0;
-  const {kand}=vyhodnot(); const k=kand[0];
-  if(!k||hotovo>=MAXQ) return vysledek(true);
-  if(!stav.celkemQ) stav.celkemQ=Math.min(MAXQ,kand.length);
-  const tip=odhad(k), celkem=Math.max(stav.celkemQ,hotovo+1);
-  $("#app").innerHTML=`<div class="row mut"><span>Ještě pár rychlých otázek · ${hotovo+1} / ${celkem}</span><div style="flex:1"></div><button class="btn" id="preskocVse" style="padding:6px 12px">Přeskočit otázky</button></div>
-   <div class="dish" style="margin-top:12px;min-height:2.2em">${esc(k.label.charAt(0).toUpperCase()+k.label.slice(1))}?</div>
-   <p class="mut" style="margin:0">Podle hodnocení to vypadá na: <b>${esc(VOLBY.find(v=>v[0]===tip)[1])}</b> (${k.n}× v jídlech, průměr ${Math.round(k.avg*10)/10} ★)</p>
-   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:16px">${VOLBY.map(([v,l],i)=>`<button class="btn" data-v="${i}" style="${v===tip?"border-color:#1d1d1b;font-weight:600":""}">${l}</button>`).join("")}</div>`;
-  $("#app").querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{stav.potvrzeno=stav.potvrzeno||{};stav.potvrzeno[k.id]=VOLBY[+b.dataset.v][0];stav.doptano=(stav.doptano||0)+1;uloz();doptej()});
-  $("#preskocVse").onclick=()=>vysledek(true);
+
+function alergie(){
+  $("#app").innerHTML=hlavicka()+`
+   <div class="nazev" style="font-size:24px">Alergie a nesnášenlivosti</div>
+   <div class="hint">Zaškrtni, co nesmíš. Když nic, klikni rovnou na Dál.</div>
+   <div class="alerg">${ALERGENY.map(([k,l])=>`<label><input type="checkbox" value="${esc(k)}" ${st.alerg.includes(k)?"checked":""}>${esc(l)}</label>`).join("")}</div>
+   <div style="margin-top:10px"><input type="text" id="ajine" maxlength="140" placeholder="jiná alergie nebo upřesnění (nepovinné)" value="${esc(st.alergJine)}"></div>
+   <div class="row" style="margin-top:14px"><button class="btn" id="zpet">← Zpět</button><div class="sp"></div><button class="btn pri" id="dal">Dál →</button></div>`;
+  const ul=()=>{st.alerg=[...$("#app").querySelectorAll(".alerg input:checked")].map(i=>i.value);st.alergJine=$("#ajine").value.trim();uloz()};
+  $("#app").querySelectorAll(".alerg input").forEach(i=>i.onchange=ul); $("#ajine").oninput=ul;
+  $("#dal").onclick=()=>{ul();krok++;ukaz()}; spolecne();
 }
-function vysledek(poDoptani){
-  aktualni=null;
-  if(!poDoptani) return doptej();
-  const {text,tab}=vyhodnot(), n=Object.keys(stav.h).length;
-  $("#app").innerHTML=`<b>Hotovo, díky! 🎉</b><p class="mut">Ohodnoceno ${n} jídel. Z toho vychází tohle. Když něco nesedí, klidně to tady přepiš, a pak zkopíruj a pošli:</p>
-   <textarea id="vystup" rows="7" style="width:100%;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:10px;padding:12px;background:#fbfaf7;margin:8px 0">${esc(text)}</textarea>
-   <div class="row"><button class="btn pri" id="kopir">📋 Zkopírovat</button>${navigator.share?`<button class="btn" id="sdilet">📤 Poslat</button>`:""}<button class="btn" id="dal">Hodnotit dál (zpřesní to)</button></div>
-   <details><summary>Jak to vyšlo podrobně</summary><table>${tab.map(r=>`<tr><td>${esc(r.t)}</td><td>${r.n}×</td><td>průměr ${r.avg}</td><td>vliv ${r.w>0?"+":""}${r.w}</td><td>${esc(r.kam)}</td></tr>`).join("")}</table>
-   <p class="mut" style="font-size:12px">„Vliv“ = o kolik hvězd daná věc hodnocení průměrně zvedá nebo sráží. Do seznamu jde jen to, co bylo aspoň ve 2 jídlech, a max. 6 věcí na řádek.</p></details>
-   <div class="row" style="margin-top:16px">${Object.keys(stav.potvrzeno||{}).length?`<button class="btn" id="poopr" style="font-size:13px">Odpovědět na otázky znovu</button>`:""}<button class="btn" id="znovu" style="font-size:13px">Začít znovu</button><button class="btn" id="jinyclovek" style="font-size:13px">Jiný člověk</button></div>`;
+function poznamka(){
+  $("#app").innerHTML=hlavicka()+`
+   <div class="nazev" style="font-size:24px">Ještě něco?</div>
+   <div class="hint">Cokoliv dalšího, co tě napadne – co máš rád, co nesneseš, jak se stravuješ… (nepovinné)</div>
+   <textarea id="pozn" rows="4" maxlength="600" style="margin-top:12px" placeholder="např. snažím se jíst víc bílkovin, nemám rád sladké k obědu…">${esc(st.poznamka)}</textarea>
+   <div class="row" style="margin-top:14px"><button class="btn" id="zpet">← Zpět</button><div class="sp"></div><button class="btn pri" id="dal">Ukázat výsledek →</button></div>`;
+  $("#pozn").oninput=()=>{st.poznamka=$("#pozn").value;uloz()};
+  $("#dal").onclick=()=>{krok++;ukaz()}; spolecne();
+}
+function sestav(){
+  const sk={chce:[],"spíš ano":[],"spíš ne":[],nejí:[],NEEXISTUJE:[]};
+  for(const s of SUROVINY){const v=st.v[s.n]; if(v) sk[v].push(s.out)}
+  let t=kdo+":\n";
+  for(const k of ["chce","spíš ano","spíš ne","nejí","NEEXISTUJE"]) if(sk[k].length) t+=`  ${k}: ${sk[k].join(", ")}\n`;
+  const al=[...st.alerg]; if(st.alergJine) al.push(st.alergJine);
+  if(al.length) t+=`  alergie: ${al.join(", ")}\n`;
+  const pz=Object.entries(st.pozn).map(([n,p])=>`${n} – ${p}`); if(st.poznamka.trim()) pz.push(st.poznamka.trim().replace(/\s*\n\s*/g," "));
+  if(pz.length) t+=`  poznámka: ${pz.join("; ")}\n`;
+  return t;
+}
+function vysledek(){
+  const text=sestav(), nevyplneno=SUROVINY.filter(s=>!(s.n in st.v)).length;
+  $("#app").innerHTML=hlavicka()+`
+   <div class="nazev" style="font-size:24px">Hotovo, díky! 🎉</div>
+   <p class="mut">${nevyplneno?`(${nevyplneno} surovin jsi přeskočil – nevadí.) `:""}Tohle zkopíruj a pošli. Když chceš, můžeš to tu ještě přepsat.</p>
+   <textarea id="vystup" rows="10" style="font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fbfaf7">${esc(text)}</textarea>
+   <div class="row" style="margin-top:10px"><button class="btn pri" id="kopir">📋 Zkopírovat</button>${navigator.share?`<button class="btn" id="sdilet">📤 Poslat</button>`:""}<div class="sp"></div><button class="btn" id="zpet">← Upravit odpovědi</button></div>
+   <div class="row" style="margin-top:14px"><button class="btn small" id="znovu">Začít znovu</button></div>`;
   $("#kopir").onclick=async()=>{const t=$("#vystup").value;try{await navigator.clipboard.writeText(t);toast("Zkopírováno")}catch(e){$("#vystup").select();toast("Označeno – zkopíruj Ctrl+C")}};
   const sd=$("#sdilet"); if(sd) sd.onclick=()=>navigator.share({text:$("#vystup").value}).catch(()=>{});
-  $("#dal").onclick=()=>{stav.pokracovat=true;stav.doptano=0;stav.celkemQ=0;uloz();dalsi()};
-  const po=$("#poopr"); if(po) po.onclick=()=>{stav.potvrzeno={};stav.doptano=0;stav.celkemQ=0;uloz();doptej()};
-  $("#znovu").onclick=()=>{if(confirm("Smazat všechna hodnocení a začít znovu?")){stav={h:{},skip:[]};uloz();dalsi()}};
-  $("#jinyclovek").onclick=obrazovkaJmeno;
+  spolecne(); $("#zpet").onclick=()=>{krok=0;ukaz()};
+  $("#znovu").onclick=()=>{if(confirm("Smazat odpovědi a začít znovu?")){st={v:{},pozn:{},alerg:[],alergJine:"",poznamka:""};uloz();krok=0;ukaz()}};
 }
 
 (async()=>{
   try{
-    const t="?t="+Date.now();
-    const [z,p]=await Promise.all([fetch("jidla.json"+t).then(r=>r.json()),fetch("preference.txt"+t).then(r=>r.ok?r.text():"").catch(()=>"")]);
-    ZASOBNIK=z.filter(j=>j.kategorie!=="Polévka").map(j=>({...j,id:norm(j.nazev).slice(0,90),tagy:tagyJidla(j)}));
-    JMENA=[...p.split(/\r?\n/)].filter(l=>/^\S.*:\s*$/.test(l)&&!l.startsWith("#")).map(l=>l.trim().slice(0,-1).trim());
-    const posledni=store.get("obedy_hodnoti",null);
-    if(posledni) start(posledni); else obrazovkaJmeno();
-  }catch(e){$("#app").innerHTML=`<p>Nepodařilo se načíst jídla: ${esc(e.message)}</p>`}
+    const p=await fetch("preference.txt?t="+Date.now()).then(r=>r.ok?r.text():"").catch(()=>"");
+    JMENA=p.split(/\r?\n/).filter(l=>/^\S.*:\s*$/.test(l)&&!l.startsWith("#")).map(l=>l.trim().slice(0,-1).trim());
+  }catch(e){}
+  const posledni=store.get("obedy_hodnoti",null);
+  if(posledni) start(posledni); else obrazovkaJmeno();
 })();
 </script></body></html>

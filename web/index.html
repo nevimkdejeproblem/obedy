@@ -45,7 +45,7 @@ textarea{width:100%;font:13px ui-monospace,monospace}
  <div class="row"><h1>🍽 Obědy</h1><div class="row" id="dny"></div><div class="spacer"></div><span class="mut" id="cas"></span></div>
  <div class="row" style="margin-top:10px"><span class="mut">Kdo jsi:</span><div class="row" id="lide"></div>
   <button class="btn" id="nastaveni" style="display:none">⚙ moje preference</button>
-  <div class="spacer"></div><a class="btn" href="hodnoceni.html">⭐ Ohodnoť jídla</a></div>
+  <div class="spacer"></div><a class="btn" href="hodnoceni.html">⭐ Co ti chutná?</a></div>
 </header>
 <main><div id="tip"></div><div class="grid" id="grid"><p class="mut">Načítám…</p></div>
 <p class="mut" style="margin-top:20px">Makra (B bílkoviny · S sacharidy · T tuky) jsou hrubý odhad podle názvu a gramáže, ne údaje restaurace.
@@ -97,10 +97,12 @@ function parsePrefs(txt){
     const z = fuj ? -1 : /^spisne|^radejine|^mene/.test(kk) ? -0.25 : /^spisano|^radeji|^vice/.test(kk) ? 0.5
             : /^(ne|neji|nechce|nemusi|nesnasi|vyhyba)/.test(kk) ? -1 : /^(chce|ji|miluje|preferuje|ano|rad)/.test(kk) ? 1 : 0;
     if(!z) continue;
-    for(const term of val.split(/[,;]/).map(s=>s.trim()).filter(Boolean)){
-      const t=norm(term); const sk=SKUPINY.find(([re])=>re.test(t));
+    for(const term of val.split(/[,;](?![^()]*\))/).map(s=>s.trim()).filter(Boolean)){
+      const mz=term.match(/^([^(]*)\(([^)]*)\)\s*$/);           // "houby (žampiony, hříbky)" = jedna položka se synonymy
+      const hlavni=(mz?mz[1]:term).trim(), syn=mz?mz[2].split(/[,;]/).map(s=>s.trim()).filter(Boolean):[];
+      const t=norm(hlavni); const sk=mz?null:SKUPINY.find(([re])=>re.test(t));
       if(sk) sk[1](p,z);
-      else {p.slova.push({k:kmen(term),z,t:term,fuj}); p.pravidla.push((fuj?"NEEXISTUJE 💀: ":stitek(z))+term+" (hledá v názvu)")}
+      else {p.slova.push({k:[hlavni,...syn].map(kmen).filter(x=>x.length>=3),z,t:hlavni,fuj}); p.pravidla.push((fuj?"NEEXISTUJE 💀: ":stitek(z))+term+" (hledá v názvu)")}
       if(z<0 && /^(hranol|kroket|rizek)/.test(t)) {} // stačí slovo, smažené pokrývá skupina
     }
   }
@@ -129,7 +131,7 @@ function skore(j,p){
     if(j.f?.maso||j.f?.ryba){ if(g>=40) why.push("+hodně bílkovin"); }
     else if(b>=0.5) why.push("+bílkoviny"); }
   const n=norm(j.nazev);
-  for(const w of p.slova) if(w.k.length>=3 && n.includes(w.k)){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t); if(w.fuj) fuj=true}
+  for(const w of p.slova) if(w.k.some(k=>n.includes(k))){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t); if(w.fuj) fuj=true}
   if(p.max_cena && j.cena>p.max_cena){s-=3; why.push("−cena")}
   return {s:Math.round(s*10)/10, why, fuj};
 }
