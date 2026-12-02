@@ -60,8 +60,18 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept-Language": "cs,en;q=0.8"}
 
 def stahni(url: str) -> str:
-    r = requests.get(url, headers=UA, timeout=20)
-    r.raise_for_status()
+    import time
+    r = None
+    for pokus in range(3):
+        try:
+            r = requests.get(url, headers=UA, timeout=25)
+            r.raise_for_status()
+            if len(r.content) > 500:
+                break
+        except Exception:
+            if pokus == 2:
+                raise
+        time.sleep(3 + 4 * pokus)
     if r.content[:5] == b"%PDF-" or "pdf" in r.headers.get("Content-Type", ""):
         import io
         from pypdf import PdfReader
@@ -92,7 +102,8 @@ def stahni_js(url: str) -> str:
         html = pg.content()
         b.close()
         if "Kč" not in html and posledni:
-            raise posledni
+            text = re.sub(r"\s+", " ", BeautifulSoup(html, "html.parser").get_text(" "))[:300]
+            raise RuntimeError(f"{posledni.__class__.__name__}; stránka ukazovala: {text!r}")
         return html
 
 BLOKY = ["p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "div", "section", "article",
@@ -416,6 +427,11 @@ def main():
     vysledek = {"nacteno": ted.strftime("%Y-%m-%dT%H:%M"), "dnes": dnes.isoformat(),
                 "restaurace": []}
     debug = []
+    zaloha_soubor = DATA / "posledni_uspesne.json"
+    try:
+        predchozi = json.loads(zaloha_soubor.read_text(encoding="utf-8"))
+    except Exception:
+        predchozi = {}
     for r in RESTAURACE:
         info = {"id": r["id"], "nazev": r["nazev"], "url": r["url"], "dny": {}, "chyba": None}
         try:
@@ -424,10 +440,21 @@ def main():
                 info["chyba"] = "Menu se nepodařilo najít (možná se změnil web restaurace)."
         except Exception as e:
             info["chyba"] = f"Načtení selhalo: {str(e)[:200]}"
+        stare = predchozi.get(r["id"])
+        if info["chyba"] and stare:
+            platne = {d: j for d, j in stare.get("dny", {}).items() if d >= dnes.isoformat()}
+            if platne:
+                debug.append(f"({r['nazev']}: použito menu z {stare['stazeno']}, chyba: {info['chyba']})")
+                info["dny"] = platne
+                info["zaloha"] = stare["stazeno"]
+                info["chyba"] = None
+        elif info["dny"]:
+            predchozi[r["id"]] = {"stazeno": vysledek["nacteno"], "dny": info["dny"]}
         vysledek["restaurace"].append(info)
         n = sum(len(v) for v in info["dny"].values())
         print(f"{r['nazev']}: {info['chyba'] or str(n) + ' jídel'}")
     (DATA / "menu.json").write_text(json.dumps(vysledek, ensure_ascii=False, indent=1), encoding="utf-8")
+    zaloha_soubor.write_text(json.dumps(predchozi, ensure_ascii=False), encoding="utf-8")
     uloz_zasobnik(vysledek)
     (DATA / "debug.txt").write_text("\n\n".join(debug), encoding="utf-8")
 
