@@ -77,8 +77,9 @@ const SKUPINY=[ // [regex na normalizovaný výraz, akce]
   [/^smetan|^omack|^syrov/, (p,z)=>feat(p,"smetana",z)],
   [/^polevk/, (p,z)=>feat(p,"polevka",z)],
 ];
-function feat(p,k,z){p.vahy[k]+=(z<0?(k==="smazene"?8:4):2)*z;p.pravidla.push((z>0?"chce: ":"nejí: ")+POPISKY[k])}
-function kmen(t){t=norm(t);return t.length>5?t.replace(/(ky|ty|ny|ly|ry|y|a|e|i|o|u|ek|ik)$/,""):t}
+function stitek(z){return z>=1?"chce: ":z>0?"spíš ano: ":z<=-1?"nejí: ":"spíš ne: "}
+function feat(p,k,z){p.vahy[k]+=(z<0?(k==="smazene"?8:4):2)*z;p.pravidla.push(stitek(z)+POPISKY[k])}
+function kmen(t){t=norm(t);return t.length>=5?t.replace(/[aeiouy]$/,""):t}
 function novyProfil(jmeno){return {jmeno,vahy:{smazene:0,maso:0,ryba:0,vege:0,sladke:0,tezka:0,smetana:0,polevka:0},bilkoviny:0,max_cena:null,slova:[],pravidla:[],poznamka:""}}
 function parsePrefs(txt){
   const out={}; let p=null;
@@ -90,12 +91,14 @@ function parsePrefs(txt){
     const klic=norm(m[1]), val=m[2].trim();
     if(klic.startsWith("max")){const n=parseInt(val);if(n){p.max_cena=n;p.pravidla.push("max. "+n+" Kč")}continue}
     if(klic.startsWith("pozn")){p.poznamka=val;continue}
-    const z = /^(ne|neji|nechce|nemusi|nesnasi|vyhyba)/.test(klic.replace(/\s/g,"")) ? -1 : /^(chce|ji|miluje|preferuje|ano|rad)/.test(klic.replace(/\s/g,"")) ? 1 : 0;
+    const kk=klic.replace(/\s/g,"");
+    const z = /^spisne|^radejine|^mene/.test(kk) ? -0.25 : /^spisano|^radeji|^vice/.test(kk) ? 0.5
+            : /^(ne|neji|nechce|nemusi|nesnasi|vyhyba)/.test(kk) ? -1 : /^(chce|ji|miluje|preferuje|ano|rad)/.test(kk) ? 1 : 0;
     if(!z) continue;
     for(const term of val.split(/[,;]/).map(s=>s.trim()).filter(Boolean)){
       const t=norm(term); const sk=SKUPINY.find(([re])=>re.test(t));
       if(sk) sk[1](p,z);
-      else {p.slova.push({k:kmen(term),z,t:term}); p.pravidla.push((z>0?"chce: ":"nejí: ")+term+" (hledá v názvu)")}
+      else {p.slova.push({k:kmen(term),z,t:term}); p.pravidla.push(stitek(z)+term+" (hledá v názvu)")}
       if(z<0 && /^(hranol|kroket|rizek)/.test(t)) {} // stačí slovo, smažené pokrývá skupina
     }
   }
@@ -121,7 +124,7 @@ function skore(j,p){
   for(const [k,v] of Object.entries(j.f||{})) if(v){const w=(p.vahy[k]||0)+(u.vahy[k]||0); if(Math.abs(w)>=0.5) why.push((w>0?"+":"−")+POPISKY[k]); s+=w}
   const b=(p.bilkoviny+u.bilkoviny)*((j.makra?.b||0)/10); s+=b; if(b>=1) why.push("+bílkoviny");
   const n=norm(j.nazev);
-  for(const w of p.slova) if(w.k.length>=3 && n.includes(w.k)){s+=w.z>0?2:-6; why.push((w.z>0?"+":"−")+w.t)}
+  for(const w of p.slova) if(w.k.length>=3 && n.includes(w.k)){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t)}
   if(p.max_cena && j.cena>p.max_cena){s-=3; why.push("−cena")}
   return {s:Math.round(s*10)/10, why};
 }

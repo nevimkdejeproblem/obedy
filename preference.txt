@@ -7,6 +7,8 @@
 #    Jméno:
 #      nejí: věc, věc, věc        ← tohle se ztlumí
 #      chce: věc, věc             ← tohle se zvýrazní
+#      spíš ne: věc, věc          ← jen mírně dolů (rozhoduje mezi podobnými jídly)
+#      spíš ano: věc, věc         ← jen mírně nahoru
 #      max cena: 200              ← dražší jídla jdou dolů
 #      poznámka: cokoliv
 #
@@ -18,8 +20,9 @@
 # ============================================================
 
 Klčo:
-  nejí: smažené, hranolky, krokety, sladké
+  nejí: smažené, hranolky, krokety, sladké, kopr, olivy, koriandr
   chce: maso, hodně masa, hodně bílkovin
+  spíš ne: knedlíky, uzeniny, párky, klobásy, sekaná, salám, šunka, nugety, jaternice, jelita, tlačenka
   poznámka: Jí zdravě – jde o makra, ne o kalorie. Salát ≠ automaticky zdravé.
 
 Ing. Bazuki:
