@@ -121,11 +121,14 @@ const K=()=>"obedy_suroviny_"+kdo, uloz=()=>store.set(K(),st);
 const POCET=SUROVINY.length; // kroky: 0..POCET-1 suroviny, POCET alergie, POCET+1 poznámka, POCET+2 výsledek
 
 function obrazovkaJmeno(){
-  $("#app").innerHTML=`<b>Kdo jsi?</b><div class="row" style="margin-top:10px">${JMENA.map(j=>`<button class="pill" data-jm="${esc(j)}">${esc(j)}</button>`).join("")}</div>
-   <div class="row" style="margin-top:14px;flex-wrap:nowrap"><input type="text" id="jine" placeholder="nebo napiš svoje jméno" maxlength="40"><button class="btn" id="ok">Dál</button></div>`;
+  $("#app").innerHTML=`<b style="font-size:18px">Kdo jsi?</b>
+   <div class="hint" style="margin-top:2px">Napiš svoje jméno nebo přezdívku.</div>
+   <div class="row" style="margin-top:12px;flex-wrap:nowrap"><input type="text" id="jine" placeholder="tvoje jméno" maxlength="40" autofocus><button class="btn pri" id="ok" style="white-space:nowrap">Vytvořit nové →</button></div>
+   ${JMENA.length?`<div class="mut" style="margin-top:20px">nebo pokračuj jako:</div><div class="row" style="margin-top:6px">${JMENA.map(j=>`<button class="pill" data-jm="${esc(j)}">${esc(j)}</button>`).join("")}</div>`:""}`;
   $("#app").querySelectorAll("[data-jm]").forEach(b=>b.onclick=()=>start(b.dataset.jm));
-  const go=()=>{const v=$("#jine").value.trim(); if(v) start(v)};
+  const go=()=>{const v=$("#jine").value.trim(); if(v) start(v); else {$("#jine").focus();toast("Napiš jméno")}};
   $("#ok").onclick=go; $("#jine").onkeydown=e=>{if(e.key==="Enter")go()};
+  $("#jine").focus();
 }
 function start(j){
   kdo=j; store.set("obedy_hodnoti",kdo);
@@ -221,7 +224,6 @@ function vysledek(){
     const p=await fetch("preference.txt?t="+Date.now()).then(r=>r.ok?r.text():"").catch(()=>"");
     JMENA=p.split(/\r?\n/).filter(l=>/^\S.*:\s*$/.test(l)&&!l.startsWith("#")).map(l=>l.trim().slice(0,-1).trim());
   }catch(e){}
-  const posledni=store.get("obedy_hodnoti",null);
-  if(posledni) start(posledni); else obrazovkaJmeno();
+  obrazovkaJmeno();
 })();
 </script></body></html>
