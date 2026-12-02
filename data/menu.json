@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-02T11:29",
+ "nacteno": "2026-12-02T11:32",
  "dnes": "2026-12-02",
  "restaurace": [
   {
@@ -782,8 +782,389 @@
    "id": "abatis",
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
-   "dny": {},
-   "chyba": "Načtení selhalo: Page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://abatis.cz/restaurant/\", waiting until \"networkidle\"\n"
+   "dny": {
+    "2026-12-02": [
+     {
+      "nazev": "Gulášová polévka",
+      "cena": 65,
+      "vaha": "250ml",
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Dančí hřbet s petrželovým pyré, růžičkovou kapustou a silnou omáčkou",
+      "cena": 265,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 6,
+       "s": 28,
+       "t": 8,
+       "kcal": 210
+      }
+     },
+     {
+      "nazev": "Vepřové výpečky s bramborovými knedlíky a špenátem",
+      "cena": 189,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 44,
+       "s": 85,
+       "t": 40,
+       "kcal": 880
+      }
+     },
+     {
+      "nazev": "Pečená kuřecí křídla BBQ s hranolkami a zelným salátem coleslaw",
+      "cena": 189,
+      "vaha": "300g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 24,
+       "s": 68,
+       "t": 34,
+       "kcal": 670
+      }
+     },
+     {
+      "nazev": "Bramborové noky s gorgonzolou a listovým špenátem",
+      "cena": 185,
+      "vaha": "300g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 6,
+       "s": 90,
+       "t": 8,
+       "kcal": 460
+      }
+     },
+     {
+      "nazev": "Panna cotta s mangovým chutney",
+      "cena": 75,
+      "vaha": "1ks",
+      "kategorie": "Dezert",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": true,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 85,
+       "t": 20,
+       "kcal": 570
+      }
+     }
+    ],
+    "2026-12-03": [
+     {
+      "nazev": "Mrkvový krém s kokosovým mlékem",
+      "cena": 65,
+      "vaha": "250ml",
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 5,
+       "s": 12,
+       "t": 13,
+       "kcal": 180
+      }
+     },
+     {
+      "nazev": "Candát po mlynářsku s máslovými grenaillemi a pažitkou",
+      "cena": 265,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": true,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 40,
+       "s": 28,
+       "t": 17,
+       "kcal": 430
+      }
+     },
+     {
+      "nazev": "Jaternice s vařeným bramborem a kysaným zelím",
+      "cena": 189,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 6,
+       "s": 48,
+       "t": 8,
+       "kcal": 290
+      }
+     },
+     {
+      "nazev": "Kuřecí pikantní směs se zeleninou a jasmínovou rýží",
+      "cena": 189,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 44,
+       "s": 73,
+       "t": 17,
+       "kcal": 620
+      }
+     },
+     {
+      "nazev": "Bramborové noky s gorgonzolou a listovým špenátem",
+      "cena": 185,
+      "vaha": "300g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 6,
+       "s": 90,
+       "t": 8,
+       "kcal": 460
+      }
+     },
+     {
+      "nazev": "Panna cotta s mangovým chutney",
+      "cena": 75,
+      "vaha": "1ks",
+      "kategorie": "Dezert",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": true,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 85,
+       "t": 20,
+       "kcal": 570
+      }
+     }
+    ],
+    "2026-12-04": [
+     {
+      "nazev": "Polévka z pečené červené řepy",
+      "cena": 65,
+      "vaha": "250ml",
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 5,
+       "s": 12,
+       "t": 5,
+       "kcal": 110
+      }
+     },
+     {
+      "nazev": "Candát po mlynářsku s máslovými grenaillemi a pažitkou",
+      "cena": 265,
+      "vaha": "140g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": true,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 33,
+       "s": 28,
+       "t": 15,
+       "kcal": 380
+      }
+     },
+     {
+      "nazev": "Dušená vepřová plec na mrkvi s jasmínovou rýží",
+      "cena": 189,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 44,
+       "s": 73,
+       "t": 28,
+       "kcal": 720
+      }
+     },
+     {
+      "nazev": "Smažená gouda se šťouchanými bramborami a tatarskou omáčkou",
+      "cena": 189,
+      "vaha": "150g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 6,
+       "s": 63,
+       "t": 42,
+       "kcal": 650
+      }
+     },
+     {
+      "nazev": "Panna cotta s mangovým chutney",
+      "cena": 75,
+      "vaha": "1ks",
+      "kategorie": "Dezert",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": true,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 85,
+       "t": 20,
+       "kcal": 570
+      }
+     }
+    ]
+   },
+   "chyba": null
   },
   {
    "id": "waltrovka",
