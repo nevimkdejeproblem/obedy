@@ -140,7 +140,10 @@ function render(){
   $("#nastaveni").style.display=kdo?"":"none";
   const p=kdo?PROFILY[kdo]:null, hl=p?uceni(kdo).hlasy:{};
   const hlavni=[]; for(const r of MENU.restaurace) for(const j of (r.dny[den]||[])) if(j.kategorie!=="Polévka"&&j.kategorie!=="Dezert") hlavni.push(skore(j,p).s);
-  const maxS=Math.max(...hlavni,-99), nej=[];
+  const nej=[], top=new Set();
+  if(p){const kand=[];MENU.restaurace.forEach((r,ri)=>(r.dny[den]||[]).forEach((j,ji)=>{
+    if(j.kategorie!=="Polévka"&&j.kategorie!=="Dezert"){const s=skore(j,p).s;if(s>=2)kand.push({s,k:ri+"/"+ji})}}));
+    kand.sort((a,b)=>b.s-a.s).slice(0,3).forEach(x=>top.add(x.k));}
   $("#grid").innerHTML=MENU.restaurace.map((r,ri)=>{
     const vsech=r.dny[den]||[];
     const sekce={hl:"",dez:"",pol:""};
@@ -151,12 +154,12 @@ function render(){
       let html="";
       const {s,why}=skore(j,p); const main=t==="hl"; let cls="";
       let hv=false;
-      if(p&&!soup){ cls=s>=2?"good":s<=-1.5?"bad":"mid"; hv=main&&s===maxS&&s>=2; if(main&&s>=2) nej.push({s,j,r}); }
+      if(p&&!soup){ cls=s>=2?"good":s<=-1.5?"bad":"mid"; hv=top.has(ri+"/"+ji); if(main&&s>=2) nej.push({s,j,r}); }
       const chips=Object.entries(j.f||{}).filter(([k,v])=>v&&k!=="polevka"&&k!=="maso"&&!(k==="vege"&&j.f.sladke)).map(([k])=>{
         const w=p?(p.vahy[k]||0)+(uceni(kdo).vahy[k]||0):0; return `<span class="chip ${w<=-1?"neg":w>=1?"pos":""}">${POPISKY[k]}</span>`}).join("");
       const m=j.makra||{}, id=norm(j.nazev).slice(0,80);
       const plus=why.filter(w=>w[0]==="+"), minus=why.filter(w=>w[0]!=="+");
-      html+=`<div class="j ${cls}"><div class="top"><div class="nm">${hv?`<span class="star" title="nejlepší tip dne">⭐</span>`:""}${esc(j.nazev)}</div><div class="cn">${esc(j.cena)} Kč${p&&!soup?`<span class="vote"><button class="${hl[id]===1?"on":""}" data-v="1" data-r="${ri}" data-j="${ji}" title="tohle mi sedí">👍</button><button class="${hl[id]===-1?"on":""}" data-v="-1" data-r="${ri}" data-j="${ji}" title="tohle ne">👎</button></span>`:""}</div></div>
+      html+=`<div class="j ${cls}"><div class="top"><div class="nm">${hv?`<span class="star" title="v doporučení nahoře">⭐</span>`:""}${esc(j.nazev)}</div><div class="cn">${esc(j.cena)} Kč${p&&!soup?`<span class="vote"><button class="${hl[id]===1?"on":""}" data-v="1" data-r="${ri}" data-j="${ji}" title="tohle mi sedí">👍</button><button class="${hl[id]===-1?"on":""}" data-v="-1" data-r="${ri}" data-j="${ji}" title="tohle ne">👎</button></span>`:""}</div></div>
         ${j.vaha||chips?`<div class="meta">${j.vaha?`<span>${esc(j.vaha)}</span>`:""}${chips}</div>`:""}
         <div class="meta"><span title="hrubý odhad">~B ${m.b} · S ${m.s} · T ${m.t} · ${m.kcal} kcal</span></div>
         ${p&&!soup&&why.length?`<div class="why">${plus.length?`<span class="wp">${esc(plus.join(" "))}</span>`:""}${minus.length?`<span class="wm">${esc(minus.join(" "))}</span>`:""}</div>`:""}</div>`;
