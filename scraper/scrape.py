@@ -13,10 +13,11 @@ DATA = ROOT / "data"
 
 RESTAURACE = [
     {"id": "automata", "nazev": "Automata Viatica", "url": "https://automataviatica.cz/"},
-    {"id": "sodexo", "nazev": "Sodexo J&J", "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
-     "zalozni_url": "https://johnson-johnson.portal.sodexo.cz/"},
+    {"id": "sodexo", "nazev": "Sodexo J&J", "url": "https://johnson-johnson.portal.sodexo.cz/",
+     "zalozni_url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden"},
     {"id": "abatis", "nazev": "Abatis", "url": "https://abatis.cz/restaurant/", "js": True},
-    {"id": "waltrovka", "nazev": "Turnovská pivnice Waltrovka", "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka"},
+    {"id": "waltrovka", "nazev": "Turnovská pivnice Waltrovka", "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
+     "konec": ["budeme se tesit", "predkrmy"]},
 ]
 
 # ---------------------------------------------------------------- pomocné
@@ -27,7 +28,8 @@ DNY = ["pondělí", "úterý", "středa", "čtvrtek", "pátek", "sobota", "nedě
 DNY_N = [bez_diakritiky(d) for d in DNY]
 RE_DEN = re.compile(r"(pondeli|utery|streda|ctvrtek|patek|sobota|nedele)\D{0,40}?(\d{1,2})\.\s*(\d{1,2})\.?(\s*(\d{4}))?")
 RE_CENA = re.compile(r"(\d{2,4})\s*(?:,-|kč|kc|czk)", re.I)
-RE_VAHA = re.compile(r"^\s*(\d{2,4})\s*g\b|^\s*(\d+(?:[,.]\d+)?)\s*l\b", re.I)
+RE_VAHA = re.compile(r"^\s*(\d{1,4}(?:[,.]\d+)?)\s*(g|ml|l|ks|cl)\b\.?", re.I)
+RE_VAHA_CELA = re.compile(r"\d{1,4}(?:[,.]\d+)?\s*(g|ml|l|ks|cl)\.?", re.I)
 RE_ALERG = re.compile(r"\(\s*(?:a\.?\s*)?\d{1,2}(?:\s*,\s*\d{1,2})*\s*\)|\balergeny?:?\s*[\d,\s]+$", re.I)
 KATEGORIE = {
     "polevka": "Polévka", "menu": "Menu", "hlavni": "Hlavní jídlo", "specialita": "Specialita",
@@ -60,6 +62,12 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 def stahni(url: str) -> str:
     r = requests.get(url, headers=UA, timeout=20)
     r.raise_for_status()
+    if r.content[:5] == b"%PDF-" or "pdf" in r.headers.get("Content-Type", ""):
+        import io
+        from pypdf import PdfReader
+        text = "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(r.content)).pages)
+        return "<html><body>" + "".join("<p>" + l.replace("&", "&amp;").replace("<", "&lt;") + "</p>"
+                                        for l in text.splitlines()) + "</body></html>"
     if not r.encoding or r.encoding.lower() == "iso-8859-1":
         r.encoding = r.apparent_encoding
     return r.text
@@ -123,7 +131,7 @@ def rozparsuj_radek(radek: str, kategorie: str):
         bn = bez_diakritiky(b)
         if RE_CENA.fullmatch(bn.replace(" ", "")) or re.fullmatch(r"\d{2,4}\s*(kc|,-|czk)\.?", bn):
             continue
-        if re.fullmatch(r"(\d{2,4}\s*g|\d+(?:[,.]\d+)?\s*l)", bn.replace(" ", "")):
+        if RE_VAHA_CELA.fullmatch(bn.replace(" ", "")):
             vaha = b.replace(" ", "")
             continue
         k = next((v for key, v in KATEGORIE.items() if bn.startswith(key) and len(bn) < 25), None)
@@ -145,6 +153,11 @@ def rozparsuj_radek(radek: str, kategorie: str):
     nazev = re.sub(r"\s*[–—-]\s*$", "", nazev)
     nazev = re.sub(r"\s*[–—-]\s*(?=\()", " ", nazev)
     nazev = RE_ALERG.sub("", nazev)
+    nazev = re.sub(r"(\s+\d{1,2}(\s*,\s*\d{1,2})*)\s*$", "", nazev)        # "… 1, 3, 7"
+    md = re.match(r"\s*(dezert|desert|polévka|polevka|salát|salat)\s*:\s*", nazev, re.I)
+    if md:
+        kat = {"d": "Dezert", "p": "Polévka", "s": "Salát"}[bez_diakritiky(md.group(1))[0]]
+        nazev = nazev[md.end():]
     mv = RE_VAHA.match(nazev)
     if mv:
         vaha = vaha or mv.group(0).strip().replace(" ", "")
@@ -160,12 +173,38 @@ def rozparsuj_radek(radek: str, kategorie: str):
         kat = "Polévka"
     return {"nazev": nazev, "cena": cena, "vaha": vaha, "kategorie": kat or "Hlavní jídlo"}
 
-def rozparsuj_menu(html: str, dnes: dt.date):
+def predzpracuj(radky, konec=()):
+    """Spojí rozdělené řádky: den + datum, váha + jídlo, český název + cizojazyčný řádek s cenou."""
+    out = []
+    for r in radky:
+        rn = bez_diakritiky(r)
+        if any(k in rn for k in konec) and out and any(RE_CENA.search(bez_diakritiky(x)) for x in out):
+            break
+        if out:
+            pn = bez_diakritiky(out[-1])
+            # "Pátek" + "4. 12."
+            if pn.strip() in DNY_N and re.match(r"^\d{1,2}\.\s*\d{1,2}\.", rn):
+                out[-1] = out[-1] + " " + r
+                continue
+            # samostatná váha "150g" + další řádek
+            if RE_VAHA_CELA.fullmatch(pn.replace(" ", "")) and not RE_VAHA_CELA.fullmatch(rn.replace(" ", "")):
+                out[-1] = out[-1] + " | " + r
+                continue
+            # český řádek bez ceny + cizí řádek s cenou
+            if RE_CENA.search(rn) and not RE_CENA.search(pn):
+                text = RE_CENA.sub("", r)
+                if not je_cesky(text) and je_cesky(out[-1]) and not RE_DEN.search(pn) and len(out[-1]) > 8:
+                    out[-1] = out[-1] + " | " + r
+                    continue
+        out.append(r)
+    return out
+
+def rozparsuj_radky(radky, dnes: dt.date, konec=()):
     """Vrací {iso_datum nebo 'bez_data': [jídla]}"""
     dny = {}
     aktualni = None
     kategorie = None
-    for r in html_na_radky(html):
+    for r in predzpracuj(radky, konec):
         rn = bez_diakritiky(r)
         mden = RE_DEN.search(rn)
         if mden and not RE_CENA.search(rn) and len(rn) < 120:
@@ -175,8 +214,7 @@ def rozparsuj_menu(html: str, dnes: dt.date):
                 kategorie = None
                 dny.setdefault(aktualni, [])
                 continue
-        # nadpis kategorie bez ceny
-        if not RE_CENA.search(rn) and len(rn) < 40:
+        if not RE_CENA.search(rn) and len(rn) < 60:
             k = next((v for key, v in KATEGORIE.items() if rn.strip(" :").startswith(key)), None)
             if k:
                 kategorie = k
@@ -188,6 +226,9 @@ def rozparsuj_menu(html: str, dnes: dt.date):
             if not any(x["nazev"] == j["nazev"] and x["cena"] == j["cena"] for x in seznam):
                 seznam.append(j)
     return {k: v for k, v in dny.items() if v}
+
+def rozparsuj_menu(html: str, dnes: dt.date, konec=()):
+    return rozparsuj_radky(html_na_radky(html), dnes, konec)
 
 # ---------------------------------------------------------------- vlastnosti a odhad maker
 def obsahuje(t, slova):
@@ -214,7 +255,8 @@ def vlastnosti(j):
     f["sladke"] = obsahuje(t, ["palacin", "livan", "vdolek", "buchtick", "dukatov", "karamel", "povidl",
                                "slehan", "krupicov", "ovocne knedl", "strudl", "kolac", "dort", "zmrzlin",
                                "nutell", "sirup", "pancake", "muffin", "koblih", "jahodov", "borůvk", "boruvk",
-                               "sladk", "skoric", "cokolad"]) and not maso
+                               "sladk", "skoric", "cokolad", "panna cotta", "tiramisu", "cheesecake", "brownie"]) and not maso
+    f["sladke"] = f["sladke"] or j["kategorie"] == "Dezert"
     f["vege"] = not maso and not ryba
     f["tezka"] = obsahuje(t, ["knedl", "hranol", "kase", "kroket", "testovin", "penne", "spaget", "lasagn",
                               "nudl", "noky", "gnocchi", "halusk", "plack", "tortil", "pizza", "chleb", "bulk"])
@@ -287,17 +329,28 @@ def odhad_maker(j, f):
 
 # ---------------------------------------------------------------- hlavní běh
 def zpracuj(r, dnes, debug):
-    if r.get("js"):
-        html = stahni_js(r["url"])
-    else:
-        html = stahni(r["url"])
-    debug.append(f"===== {r['nazev']} ({r['url']})\n" + "\n".join(html_na_radky(html)[:400]))
-    dny = rozparsuj_menu(html, dnes)
-    if r.get("zalozni_url") and dnes.isoformat() not in dny:
-        html2 = stahni(r["zalozni_url"])
-        debug.append(f"===== {r['nazev']} – záloha ({r['zalozni_url']})\n" + "\n".join(html_na_radky(html2)[:400]))
-        for k, v in rozparsuj_menu(html2, dnes).items():
-            dny.setdefault(k, v)
+    konec = r.get("konec", ())
+    html = stahni_js(r["url"]) if r.get("js") else stahni(r["url"])
+    radky = html_na_radky(html)
+    dny = rozparsuj_radky(radky, dnes, konec)
+    if not dny and not r.get("js"):                 # prázdné? zkusit jako prohlížeč
+        try:
+            html = stahni_js(r["url"])
+            radky = html_na_radky(html)
+            dny = rozparsuj_radky(radky, dnes, konec)
+        except Exception as e:
+            debug.append(f"(prohlížeč selhal: {e})")
+    debug.append(f"===== {r['nazev']} ({r['url']})\n" + "\n".join(radky[:400]))
+    if r.get("zalozni_url"):
+        try:
+            html2 = stahni(r["zalozni_url"])
+            radky2 = html_na_radky(html2)
+            debug.append(f"===== {r['nazev']} – další zdroj ({r['zalozni_url']})\n" + "\n".join(radky2[:400]))
+            for k, v in rozparsuj_radky(radky2, dnes, konec).items():
+                if k != "bez_data":
+                    dny.setdefault(k, v)
+        except Exception as e:
+            debug.append(f"({r['nazev']} – další zdroj selhal: {e})")
     if "bez_data" in dny:                      # menu bez data bereme jako dnešní
         dny.setdefault(dnes.isoformat(), []).extend(dny.pop("bez_data"))
     for jidla in dny.values():
