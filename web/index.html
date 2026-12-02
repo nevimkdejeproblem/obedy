@@ -123,7 +123,10 @@ function skore(j,p){
   if(!p) return {s:0,why:[],fuj:false};
   const u=uceni(p.jmeno), why=[]; let s=0, fuj=false;
   for(const [k,v] of Object.entries(j.f||{})) if(v){const w=(p.vahy[k]||0)+(u.vahy[k]||0); if(Math.abs(w)>=0.5) why.push((w>0?"+":"−")+POPISKY[k]); s+=w}
-  const b=(p.bilkoviny+u.bilkoviny)*((j.makra?.b||0)/10); s+=b; if(b>=1) why.push("+bílkoviny");
+  const b=(p.bilkoviny+u.bilkoviny)*((j.makra?.b||0)/10); s+=b;
+  if(b>0){ const g=j.makra?.b||0;
+    if(j.f?.maso||j.f?.ryba){ if(g>=40) why.push("+hodně bílkovin"); }
+    else if(b>=0.5) why.push("+bílkoviny"); }
   const n=norm(j.nazev);
   for(const w of p.slova) if(w.k.length>=3 && n.includes(w.k)){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t); if(w.fuj) fuj=true}
   if(p.max_cena && j.cena>p.max_cena){s-=3; why.push("−cena")}
