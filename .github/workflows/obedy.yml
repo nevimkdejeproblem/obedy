@@ -54,7 +54,7 @@ jobs:
         run: |
           mkdir -p site
           cp web/* site/
-          cp data/menu.json preference.txt site/
+          cp data/menu.json data/jidla.json preference.txt site/
           echo "{\"editUrl\": \"https://github.com/${{ github.repository }}/edit/${{ github.ref_name }}/preference.txt\"}" > site/config.json
 
       - uses: actions/configure-pages@v5

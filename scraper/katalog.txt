@@ -1,0 +1,76 @@
+# Typická polední jídla – doplňují skutečná jídla z restaurací v hodnocení (1 jídlo na řádek)
+Svíčková na smetaně, houskový knedlík, brusinky
+Hovězí guláš, houskový knedlík
+Vepřo knedlo zelo
+Kuřecí řízek, bramborový salát
+Smažený sýr, hranolky, tatarská omáčka
+Kuřecí prsa na grilu, jasmínová rýže, grilovaná zelenina
+Pečený losos, šťouchané brambory, špenát
+Filet z tresky na másle, vařený brambor
+Tuňákový steak, zeleninový kuskus
+Krevety na česneku, bageta
+Hovězí burger s cheddarem, hranolky
+Kuřecí burger, batátové hranolky
+Spaghetti bolognese s parmazánem
+Penne se smetanovou omáčkou, kuřecím masem a sušenými rajčaty
+Lasagne s mletým masem
+Rizoto s hříbky a parmazánem
+Žampionový krém
+Hovězí vývar s nudlemi
+Kulajda s vejcem a koprem
+Koprová omáčka s vejcem, brambor
+Rajská omáčka s hovězím masem, houskový knedlík
+Znojemská pečeně, rýže
+Vepřová panenka na pepři, bramborové pyré
+Kachní stehno, červené zelí, bramborové knedlíky
+Kuřecí kari s rýží basmati
+Thajské červené kari s kuřecím masem a kokosovým mlékem
+Pad thai s kuřecím masem a arašídy
+Kuřecí wok se zeleninou a nudlemi
+Hovězí pho s koriandrem
+Chilli con carne, tortilla
+Burrito s hovězím masem, rýží a fazolemi
+Kuřecí quesadilla se zakysanou smetanou
+Gyros, hranolky, tzatziky
+Řecký salát s olivami a balkánským sýrem
+Caesar salát s kuřecím masem
+Salát s grilovaným halloumi a zeleninou
+Falafel, hummus, pita
+Cizrnové kari se špenátem, rýže
+Čočka na kyselo s vejcem a okurkou
+Fazolový guláš s chlebem
+Tofu se zeleninou na wok, rýže
+Bramborové knedlíky plněné uzeným masem, zelí
+Halušky s brynzou a slaninou
+Bramborák s uzeným masem
+Smažený květák, vařený brambor, tatarská omáčka
+Bramborové krokety, vepřový řízek
+Sekaná pečeně, bramborová kaše
+Párky s hořčicí a chlebem
+Jaternice, brambor, zelí
+Plněná paprika, rajská omáčka, knedlík
+Hovězí steak, pečené brambory, pepřová omáčka
+Telecí líčka na víně, bramborové pyré
+Krůtí prsa s bylinkovým máslem, grilovaná zelenina
+Vepřová žebra BBQ, coleslaw
+Kuřecí křidélka, hranolky
+Pizza margherita
+Pizza salami s olivami
+Ovocné knedlíky s tvarohem a máslem
+Palačinky s marmeládou
+Lívance s borůvkami
+Buchtičky se šodó
+Zapečené těstoviny se šunkou a sýrem
+Hovězí tatarák s topinkami
+Kuřecí játra na cibulce, rýže
+Dýňové rizoto s parmazánem
+Kuskus se zeleninou a fetou
+Pečená ryba s citronem, rýže
+Pstruh na másle, brambory
+Hovězí líčka, celerové pyré
+Kuřecí nudličky s žampiony na smetaně, rýže
+Vepřový plátek na houbách, hranolky
+Moussaka
+Ramen s vepřovým bůčkem a vejcem
+Poke bowl s lososem, rýže, avokádo
+Buddha bowl s cizrnou a tahini

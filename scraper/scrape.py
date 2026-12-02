@@ -369,6 +369,42 @@ def zpracuj(r, dnes, debug):
             j["makra"] = odhad_maker(j, j["f"])
     return dny
 
+def uloz_zasobnik(vysledek):
+    """Pro stránku hodnocení: skutečná jídla (i z minulých týdnů) + katalog typických obědů."""
+    hist_soubor = DATA / "historie_jidel.json"
+    try:
+        hist = json.loads(hist_soubor.read_text(encoding="utf-8"))
+    except Exception:
+        hist = []
+    znama = {bez_diakritiky(h["nazev"]) for h in hist}
+    for r in vysledek["restaurace"]:
+        for jidla in r["dny"].values():
+            for j in jidla:
+                if j["kategorie"] == "Polévka":
+                    continue
+                k = bez_diakritiky(j["nazev"])
+                if k not in znama:
+                    znama.add(k)
+                    hist.append({"nazev": j["nazev"], "kategorie": j["kategorie"], "vaha": j.get("vaha"),
+                                 "zdroj": r["nazev"]})
+    hist = hist[-600:]
+    hist_soubor.write_text(json.dumps(hist, ensure_ascii=False, indent=0), encoding="utf-8")
+    zasobnik = []
+    for h in hist:
+        zasobnik.append(dict(h))
+    katalog = Path(__file__).with_name("katalog.txt")
+    if katalog.exists():
+        for radek in katalog.read_text(encoding="utf-8").splitlines():
+            radek = radek.strip()
+            if radek and not radek.startswith("#") and bez_diakritiky(radek) not in znama:
+                znama.add(bez_diakritiky(radek))
+                zasobnik.append({"nazev": radek, "kategorie": "Hlavní jídlo", "vaha": None, "zdroj": None})
+    for j in zasobnik:
+        j["f"] = vlastnosti(j)
+        if j["kategorie"] == "Dezert" or j["f"]["sladke"]:
+            j["kategorie"] = "Dezert"
+    (DATA / "jidla.json").write_text(json.dumps(zasobnik, ensure_ascii=False), encoding="utf-8")
+
 def main():
     try:
         from zoneinfo import ZoneInfo
@@ -392,6 +428,7 @@ def main():
         n = sum(len(v) for v in info["dny"].values())
         print(f"{r['nazev']}: {info['chyba'] or str(n) + ' jídel'}")
     (DATA / "menu.json").write_text(json.dumps(vysledek, ensure_ascii=False, indent=1), encoding="utf-8")
+    uloz_zasobnik(vysledek)
     (DATA / "debug.txt").write_text("\n\n".join(debug), encoding="utf-8")
 
 if __name__ == "__main__":
