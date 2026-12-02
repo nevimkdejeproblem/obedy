@@ -170,7 +170,7 @@ function render(){
       <div>${sekce.pol?`<div class="kat soupsep">Polévky</div>${sekce.pol}`:""}</div></section>`}).join("");
   nej.sort((a,b)=>b.s-a.s);
   const tip=$("#tip");
-  if(p&&nej.length){tip.style.display="block";tip.innerHTML=`<b>Doporučení pro ${esc(kdo)}:</b><ol>`+nej.slice(0,3).map(x=>`<li>${esc(x.j.nazev)} <span class="mut">– ${esc(x.r.nazev)}, ${x.j.cena} Kč</span></li>`).join("")+`</ol>`}
+  if(p&&nej.length){tip.style.display="block";tip.innerHTML=`<b>Doporučení pro ${esc(kdo)}:</b><ol>`+nej.slice(0,3).map(x=>`<li>${esc(x.j.nazev)} – <b>${esc(x.r.nazev)}, ${x.j.cena} Kč</b></li>`).join("")+`</ol>`}
   else if(p){tip.style.display="block";tip.textContent=`Pro ${kdo} dnes nic nevyčnívá. Doplň preference nebo hlasuj 👍/👎.`}
   else tip.style.display="none";
 }
