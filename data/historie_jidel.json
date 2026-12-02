@@ -1,0 +1,242 @@
+[
+{
+"nazev": "Kančí výpečky, červené zelí, houskový knedlík",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Hovězí roštěná, sázené vejce, bramborové hranolky, hořčičná majonéza, kyselé okurky, cibule",
+"kategorie": "Menu",
+"vaha": "180g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Vlažný kroupový salát s pečenou hlívou ústřičnou, hříbkami a grilovaným kuřecím masem, pečená cibule, kuřecí stock, parmezán",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Smažený hermelín, vařený brambor, tatarská omáčka, listový salátek",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Segedínský vepřový guláš, houskový knedlík",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Zapečené lasagne s kuřecím masem a špenátem",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Obalovaný květák, petrželový brambor, tatarská omáčka",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Japonský řízek Tonkatsu z vepřové pečeně, zelný salát, jasmínová rýže a wasabi majonéza",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Pečené kuřecí stehno ala kachna, kysané zelí, bramborové knedlíky",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Mexické vege fazole, sázené vejce a podmáslový chléb",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Smažený holandský řízek, nakládaná okurka, bramborová kaše s máslem",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Hovězí pečeně s koprovou omáčkou a houskovými knedlíky",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Indický dhál z červené čočky a rýže basmati",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Kuřecí steak zapečený šunkou a sýrem, hranolky a tatarská omáčka",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Bramborové knedlíky plněné uzeným masem, kysané zelí a cibulka",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Kuřecí maso v teriyaki omáčce, brokolice a dušená rýže",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Smažený uzený sýr Eidam, tatarská omáčka a petrželový brambor",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Paprikový lusk plněný mletým masem v rajské omáčce, těstoviny",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Zapečené palačinky s jablky a tvarohem, slaný karamel",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Dančí hřbet s petrželovým pyré, růžičkovou kapustou a silnou omáčkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Vepřové výpečky s bramborovými knedlíky a špenátem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Pečená kuřecí křídla BBQ s hranolkami a zelným salátem coleslaw",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Bramborové noky s gorgonzolou a listovým špenátem",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Panna cotta s mangovým chutney",
+"kategorie": "Dezert",
+"vaha": "1ks",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Candát po mlynářsku s máslovými grenaillemi a pažitkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Jaternice s vařeným bramborem a kysaným zelím",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí pikantní směs se zeleninou a jasmínovou rýží",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Dušená vepřová plec na mrkvi s jasmínovou rýží",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Smažená gouda se šťouchanými bramborami a tatarskou omáčkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Salát s kuřecím masem, čerstvou zeleninou a sýrem grana-padano, house dresink",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Vepřová krkovička s fazolkami na slanině, opečený brambor, demi-glace",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Smažený karbanátek s máslovou bramborovou kaší a salátkem coleslaw",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Vepřová panenka sous-vide s gratinovanými bramborami a smetanovými žampiony",
+"kategorie": "Specialita",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Vdolek s našimi meruňkovými povidly a šlehaným tvarohem",
+"kategorie": "Dezert",
+"vaha": "120g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Hovězí koprová pečeně s houskovým knedlíkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Krůtí nudličky se zeleninou, pečená jasmínová rýže",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Steak z vepřové pečeně se sázeným vejcem, pečeným bramborem a om. demi-glace",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Segedínský guláš ,,speciál,, s houskovým knedlíkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Těstoviny penne se sušenými rajčaty a kuřecím masem,bazalkové pesto, rukola",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Tortilla s kuřecími stripsy, sýr cheddar, zeleninový salátek a zakysaná smetana",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+}
+]
