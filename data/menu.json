@@ -1,7 +1,149 @@
 {
- "nacteno": "2026-12-02T12:49",
+ "nacteno": "2026-12-02T12:50",
  "dnes": "2026-12-02",
  "restaurace": [
+  {
+   "id": "sodexo",
+   "nazev": "Khlasickej Green",
+   "url": "https://johnson-johnson.portal.sodexo.cz/",
+   "dny": {
+    "2026-12-02": [
+     {
+      "nazev": "Korejská Kimchi s vepřovým masem a tofu",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 12,
+       "s": 12,
+       "t": 5,
+       "kcal": 140
+      }
+     },
+     {
+      "nazev": "Cibulovo-fenyklový krém",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 5,
+       "s": 12,
+       "t": 13,
+       "kcal": 180
+      }
+     },
+     {
+      "nazev": "Kančí výpečky, červené zelí, houskový knedlík",
+      "cena": 192,
+      "vaha": "150g",
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 38,
+       "s": 73,
+       "t": 35,
+       "kcal": 760
+      }
+     },
+     {
+      "nazev": "Hovězí roštěná, sázené vejce, bramborové hranolky, hořčičná majonéza, kyselé okurky, cibule",
+      "cena": 215,
+      "vaha": "180g",
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 51,
+       "s": 80,
+       "t": 62,
+       "kcal": 1080
+      }
+     },
+     {
+      "nazev": "Vlažný kroupový salát s pečenou hlívou ústřičnou, hříbkami a grilovaným kuřecím masem, pečená cibule, kuřecí stock, parmezán",
+      "cena": 194,
+      "vaha": "150g",
+      "kategorie": "Heart dish",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 42,
+       "s": 53,
+       "t": 34,
+       "kcal": 690
+      }
+     },
+     {
+      "nazev": "Smažený hermelín, vařený brambor, tatarská omáčka, listový salátek",
+      "cena": 189,
+      "vaha": null,
+      "kategorie": "Vegetariánské",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 18,
+       "s": 63,
+       "t": 60,
+       "kcal": 860
+      }
+     }
+    ]
+   },
+   "chyba": null
+  },
   {
    "id": "automata",
    "nazev": "Automat Aviatica",
@@ -630,148 +772,6 @@
        "s": 88,
        "t": 53,
        "kcal": 940
-      }
-     }
-    ]
-   },
-   "chyba": null
-  },
-  {
-   "id": "sodexo",
-   "nazev": "Khlasickej Green",
-   "url": "https://johnson-johnson.portal.sodexo.cz/",
-   "dny": {
-    "2026-12-02": [
-     {
-      "nazev": "Korejská Kimchi s vepřovým masem a tofu",
-      "cena": 53,
-      "vaha": null,
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 12,
-       "t": 5,
-       "kcal": 140
-      }
-     },
-     {
-      "nazev": "Cibulovo-fenyklový krém",
-      "cena": 53,
-      "vaha": null,
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 5,
-       "s": 12,
-       "t": 13,
-       "kcal": 180
-      }
-     },
-     {
-      "nazev": "Kančí výpečky, červené zelí, houskový knedlík",
-      "cena": 192,
-      "vaha": "150g",
-      "kategorie": "Menu",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 38,
-       "s": 73,
-       "t": 35,
-       "kcal": 760
-      }
-     },
-     {
-      "nazev": "Hovězí roštěná, sázené vejce, bramborové hranolky, hořčičná majonéza, kyselé okurky, cibule",
-      "cena": 215,
-      "vaha": "180g",
-      "kategorie": "Menu",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 51,
-       "s": 80,
-       "t": 62,
-       "kcal": 1080
-      }
-     },
-     {
-      "nazev": "Vlažný kroupový salát s pečenou hlívou ústřičnou, hříbkami a grilovaným kuřecím masem, pečená cibule, kuřecí stock, parmezán",
-      "cena": 194,
-      "vaha": "150g",
-      "kategorie": "Heart dish",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 42,
-       "s": 53,
-       "t": 34,
-       "kcal": 690
-      }
-     },
-     {
-      "nazev": "Smažený hermelín, vařený brambor, tatarská omáčka, listový salátek",
-      "cena": 189,
-      "vaha": null,
-      "kategorie": "Vegetariánské",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 18,
-       "s": 63,
-       "t": 60,
-       "kcal": 860
       }
      }
     ]
