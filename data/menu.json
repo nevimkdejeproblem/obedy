@@ -1,10 +1,10 @@
 {
- "nacteno": "2026-12-02T11:32",
+ "nacteno": "2026-12-02T12:41",
  "dnes": "2026-12-02",
  "restaurace": [
   {
    "id": "automata",
-   "nazev": "Automata Viatica",
+   "nazev": "Automat Aviatica",
    "url": "https://automataviatica.cz/",
    "dny": {
     "2026-11-30": [
@@ -638,7 +638,7 @@
   },
   {
    "id": "sodexo",
-   "nazev": "Sodexo J&J",
+   "nazev": "Khlasickej Green",
    "url": "https://johnson-johnson.portal.sodexo.cz/",
    "dny": {
     "2026-12-02": [
@@ -814,18 +814,18 @@
       "f": {
        "polevka": false,
        "smazene": false,
-       "maso": false,
+       "maso": true,
        "ryba": false,
        "sladke": false,
-       "vege": true,
+       "vege": false,
        "tezka": false,
        "smetana": false
       },
       "makra": {
-       "b": 6,
+       "b": 44,
        "s": 28,
-       "t": 8,
-       "kcal": 210
+       "t": 17,
+       "kcal": 440
       }
      },
      {
@@ -970,18 +970,18 @@
       "f": {
        "polevka": false,
        "smazene": false,
-       "maso": false,
+       "maso": true,
        "ryba": false,
        "sladke": false,
-       "vege": true,
+       "vege": false,
        "tezka": false,
        "smetana": false
       },
       "makra": {
-       "b": 6,
+       "b": 44,
        "s": 48,
-       "t": 8,
-       "kcal": 290
+       "t": 17,
+       "kcal": 520
       }
      },
      {
@@ -1168,7 +1168,7 @@
   },
   {
    "id": "waltrovka",
-   "nazev": "Turnovská pivnice Waltrovka",
+   "nazev": "Turnovská Pivnice Waltrovka",
    "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
    "dny": {
     "2026-12-02": [
