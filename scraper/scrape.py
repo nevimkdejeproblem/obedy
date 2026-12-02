@@ -73,18 +73,26 @@ def stahni(url: str) -> str:
     return r.text
 
 def stahni_js(url: str) -> str:
-    """Vyrenderuje stránku v headless Chromiu (pokud je nainstalovaný Playwright)."""
+    """Otevře stránku v headless Chromiu (Playwright) a počká, až se objeví menu s cenami."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(extra_http_headers={"Accept-Language": "cs"})
-        pg.goto(url, wait_until="networkidle", timeout=40000)
-        try:
-            pg.wait_for_function("!document.body.innerText.includes('Načítám menu')", timeout=15000)
-        except Exception:
-            pass
+        posledni = None
+        for pokus in range(2):
+            try:
+                pg.goto(url, wait_until="domcontentloaded", timeout=45000)
+                pg.wait_for_function(
+                    "!document.body.innerText.includes('Načítám menu') && /\\d\\s*Kč/.test(document.body.innerText)",
+                    timeout=30000)
+                break
+            except Exception as e:
+                posledni = e
+        pg.wait_for_timeout(1500)
         html = pg.content()
         b.close()
+        if "Kč" not in html and posledni:
+            raise posledni
         return html
 
 BLOKY = ["p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "div", "section", "article",
