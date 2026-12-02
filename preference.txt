@@ -34,6 +34,12 @@ Tomáš V.:
   nejí: olivy, plísňové sýry (hermelín, niva, gorgonzola, plísňový), avokádo (guacamole), brambory (kaše, pyré)
   NEEXISTUJE: koriandr, mořské plody (krevety, mušle, kalamáry, chobotnice)
 
+Petra H.:
+  chce: kopr, olivy, houby (žampiony, hříbky, hlíva, lišky), sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), plísňové sýry (hermelín, niva, gorgonzola, plísňový), mořské plody (krevety, mušle, kalamáry, chobotnice), avokádo (guacamole), kuřecí (kuře), vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí)
+  spíš ano: vnitřnosti (játra, jazyk, dršťky), česnek, cibule (cibulka, cibulový), kmín, červená řepa (řepa, řepy, řepou), kysané zelí (zelí, zelný), uzeniny (párky, klobása, šunka, slanina, salám), losos, ostatní ryby (treska, pstruh, tuňák, candát, kapr), knedlíky, rýže (rizoto), brambory (kaše, pyré), těstoviny (špagety, penne, nudle, lasagne, gnocchi), hranolky (krokety), smažené, smetanové omáčky (smetanová, smetaně, svíčková), luštěniny (čočka, fazole, cizrna)
+  nejí: rajčata (rajská, rajčatová), sladké
+  poznámka: Nemám ráda rajčata a sladké k obědu
+
 Ing. Bazuki:
   nejí:
   chce:
