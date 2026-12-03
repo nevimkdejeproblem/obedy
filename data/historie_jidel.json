@@ -238,5 +238,101 @@
 "kategorie": "Hlavní jídlo",
 "vaha": "200g",
 "zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Maďarský vepřový perkelt se špeclemi a zakysanou smetanou",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Strozzapreti Amatriciana s rajčatovou omáčkou, guanciale a sýrem Pecorino Romano",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Kuřecí Panang curry s arašídovým máslem, kokosovým mlékem, listy kafírové limety, zelenými fazolkami, paprikou, jasmínovou rýží a thajskou bazalkou",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Čočkový salát s pečenou dýní Hokkaido, grilovaným halloumi, baby špenátem, karamelizovanými jablky a ořechy",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Hovězí guláš s bramboráčky, červenou cibulí a chilli",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Mexická kuřecí quesadilla s fazolovou pastou, paprikou, rajčaty, kukuřicí, čedarem, mozzarellou, ledovým salátem, rajčatovou salsou a zakysanou smetanou",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Řecký bowl s masovými kuličkami, okurkami, rajčaty, pečenými bramborami a fetou",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Indické lilkové curry s cizrnou, baby špenátem a kokosovým mlékem, basmati rýže, koriandr",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Japonský vepřový řízek Tonkatsu, bílé zelí, dušená rýže",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Tagliatelle s jelením ragú, červené víno, kořenová zelenina, listový špenát, parmezán",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Kuřecí Kung Pao, zelená paprika, cibule, pórek, arašídy, chilli, jasmínová rýže",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Risotto caprese, rajčatová omáčka, bazalka, burrata",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Brazilská vepřová Feijoada, klobása, uzené maso, slanina, černé fazole, pomeranč, dušená rýže",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Domácí maďarský langoš s trhaným krůtím masem, condiments, strouhaný sýr gouda",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Thajské červené Curry s hovězím masem, kokosové mléko, paprika, batáty, zelené fazolky, jasmínová rýže, koriandr",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Dušený špenát, sázené vejce, vařený brambor",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]
