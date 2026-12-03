@@ -58,5 +58,7 @@ Ing. Bazuki:
   max cena: 200
 
 Na vždycky blázen:
-  nejí:
-  chce:
+  spíš ano: cibule (cibulka, cibulový), kuřecí (kuře), vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího), uzeniny (párky, klobása, šunka, slanina, salám, uzené, jaternice, jelita, tlačenka, sekaná), knedlíky, rýže (rizoto), hranolky (krokety), smažené, smetanové omáčky (smetanová, smetaně, svíčková)
+  spíš ne: houby (žampiony, hříbky, hlíva, lišky), plísňové sýry (hermelín, niva, gorgonzola, plísňový), avokádo (guacamole), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí)
+  nejí: olivy, vnitřnosti (játra, jazyk, dršťky), mořské plody (krevety, mušle, kalamáry, chobotnice), kysané zelí (zelí, zelný), losos, ostatní ryby (treska, pstruh, tuňák, candát, kapr)
+  max cena: 220
