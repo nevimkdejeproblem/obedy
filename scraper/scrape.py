@@ -12,8 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 RESTAURACE = [
-    {"id": "sodexo", "nazev": "Khlasickej Green", "url": "https://johnson-johnson.portal.sodexo.cz/",
-     "zalozni_url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden"},
+    {"id": "sodexo", "nazev": "Khlasickej Green", "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
+     "parser": "sodexo_tyden", "zalozni_url": "https://johnson-johnson.portal.sodexo.cz/"},
     {"id": "automata", "nazev": "Automat Aviatica", "url": "https://automataviatica.cz/"},
     {"id": "abatis", "nazev": "Abatis", "url": "https://abatis.cz/restaurant/", "js": True},
     {"id": "waltrovka", "nazev": "Turnovská Pivnice Waltrovka", "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
@@ -249,6 +249,53 @@ def rozparsuj_radky(radky, dnes: dt.date, konec=()):
 def rozparsuj_menu(html: str, dnes: dt.date, konec=()):
     return rozparsuj_radky(html_na_radky(html), dnes, konec)
 
+def rozparsuj_sodexo_tyden(radky, dnes: dt.date):
+    """Týdenní PDF Sodexo: dny jsou sloupce vedle sebe, každý řádek kategorie = 5 jídel oddělených cenou."""
+    hlav = next((r for r in radky if "pro tyden" in bez_diakritiky(r)), None)
+    if not hlav:
+        return {}
+    m = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})?\s*[–-]\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", hlav)
+    if not m:
+        return {}
+    rok2 = int(m.group(6))
+    rok1 = int(m.group(3)) if m.group(3) else (rok2 - 1 if int(m.group(2)) > int(m.group(5)) else rok2)
+    pondeli = dt.date(rok1, int(m.group(2)), int(m.group(1)))
+    KAT = [("polevka", "Polévka"), ("menu 1", "Menu"), ("menu 2", "Menu"), ("heart dish", "Heart dish"),
+           ("vegetarian", "Vegetariánské"), ("specialit", "Specialita"), ("dezert", "Dezert")]
+    bloky = []
+    for r in radky[radky.index(hlav) + 1:]:
+        rn = bez_diakritiky(r)
+        if rn.startswith("*") or "ceny jsou" in rn:
+            break
+        if re.fullmatch(r"(pondeli|utery|streda|ctvrtek|patek|\s)+", rn):
+            continue
+        # štítek kategorie začíná velkým písmenem ("Polévka …"), "polévka" uprostřed názvu ne
+        k = next(((klic, nazev) for klic, nazev in KAT if rn.startswith(klic) and r[:1].isupper()), None)
+        if k:
+            bloky.append([k[1], r[len(k[0]):].strip()])
+        elif bloky:
+            if bez_diakritiky(r).strip() == "meal":
+                continue
+            bloky[-1][1] += " " + r.strip()
+    dny = {}
+    for kat, text in bloky:
+        casti = re.split(r"(?<=\s)(\d{2,3})(?=\s|$)", " " + text + " ")
+        # casti = [text, cena, text, cena, ...]
+        jidla = [(casti[i].strip(), int(casti[i + 1])) for i in range(0, len(casti) - 1, 2)]
+        for i, (nazev, cena) in enumerate(jidla[:5]):
+            vaha = None
+            mv = re.match(r"(\d{2,4}\s*g)\s+", nazev)
+            if mv:
+                vaha, nazev = mv.group(1).replace(" ", ""), nazev[mv.end():]
+            nazev = re.sub(r"\s+", " ", nazev).strip(" ,")
+            if len(nazev) < 4:
+                continue
+            den = (pondeli + dt.timedelta(days=i)).isoformat()
+            dny.setdefault(den, []).append({"nazev": nazev, "cena": cena, "vaha": vaha, "kategorie": kat})
+    for den in dny:   # polévky nahoru jako na webu
+        dny[den].sort(key=lambda j: j["kategorie"] != "Polévka")
+    return dny
+
 # ---------------------------------------------------------------- vlastnosti a odhad maker
 def obsahuje(t, slova):
     return any(s in t for s in slova)
@@ -353,7 +400,10 @@ def zpracuj(r, dnes, debug):
     konec = r.get("konec", ())
     html = stahni_js(r["url"]) if r.get("js") else stahni(r["url"])
     radky = html_na_radky(html)
-    dny = rozparsuj_radky(radky, dnes, konec)
+    if r.get("parser") == "sodexo_tyden":
+        dny = rozparsuj_sodexo_tyden(radky, dnes)
+    else:
+        dny = rozparsuj_radky(radky, dnes, konec)
     if not dny and not r.get("js"):                 # prázdné? zkusit jako prohlížeč
         try:
             html = stahni_js(r["url"])
