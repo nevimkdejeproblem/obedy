@@ -55,36 +55,36 @@ function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";cl
 
 /* n = název, h = nápověda, out = slova pro preference.txt (podle nich se hledá v názvech jídel) */
 const SUROVINY=[
- {n:"Koriandr",h:"čerstvá bylinka v asijské a mexické kuchyni",out:"koriandr"},
- {n:"Kopr",h:"koprovka, kulajda, kopr v salátech",out:"kopr"},
- {n:"Olivy",h:"",out:"olivy"},
- {n:"Houby",h:"žampiony, hříbky, hlíva, lišky",out:"houby (žampiony, hříbky, hlíva, lišky)"},
- {n:"Sýrové omáčky",h:"sýrová, gorgonzolová, čtyři sýry",out:"sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry)"},
- {n:"Plísňové sýry",h:"hermelín, niva, gorgonzola",out:"plísňové sýry (hermelín, niva, gorgonzola, plísňový)"},
- {n:"Játra a vnitřnosti",h:"játra, jazyk, dršťky",out:"vnitřnosti (játra, jazyk, dršťky)"},
- {n:"Krevety a mořské plody",h:"krevety, mušle, kalamáry, chobotnice",out:"mořské plody (krevety, mušle, kalamáry, chobotnice)"},
- {n:"Pálivé",h:"chilli, kari, pikantní omáčky",out:"pálivé (pikantní, chilli, kari)"},
- {n:"Česnek",h:"výrazně česnekové jídlo",out:"česnek"},
- {n:"Cibule",h:"cibulka, cibulová omáčka, smažená cibulka",out:"cibule (cibulka, cibulový)"},
- {n:"Kmín",h:"",out:"kmín"},
- {n:"Červená řepa",h:"",out:"červená řepa (řepa, řepy, řepou)"},
- {n:"Kysané zelí",h:"",out:"kysané zelí (zelí, zelný)"},
- {n:"Avokádo",h:"avokádo, guacamole",out:"avokádo (guacamole)"},
- {n:"Kuřecí",h:"",out:"kuřecí (kuře)"},
- {n:"Vepřové",h:"krkovička, panenka, bůček, výpečky",out:"vepřové (krkovička, panenka, bůček, výpečky)"},
- {n:"Hovězí",h:"svíčková, roštěná, steak, guláš",out:"hovězí (svíčková, roštěná, roastbeef, hovězího)"},
- {n:"Zvěřina a kachna",h:"kančí, jelení, dančí, kachna",out:"zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí)"},
- {n:"Uzeniny",h:"párky, klobása, šunka, slanina, salám",out:"uzeniny (párky, klobása, šunka, slanina, salám)"},
- {n:"Losos",h:"",out:"losos"},
- {n:"Ostatní ryby",h:"treska, pstruh, tuňák, candát",out:"ostatní ryby (treska, pstruh, tuňák, candát, kapr)"},
- {n:"Knedlíky",h:"houskové, bramborové",out:"knedlíky"},
- {n:"Rýže",h:"i rizoto",out:"rýže (rizoto)"},
- {n:"Brambory a kaše",h:"vařené, pečené, kaše, pyré",out:"brambory (kaše, pyré)"},
- {n:"Těstoviny",h:"špagety, penne, nudle, lasagne, gnocchi",out:"těstoviny (špagety, penne, nudle, lasagne, gnocchi)"},
- {n:"Hranolky a krokety",h:"",out:"hranolky (krokety)"},
- {n:"Smažené",h:"řízek, smažák, obalované, v trojobalu",out:"smažené"},
- {n:"Smetanové omáčky",h:"svíčková, koprovka, na smetaně",out:"smetanové omáčky (smetanová, smetaně, svíčková)"},
- {n:"Luštěniny",h:"čočka, fazole, cizrna",out:"luštěniny (čočka, fazole, cizrna)"},
+ {n:"Koriandr",p:"např. čerstvý vůbec, v kari mi nevadí",h:"čerstvá bylinka v asijské a mexické kuchyni",out:"koriandr"},
+ {n:"Kopr",p:"např. koprovka ano, kopr v salátu ne",h:"koprovka, kulajda, kopr v salátech",out:"kopr"},
+ {n:"Olivy",p:"např. zelené ano, černé ne",h:"",out:"olivy"},
+ {n:"Houby",p:"např. žampiony ano, hlíva ne",h:"žampiony, hříbky, hlíva, lišky",out:"houby (žampiony, hříbky, hlíva, lišky)"},
+ {n:"Sýrové omáčky",p:"např. na těstovinách ano, k masu ne",h:"sýrová, gorgonzolová, čtyři sýry",out:"sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry)"},
+ {n:"Plísňové sýry",p:"např. hermelín ano, niva ne",h:"hermelín, niva, gorgonzola",out:"plísňové sýry (hermelín, niva, gorgonzola, plísňový)"},
+ {n:"Játra a vnitřnosti",p:"např. kuřecí játra ok, dršťky nikdy",h:"játra, jazyk, dršťky",out:"vnitřnosti (játra, jazyk, dršťky)"},
+ {n:"Krevety a mořské plody",p:"např. krevety ano, mušle ne",h:"krevety, mušle, kalamáry, chobotnice",out:"mořské plody (krevety, mušle, kalamáry, chobotnice)"},
+ {n:"Pálivé",p:"např. lehce pikantní ano, opravdu pálivé ne",h:"chilli, kari, pikantní omáčky",out:"pálivé (pikantní, chilli, kari)"},
+ {n:"Česnek",p:"např. trochu ano, česnečka ne",h:"výrazně česnekové jídlo",out:"česnek"},
+ {n:"Cibule",p:"např. dušená ano, syrová ne",h:"cibulka, cibulová omáčka, smažená cibulka",out:"cibule (cibulka, cibulový)"},
+ {n:"Kmín",p:"např. celý ne, mletý nevadí",h:"",out:"kmín"},
+ {n:"Červená řepa",p:"např. v salátu ano, teplá ne",h:"",out:"červená řepa (řepa, řepy, řepou)"},
+ {n:"Kysané zelí",p:"např. kysané ano, sladké ne",h:"",out:"kysané zelí (zelí, zelný)"},
+ {n:"Avokádo",p:"např. guacamole ano, samotné ne",h:"avokádo, guacamole",out:"avokádo (guacamole)"},
+ {n:"Kuřecí",p:"např. prsa ano, stehna ne",h:"",out:"kuřecí (kuře)"},
+ {n:"Vepřové",p:"např. panenka ano, tučný bůček ne",h:"krkovička, panenka, bůček, výpečky",out:"vepřové (krkovička, panenka, bůček, výpečky)"},
+ {n:"Hovězí",p:"např. svíčková ano, vařené hovězí ne",h:"svíčková, roštěná, steak, guláš",out:"hovězí (svíčková, roštěná, roastbeef, hovězího)"},
+ {n:"Zvěřina a kachna",p:"např. kachna ano, zvěřina ne",h:"kančí, jelení, dančí, kachna",out:"zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí)"},
+ {n:"Uzeniny",p:"např. slanina ano, párky ne",h:"párky, klobása, šunka, slanina, salám",out:"uzeniny (párky, klobása, šunka, slanina, salám)"},
+ {n:"Losos",p:"např. pečený ano, uzený ne",h:"",out:"losos"},
+ {n:"Ostatní ryby",p:"např. bílá ryba ano, kapr ne",h:"treska, pstruh, tuňák, candát",out:"ostatní ryby (treska, pstruh, tuňák, candát, kapr)"},
+ {n:"Knedlíky",p:"např. houskové ano, bramborové ne",h:"houskové, bramborové",out:"knedlíky"},
+ {n:"Rýže",p:"např. jasmínová ano, rizoto ne",h:"i rizoto",out:"rýže (rizoto)"},
+ {n:"Brambory a kaše",p:"např. pečené ano, kaše ne",h:"vařené, pečené, kaše, pyré",out:"brambory (kaše, pyré)"},
+ {n:"Těstoviny",p:"např. špagety ano, lasagne ne",h:"špagety, penne, nudle, lasagne, gnocchi",out:"těstoviny (špagety, penne, nudle, lasagne, gnocchi)"},
+ {n:"Hranolky a krokety",p:"např. občas hranolky ano, krokety ne",h:"",out:"hranolky (krokety)"},
+ {n:"Smažené",p:"např. většinou ne, ale občas řízek ano",h:"řízek, smažák, obalované, v trojobalu",out:"smažené"},
+ {n:"Smetanové omáčky",p:"např. svíčková ano, koprovka ne",h:"svíčková, koprovka, na smetaně",out:"smetanové omáčky (smetanová, smetaně, svíčková)"},
+ {n:"Luštěniny",p:"např. čočka ano, fazole ne",h:"čočka, fazole, cizrna",out:"luštěniny (čočka, fazole, cizrna)"},
 ];
 const VOLBY=[["chce","😍 Miluju"],["spíš ano","🙂 Spíš ano"],["","😐 Je mi to jedno"],["spíš ne","😕 Spíš ne"],["nejí","🙅 Nejím"],["NEEXISTUJE","💀 NEEXISTUJE"]];
 const ALERGENY=[["lepek","Lepek",1],["laktóza","Laktóza / mléko",7],["vejce","Vejce",3],["ryby","Ryby",4],["korýši","Korýši a měkkýši",2],["arašídy","Arašídy",5],["ořechy","Ořechy",8],["sója","Sója",6],["celer","Celer",9],["hořčice","Hořčice",10],["sezam","Sezam",11],["siřičitany","Siřičitany",12],["vlčí bob","Vlčí bob",13]];
@@ -153,8 +153,8 @@ function surovina(){
   $("#app").innerHTML=hlavicka()+`
    <div class="hlava"><div id="kocka"></div><div><div class="nazev" style="margin-top:0">${esc(s.n)}</div><div class="hint">${esc(s.h)}</div></div></div>
    <div class="volby">${VOLBY.map(([v,l],i)=>`<button class="v${i} ${cur===v?"on":""}" data-i="${i}">${l}</button>`).join("")}</div>
-   <div style="margin-top:12px">${pz?"":`<button class="btn small" id="pzbtn">📝 Přidat poznámku</button>`}
-     <div id="pzbox" style="${pz?"":"display:none"}"><input type="text" id="pz" maxlength="140" placeholder="např. jen čerstvý mi vadí, sušený ok" value="${esc(pz)}"></div></div>
+   <label for="pz" style="display:block;margin-top:16px;font-weight:600;font-size:16px">📝 Poznámka <span class="mut" style="font-weight:400">(nepovinné)</span></label>
+   <textarea id="pz" rows="2" maxlength="200" style="margin-top:6px;font-size:16px" placeholder="${esc(s.p||"např. něco ano, něco ne")}">${esc(pz)}</textarea>
    <div class="row" style="margin-top:14px">${krok?`<button class="btn" id="zpet">← Zpět</button>`:""}<div class="sp"></div>${cur!==undefined?`<button class="btn" id="dal">Dál →</button>`:""}</div>
    <p class="mut" style="font-size:12px;margin-bottom:0">Na počítači: klávesy 1–6.</p>`;
   const ulozPz=()=>{const v=($("#pz")?.value||"").trim(); if(v) st.pozn[s.n]=v; else delete st.pozn[s.n];};
@@ -167,7 +167,6 @@ function surovina(){
       $("#app").querySelectorAll("[data-i]").forEach(x=>x.classList.toggle("on",x===b));
       kockaNastav(m,true); setTimeout(()=>{ceka=false;krok++;ukaz()},550)};
   });
-  const pb=$("#pzbtn"); if(pb) pb.onclick=()=>{$("#pzbox").style.display="";pb.remove();$("#pz").focus()};
   $("#pz").oninput=()=>{ulozPz();uloz()};
   const d=$("#dal"); if(d) d.onclick=()=>{ulozPz();uloz();krok++;ukaz()};
   spolecne();
