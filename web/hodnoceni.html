@@ -42,7 +42,7 @@ input[type=text],textarea{font:inherit;padding:9px 12px;border:1px solid var(--l
 </style></head><body>
 <main>
  <div class="row"><h1>⭐ Co ti chutná?</h1><div class="sp"></div><a class="btn" href="./" style="text-decoration:none;font-weight:600">← Zpět na obědy</a></div>
- <p class="mut">30 surovin, u každé jedno kliknutí. Pak alergie a případná poznámka. Zabere to asi 3 minuty.</p>
+ <p class="mut">Cena, 30 surovin (u každé jedno kliknutí), pak alergie a případná poznámka. Zabere to asi 3 minuty.</p>
  <div id="app" class="card"><p class="mut">Načítám…</p></div>
 </main>
 <div id="toast"></div>
@@ -137,16 +137,17 @@ function obrazovkaJmeno(){
 function start(j){
   kdo=j; store.set("obedy_hodnoti",kdo);
   st=store.get(K(),null)||{v:{},pozn:{},alerg:[],alergJine:"",poznamka:""};
-  krok=SUROVINY.findIndex(s=>!(s.n in st.v)); if(krok<0) krok=POCET+2;
+  if(st.cena===undefined){krok=-1}
+  else {krok=SUROVINY.findIndex(s=>!(s.n in st.v)); if(krok<0) krok=POCET+2;}
   ukaz();
 }
-function ukaz(){ if(krok<POCET) surovina(); else if(krok===POCET) alergie(); else if(krok===POCET+1) poznamka(); else vysledek(); }
+function ukaz(){ if(krok<0) cena(); else if(krok<POCET) surovina(); else if(krok===POCET) alergie(); else if(krok===POCET+1) poznamka(); else vysledek(); }
 function hlavicka(){
-  const hotovo=Math.min(krok,POCET+2);
-  return `<div class="row mut"><span>${esc(kdo)} · ${krok<POCET?`${krok+1} / ${POCET}`:krok===POCET?"alergie":krok===POCET+1?"poznámka":"hotovo"}</span><div class="sp"></div><button class="btn small" id="jinyclovek">Změnit jméno</button></div>
+  const hotovo=Math.max(0,Math.min(krok,POCET+2));
+  return `<div class="row mut"><span>${esc(kdo)} · ${krok<0?"cena":krok<POCET?`${krok+1} / ${POCET}`:krok===POCET?"alergie":krok===POCET+1?"poznámka":"hotovo"}</span><div class="sp"></div><button class="btn small" id="jinyclovek">Změnit jméno</button></div>
    <div class="bar"><i style="width:${hotovo/(POCET+2)*100}%"></i></div>`;
 }
-function spolecne(){ const b=$("#jinyclovek"); if(b) b.onclick=obrazovkaJmeno; const z=$("#zpet"); if(z) z.onclick=()=>{krok=Math.max(0,krok-1);ukaz()}; }
+function spolecne(){ const b=$("#jinyclovek"); if(b) b.onclick=obrazovkaJmeno; const z=$("#zpet"); if(z) z.onclick=()=>{krok=Math.max(-1,krok-1);ukaz()}; }
 
 function surovina(){
   const s=SUROVINY[krok], cur=st.v[s.n], pz=st.pozn[s.n]||"";
@@ -155,7 +156,7 @@ function surovina(){
    <div class="volby">${VOLBY.map(([v,l],i)=>`<button class="v${i} ${cur===v?"on":""}" data-i="${i}">${l}</button>`).join("")}</div>
    <label for="pz" style="display:block;margin-top:16px;font-weight:600;font-size:16px">📝 Poznámka <span class="mut" style="font-weight:400">(nepovinné)</span></label>
    <textarea id="pz" rows="2" maxlength="200" style="margin-top:6px;font-size:16px" placeholder="${esc(s.p||"např. něco ano, něco ne")}">${esc(pz)}</textarea>
-   <div class="row" style="margin-top:14px">${krok?`<button class="btn" id="zpet">← Zpět</button>`:""}<div class="sp"></div>${cur!==undefined?`<button class="btn" id="dal">Dál →</button>`:""}</div>
+   <div class="row" style="margin-top:14px"><button class="btn" id="zpet">← Zpět</button><div class="sp"></div>${cur!==undefined?`<button class="btn" id="dal">Dál →</button>`:""}</div>
    <p class="mut" style="font-size:12px;margin-bottom:0">Na počítači: klávesy 1–6.</p>`;
   const ulozPz=()=>{const v=($("#pz")?.value||"").trim(); if(v) st.pozn[s.n]=v; else delete st.pozn[s.n];};
   kockaNastav(cur===undefined?null:cur);
@@ -176,6 +177,19 @@ document.addEventListener("keydown",e=>{
   if(/^[1-6]$/.test(e.key)) $(`.volby [data-i="${+e.key-1}"]`).click();
 });
 
+function cena(){
+  const v=st.cena??220;
+  $("#app").innerHTML=hlavicka()+`
+   <div class="hlava"><div id="kocka"></div><div><div class="nazev" style="font-size:24px;margin-top:0">Od kolika je oběd drahý?</div><div class="hint">Dražší jídla ti pak na stránce zvýrazním červeně.</div></div></div>
+   <div class="row" style="margin-top:18px;flex-wrap:nowrap;align-items:center"><input type="number" id="cena" min="50" max="1000" step="10" value="${esc(v)}" style="font:inherit;font-size:26px;font-weight:700;width:140px;padding:10px 12px;border:1px solid var(--line);border-radius:10px"><span style="font-size:22px;font-weight:600">Kč</span></div>
+   <div class="row" style="margin-top:10px">${[180,200,220,250,300].map(c=>`<button class="pill" data-c="${c}">${c} Kč</button>`).join("")}<button class="pill" data-c="0">je mi to jedno</button></div>
+   <div class="row" style="margin-top:18px"><div class="sp"></div><button class="btn pri velke" id="dal">Dál →</button></div>`;
+  kockaNastav(null);
+  const ul=()=>{const n=parseInt($("#cena").value); st.cena=n>0?n:0; uloz()};
+  $("#app").querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{$("#cena").value=b.dataset.c==="0"?"":b.dataset.c;ul();if(b.dataset.c==="0")kockaNastav("");});
+  $("#cena").oninput=ul; $("#cena").onkeydown=e=>{if(e.key==="Enter"){ul();krok=0;ukaz()}};
+  $("#dal").onclick=()=>{ul();krok=0;ukaz()}; spolecne();
+}
 function alergie(){
   $("#app").innerHTML=hlavicka()+`
    <div class="nazev" style="font-size:24px">Alergie a nesnášenlivosti</div>
@@ -201,6 +215,7 @@ function sestav(){
   for(const s of SUROVINY){const v=st.v[s.n]; if(v) sk[v].push(s.out)}
   let t=kdo+":\n";
   for(const k of ["chce","spíš ano","spíš ne","nejí","NEEXISTUJE"]) if(sk[k].length) t+=`  ${k}: ${sk[k].join(", ")}\n`;
+  if(st.cena>0) t+=`  max cena: ${st.cena}\n`;
   const al=[...st.alerg]; if(st.alergJine) al.push(st.alergJine);
   if(al.length) t+=`  alergie: ${al.join(", ")}\n`;
   const pz=Object.entries(st.pozn).map(([n,p])=>`${n} – ${p}`); if(st.poznamka.trim()) pz.push(st.poznamka.trim().replace(/\s*\n\s*/g," "));
@@ -222,7 +237,7 @@ function vysledek(){
   kockaNastav("chce");
   $("#kopir").onclick=async()=>{const t=$("#vystup").value;try{await navigator.clipboard.writeText(t);$("#okhlaska").style.display="block";$("#kopir").textContent="✅ Zkopírováno"}catch(e){$("#vystup").select();toast("Označeno – zkopíruj Ctrl+C")}};
   const sd=$("#sdilet"); if(sd) sd.onclick=()=>navigator.share({text:$("#vystup").value}).catch(()=>{});
-  spolecne(); $("#zpet").onclick=()=>{krok=0;ukaz()};
+  spolecne(); $("#zpet").onclick=()=>{krok=-1;ukaz()};
   $("#znovu").onclick=()=>{if(confirm("Smazat odpovědi a začít znovu?")){st={v:{},pozn:{},alerg:[],alergJine:"",poznamka:""};uloz();krok=0;ukaz()}};
 }
 
