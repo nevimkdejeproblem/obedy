@@ -23,7 +23,7 @@
 Klčo:
   chce: maso, hodně bílkovin, česnek, cibule (cibulka, cibulový), kuřecí (kuře), vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí), losos, ostatní ryby (treska, pstruh, tuňák, candát, kapr), rýže (rizoto), brambory (kaše, pyré), těstoviny (špagety, penne, nudle, lasagne, gnocchi)
   spíš ano: sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), plísňové sýry (hermelín, niva, gorgonzola, plísňový), mořské plody (krevety, mušle, kalamáry, chobotnice), pálivé (pikantní, chilli, kari), avokádo (guacamole), smetanové omáčky (smetanová, smetaně, svíčková), luštěniny (čočka, fazole, cizrna)
-  spíš ne: uzeniny (párky, klobása, šunka, slanina, salám), knedlíky, hranolky (krokety)
+  spíš ne: uzeniny (párky, klobása, šunka, slanina, salám, uzené, jaternice, jelita, tlačenka, sekaná), knedlíky, hranolky (krokety)
   nejí: vnitřnosti (játra, jazyk, dršťky), smažené, sladké
   NEEXISTUJE: koriandr, kopr, olivy
   poznámka: Smetanové omáčky – koprovka nikdy jinak ano; hodně bílkovin, málo tuků

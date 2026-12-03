@@ -79,7 +79,7 @@ const SKUPINY=[ // [regex na normalizovaný výraz, akce]
   [/^polevk/, (p,z)=>feat(p,"polevka",z)],
 ];
 function stitek(z){return z>=1?"chce: ":z>0?"spíš ano: ":z<=-1?"nejí: ":"spíš ne: "}
-function feat(p,k,z){p.vahy[k]+=(z<0?(k==="smazene"?8:4):2)*z;p.pravidla.push(stitek(z)+POPISKY[k])}
+function feat(p,k,z){p.vahy[k]+=(z<0?(k==="smazene"?8:4):2)*z; if(z<=-1)(p.neji=p.neji||[]).push(k);p.pravidla.push(stitek(z)+POPISKY[k])}
 function kmen(t){t=norm(t);return t.length>=5?t.replace(/[aeiouy]$/,""):t}
 function novyProfil(jmeno){return {jmeno,vahy:{smazene:0,maso:0,ryba:0,vege:0,sladke:0,tezka:0,smetana:0,polevka:0},bilkoviny:0,max_cena:null,slova:[],pravidla:[],poznamka:""}}
 function parsePrefs(txt){
@@ -124,16 +124,16 @@ function hlasuj(jidlo,h){
 /* ---------- hodnocení ---------- */
 function skore(j,p){
   if(!p) return {s:0,why:[],fuj:false};
-  const u=uceni(p.jmeno), why=[]; let s=0, fuj=false;
-  for(const [k,v] of Object.entries(j.f||{})) if(v){const w=(p.vahy[k]||0)+(u.vahy[k]||0); if(Math.abs(w)>=0.5) why.push((w>0?"+":"−")+POPISKY[k]); s+=w}
+  const u=uceni(p.jmeno), why=[]; let s=0, fuj=false, neji=false;
+  for(const [k,v] of Object.entries(j.f||{})) if(v){const w=(p.vahy[k]||0)+(u.vahy[k]||0); if((p.neji||[]).includes(k)) neji=true; if(Math.abs(w)>=0.5) why.push((w>0?"+":"−")+POPISKY[k]); s+=w}
   const b=(p.bilkoviny+u.bilkoviny)*((j.makra?.b||0)/10); s+=b;
   if(b>0){ const g=j.makra?.b||0;
     if(j.f?.maso||j.f?.ryba){ if(g>=40) why.push("+hodně bílkovin"); }
     else if(b>=0.5) why.push("+bílkoviny"); }
   const n=norm(j.nazev);
-  for(const w of p.slova) if(w.k.some(k=>n.includes(k))){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t); if(w.fuj) fuj=true}
+  for(const w of p.slova) if(w.k.some(k=>n.includes(k))){s+=w.z*(w.z>0?2:6); why.push((w.z>0?"+":"−")+w.t); if(w.fuj) fuj=true; if(w.z<=-1) neji=true}
   if(p.max_cena && j.cena>p.max_cena){s-=3; why.push("−cena")}
-  return {s:Math.round(s*10)/10, why, fuj};
+  return {s:Math.round(s*10)/10, why, fuj, neji};
 }
 
 /* ---------- vykreslení ---------- */
@@ -152,7 +152,7 @@ function render(){
   const hlavni=[]; for(const r of MENU.restaurace) for(const j of (r.dny[den]||[])) if(j.kategorie!=="Polévka"&&j.kategorie!=="Dezert") hlavni.push(skore(j,p).s);
   const nej=[], top=new Set();
   if(p){const kand=[];MENU.restaurace.forEach((r,ri)=>(r.dny[den]||[]).forEach((j,ji)=>{
-    if(j.kategorie!=="Polévka"&&j.kategorie!=="Dezert"){const s=skore(j,p).s;if(s>=2)kand.push({s,k:ri+"/"+ji})}}));
+    if(j.kategorie!=="Polévka"&&j.kategorie!=="Dezert"){const x=skore(j,p);if(x.s>=2&&!x.neji&&!x.fuj)kand.push({s:x.s,k:ri+"/"+ji})}}));
     kand.sort((a,b)=>b.s-a.s).slice(0,3).forEach(x=>top.add(x.k));}
   $("#grid").innerHTML=MENU.restaurace.map((r,ri)=>{
     const vsech=r.dny[den]||[];
@@ -162,9 +162,9 @@ function render(){
     poradi.forEach(([j,ji])=>{
       const t=typ(j), soup=t==="pol";
       let html="";
-      const {s,why,fuj}=skore(j,p); const main=t==="hl"; let cls="";
+      const {s,why,fuj,neji}=skore(j,p); const main=t==="hl"; let cls="";
       let hv=false;
-      if(p&&!soup){ cls=s>=2?"good":s<=-1.5?"bad":"mid"; hv=top.has(ri+"/"+ji); if(main&&s>=2) nej.push({s,j,r}); }
+      if(p&&!soup){ cls=(fuj||neji||s<=-1.5)?"bad":s>=2?"good":"mid"; hv=top.has(ri+"/"+ji); if(main&&s>=2) nej.push({s,j,r}); }
       const chips=Object.entries(j.f||{}).filter(([k,v])=>v&&k!=="polevka"&&k!=="maso"&&!(k==="vege"&&j.f.sladke)).map(([k])=>{
         const w=p?(p.vahy[k]||0)+(uceni(kdo).vahy[k]||0):0; return `<span class="chip ${w<=-1?"neg":w>=1?"pos":""}">${POPISKY[k]}</span>`}).join("");
       const m=j.makra||{}, id=norm(j.nazev).slice(0,80);
