@@ -10,6 +10,7 @@
 #      spíš ne: věc, věc          ← jen mírně dolů (rozhoduje mezi podobnými jídly)
 #      nejí: věc, věc, věc        ← červeně
 #      NEEXISTUJE: věc, věc       ← červeně + 💀 lebka
+#      výjimky: věc, věc          ← zeleně i přes "nejí" (např. bezmasé ne, ale smažák ano)
 #      max cena: 200              ← dražší jídla jdou dolů
 #      poznámka: cokoliv
 #
@@ -42,8 +43,19 @@ Petra H.:
   poznámka: Nemám ráda rajčata a sladké k obědu
 
 Ing. Bazuki:
-  nejí:
-  chce:
+  chce: cibule (cibulka, cibulový), kuřecí (kuře), vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí), uzeniny (párky, klobása, šunka, slanina, salám, uzené, jaternice, jelita, tlačenka, sekaná), losos
+  spíš ano: vnitřnosti (játra, jazyk, dršťky), kmín, červená řepa (řepa, řepy, řepou), rýže (rizoto), brambory (kaše, pyré), hranolky (krokety), smažené, smetanové omáčky (smetanová, smetaně, svíčková)
+  spíš ne: kopr, kysané zelí (zelí, zelný), ostatní ryby (treska, pstruh, tuňák, candát, kapr)
+  nejí: olivy, houby (žampiony, hříbky, hlíva, lišky), pálivé (pikantní, chilli, kari), bezmasé
+  NEEXISTUJE: sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), plísňové sýry (hermelín, niva, gorgonzola, plísňový)
+  výjimky: smažený sýr (smažák, smažený hermelín, smažený eidam, smažený uzený sýr), palačinky (palačinka)
+  max cena: 220
+  poznámka: absokurvalutně pohrdám veganskými jídly, jediný výjimky jsou smažák a palačinky s jahůdkama
+
+(╯°□°）╯︵ ┻━┻:
+  spíš ano: pálivé (pikantní, chilli, kari)
+  spíš ne: vnitřnosti (játra, jazyk, dršťky)
+  max cena: 200
 
 Na vždycky blázen:
   nejí:
