@@ -68,3 +68,9 @@ Ing. Tony Soprano:
   spíš ano: kopr, olivy, houby (žampiony, hříbky, hlíva, lišky), pálivé (pikantní, chilli, kari), česnek, kuřecí (kuře), hovězí (svíčková, roštěná, roastbeef, hovězího), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí), rýže (rizoto)
   spíš ne: červená řepa (řepa, řepy, řepou), vepřové (krkovička, panenka, bůček, výpečky), uzeniny (párky, klobása, šunka, slanina, salám, uzené, jaternice, jelita, tlačenka, sekaná), brambory (kaše, pyré), těstoviny (špagety, penne, nudle, lasagne, gnocchi), hranolky (krokety), smetanové omáčky (smetanová, smetaně, svíčková)
   nejí: knedlíky, smažené
+
+TestA:
+  chce: koriandr, kopr, olivy, sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), česnek, cibule (cibulka, cibulový), kysané zelí (zelí, zelný), avokádo (guacamole), kuřecí (kuře), vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího), knedlíky, brambory (kaše, pyré), těstoviny (špagety, penne, nudle, lasagne, gnocchi), hranolky (krokety), smažené, smetanové omáčky (smetanová, smetaně, svíčková)
+  spíš ano: plísňové sýry (hermelín, niva, gorgonzola, plísňový), mořské plody (krevety, mušle, kalamáry, chobotnice), kmín, uzeniny (párky, klobása, šunka, slanina, salám, uzené, jaternice, jelita, tlačenka, sekaná), losos, ostatní ryby (treska, pstruh, tuňák, candát, kapr), luštěniny (čočka, fazole, cizrna)
+  spíš ne: houby (žampiony, hříbky, hlíva, lišky), vnitřnosti (játra, jazyk, dršťky), červená řepa (řepa, řepy, řepou), rýže (rizoto)
+  max cena: 220
