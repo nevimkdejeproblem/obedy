@@ -2,9 +2,9 @@ name: Obědy – stáhnout menu a zveřejnit
 
 on:
   schedule:
-    # časy jsou v UTC: 8:00 a 9:15 UTC = 9:00 a 10:15 v zimě (10:00 a 11:15 v létě), po–pá
-    - cron: "0 8 * * 1-5"
-    - cron: "15 9 * * 1-5"
+    # časy jsou v UTC (v zimě +1 h, v létě +2 h): každou půlhodinu 6:00–10:30 UTC = 7:00–11:30 u nás, po–pá
+    # (GitHub naplánované úlohy často zpožďuje, víc pokusů = jistota, že je menu ráno nahoře)
+    - cron: "*/30 6-10 * * 1-5"
   workflow_dispatch:        # tlačítko "Run workflow" = ruční načtení
   push:
     branches: [main]
