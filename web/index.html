@@ -186,7 +186,7 @@ function render(){
     });
     const chyba=r.chyba?`<div class="err">⚠ ${esc(r.chyba)} <a href="${esc(r.url)}" target="_blank" rel="noopener">Otevřít web</a></div>`:"";
     const prazdne=!vsech.length&&!r.chyba?`<p class="mut">Pro tento den tu menu není.</p>`:"";
-    return `<section class="rest"><h2><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.nazev)} ↗</a></h2>${r.zaloha?`<div class="mut" style="font-size:12px" title="Poslední stažení se nepovedlo, zobrazuje se dřívější menu.">⏱ menu ze ${esc(r.zaloha.replace(/^(\d{4})-(\d\d)-(\d\d)T/,(a,y,m,d)=>`${+d}.${+m}. `))}</div>`:""}
+    return `<section class="rest"><div><h2><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.nazev)} ↗</a></h2>${r.zaloha?`<div class="mut" style="font-size:12px" title="Poslední stažení se nepovedlo, zobrazuje se dřívější menu.">⏱ menu ze ${esc(r.zaloha.replace(/^(\d{4})-(\d\d)-(\d\d)T/,(a,y,m,d)=>`${+d}.${+m}. `))}</div>`:""}</div>
       <div class="mains">${chyba}${prazdne}<div class="kat">Hlavní jídla</div>${sekce.hl}</div>
       <div>${sekce.dez?`<div class="kat soupsep">Dezerty</div>${sekce.dez}`:""}</div>
       <div>${sekce.pol?`<div class="kat soupsep">Polévky</div>${sekce.pol}`:""}</div></section>`}).join("");
