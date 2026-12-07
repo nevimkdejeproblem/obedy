@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-07T10:04",
+ "nacteno": "2026-12-07T10:07",
  "dnes": "2026-12-07",
  "restaurace": [
   {
@@ -1290,7 +1290,8 @@
      }
     ]
    },
-   "chyba": null
+   "chyba": null,
+   "zaloha": "2026-12-07T10:04"
   },
   {
    "id": "abatis",
@@ -1412,7 +1413,7 @@
       "nazev": "Panna cotta s mangovým chutney",
       "cena": 75,
       "vaha": "1ks",
-      "kategorie": "Hlavní jídlo",
+      "kategorie": "Dezert",
       "f": {
        "polevka": false,
        "smazene": false,
