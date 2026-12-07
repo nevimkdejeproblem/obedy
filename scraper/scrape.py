@@ -511,8 +511,13 @@ def zpracuj(r, dnes, debug):
             debug.append(f"({r['nazev']} – další zdroj selhal: {e})")
     if "bez_data" in dny:                      # menu bez data bereme jako dnešní
         dny.setdefault(dnes.isoformat(), []).extend(dny.pop("bez_data"))
+    DEZERTY = ("panna cotta", "dort", "tiramisu", "cheesecake", "brownie", "zmrzlin", "muffin", "kolac", "strudl",
+               "strudel", "pudink", "mousse", "creme brulee", "makronk", "sorbet", "parfait", "dezert", "zakusek",
+               "rezy", "buchta", "crumble", "fondant", "cupcake", "eclair", "vetrnik", "laskonk", "medovnik")
     for jidla in dny.values():
         for j in jidla:
+            if j["kategorie"] != "Polévka" and any(k in bez_diakritiky(j["nazev"]) for k in DEZERTY):
+                j["kategorie"] = "Dezert"
             j["f"] = vlastnosti(j)
             j["makra"] = odhad_maker(j, j["f"])
     return dny
