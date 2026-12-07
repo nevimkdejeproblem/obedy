@@ -2,9 +2,11 @@ name: Obědy – stáhnout menu a zveřejnit
 
 on:
   schedule:
-    # časy jsou v UTC (v zimě +1 h, v létě +2 h): každou půlhodinu 6:00–10:30 UTC = 7:00–11:30 u nás, po–pá
-    # (GitHub naplánované úlohy často zpožďuje, víc pokusů = jistota, že je menu ráno nahoře)
-    - cron: "*/30 6-10 * * 1-5"
+    # časy jsou v UTC (u nás v zimě +1 h, v létě +2 h). GitHub naplánované úlohy často zpožďuje,
+    # proto víc pokusů: po–pá každou půlhodinu od 5:00 UTC (= 6:00 u nás, menu ready dávno před 8:30)
+    - cron: "*/30 5-10 * * 1-5"
+    # neděle: 9, 13, 17 a 20 h u nás – stáhne menu na nový týden, jakmile ho restaurace zveřejní
+    - cron: "0 8,12,16,19 * * 0"
   workflow_dispatch:        # tlačítko "Run workflow" = ruční načtení
   push:
     branches: [main]
