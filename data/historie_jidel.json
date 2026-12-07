@@ -334,5 +334,401 @@
 "kategorie": "Vegetariánské",
 "vaha": null,
 "zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Holandský řízek, bramborová kaše, kyselá okurka",
+"kategorie": "Menu",
+"vaha": "200g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Cajunské krémové penne s grilovanou vepřovou panenkou a pečenou paprikou",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Indické Biriyani s kuřecím masem, okurková raita, vejce",
+"kategorie": "Heart dish",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Portobelo-kuskus Bowl, pečená zelenina, olivy, šlehaná zauzená feta",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Halušky s trhaným kachním masem, hříbky a zelím, pažitka",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Grilovaný flank steak, pečené grenaille brambůrky, výběr omáček",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Korejský Gochujang Tuňák Bowl, jasmínová rýže, okurky, edamame, ředkvičky, aioli omáčka, sezam",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Veggie lasagne, lilek, rajčata, červená čočka, omáčka romesco, rukola",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Grilovaný vepřový kotlet, zelené fazolky, pečené brambory, ranch dresink",
+"kategorie": "Menu",
+"vaha": "180g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Smetanové bramborovo-celerové gratinky, hovězí konfit, smažená cibulka, pažitka",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Chilli con carne z krůtího masa, dušená rýže, zakysaná smetana, koriandr",
+"kategorie": "Heart dish",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Smažená kari rýže se zeleninou, pečené tofu, vejce, jarní cibulka",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Vepřové maso v mrkvi, vařený brambor",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Kuřecí roláda se sušenými rajčaty, bramborová kaše, listový salátek",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Hovězí maso po sečuansku, sojová omáčka, pepř, zelí bílé, česnek, chilli, jasmínová rýže",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Špagety aglio olio peperoncino, parmezán",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Znojemská hovězí pečeně, dušená rýže",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Kuřecí Buffalo Burger, zelný salát, omáčka z modrého sýra, pikantní rajčatová omáčka, bramborové hranolky",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Vepřová saltimbocca, sušená šunka, šalvěj, zelené fazolky, bramborová kaše",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Vlažný pohankový salát s medovou červenou řepou, baby špenát, marinované brusinky, grilovaný kozí sýr, dýňová semínka",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Lasagne alla Bolognese",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Vegetariánské květákové curry s kokosovým mlékem, rýže basmati",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Grilovaný kuřecí steak zapečený s camembertem, brusinková majonéza, hranolky",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Krůtí medailonky saltimbocca, americké brambory",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Vepřová krkovice na česneku, dušené bílé zelí a houskové knedlíky",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Penne all arrabbiata",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Kuřecí stripsy v cornflakes, bramborová kaše",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Svíčková hovězí pečeně s houskovým knedlíkem",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Kuřecí Kung Pao, rýže",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Obalovaná gouda, tatarská omáčka, petrželkový brambor",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Pomalu dušené dančí ragú se šípkovou omáčkou, karlovarský knedlík",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Těstoviny se smetanovosýrovou omáčkou, baby špenátem a praženými slunečnicovými semínky",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Pečené kuřecí stehno BBQ, kukuřice a šťouchaný brambor",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Kuřecí Stroganoff, dušená rýže",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Smažené vepřové řízečky, tradiční bramborový salát",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Dančí plec se švestkovou omáčkou, žemlovým knedlíkem s perníkem a bylinkami",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Šunkofleky s uzenou krkovicí a kyselou okurkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Caesar salát s kuřecím masem a parmezánem",
+"kategorie": "Hlavní jídlo",
+"vaha": "250g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Restované soba nudle s uzeným tofu a zeleninou",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Vepřové karé po cikánsku s jasmínovou rýží",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Pečené kuřecí stehno s bramborovou kaší a rajčatovým salátkem s cibulkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Vepřový řízek s vařeným bramborem a kyselou okurkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí plátek na houbách s jasmínovou rýží",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Špagety aglio-olio peperoncino",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Španělský ptáček s jasmínovou rýží",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Karbanátky se šťouchanými bramborami a estragonová hořčice",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí prso zapečené s rajčaty a mozzarellou s bazalkovým kuskusem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí špíz se zeleninou s pečenými bramborami a chipotle majonézou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Koprová omáčka s vajíčkem a houskovým knedlíkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí prso na paprice s těstovinou a čerstvou petrželkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Mexické fazole se zeleninou a náším podmáslovým chlebem",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Masové špejle, vařený brambor s máslem a petrželkou, salátek tzaziki",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Kuřecí CLUB sandwich se slaninou a česnekovou majonézou, smažené bram. Chipsy",
+"kategorie": "Specialita",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Piškotový dort s jahodami",
+"kategorie": "Dezert",
+"vaha": "100g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Bramborové noky s boloňskou směsí, sýrem gran-moravia a rukolou",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Uzená vepřová kýta s křenovou omáčkou a karlovarským knedlíkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Quesadilla s trhaným kuřecím masem, cheddar, jalapeňos a smažené hranolky",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Pštrosí vejce s máslovou bramborovou kaší a okurkovým slaátkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Spicy pork belly on a lentil salad with sautéed vegetables",
+"kategorie": "Hlavní jídlo",
+"vaha": null,
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Caesar wrap s kuřecí masem a smaženými hranolkami",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Burrito s fazolemi a rýží, salátek pico de gallo",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Sekaný máslový řízek s bramborovou kaší a okurkovým salátkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Pečený věpřový vrabec s červeným zelím a houskovým knedlíkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Těstoviny penne s čerstvými rajčaty, mozzarellou a bazalkovým pestem",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Sekaná v bulce s marin. okurkami, medovo-hořčičný dresink,hranolky a chipotle majonéza",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Vepřová játra na roštu, smažené bramborové hranolky a naše tatarská omáčka",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
 }
 ]
