@@ -314,16 +314,17 @@ def vlastnosti(j):
                         "gyros", "kebab", "chicken", "beef", "pork", "jatr", "srnci", "jelen", "masov",
                         "drubez", "teriyaki s kur", "bacon", "salam", "parek", "rizek", "danci", "hrbet", "bazant",
                         "kralik", "husa", "husi", "kozli", "ragu", "bolognes", "chili con", "kuratk", "jaternic",
-                        "jelit", "tlacenk", "prejt", "kapsalon", "wings", "kridla", "kridel", "pulled"]) \
+                        "jelit", "tlacenk", "prejt", "kapsalon", "wings", "kridla", "kridel", "pulled", "ptacek", "ptacky", "kare", "kyta", "flank", "medailon", "saltimbocc",
+                        "pork", "belly", "plec", "konfit", "biriyani s kur", "spiz", "spejl", "kotlet", "stroganof"]) \
            or re.search(r"\bmas(o|a|em|ove|ovy|ou)\b", t) is not None
     ryba = obsahuje(t, ["losos", "tresk", "ryb", "tunak", "pstruh", "candat", "kapr", "tilapi", "krevet",
                         "makrel", "sled", "pangas", "morsk", "okoun", "dorad"])
     f["maso"] = bool(maso)
     f["ryba"] = ryba
     f["sladke"] = obsahuje(t, ["palacin", "livan", "vdolek", "buchtick", "dukatov", "karamel", "povidl",
-                               "slehan", "krupicov", "ovocne knedl", "strudl", "kolac", "dort", "zmrzlin",
+                               "slehac", "slehack", "krupicov", "ovocne knedl", "strudl", "kolac", "dort", "zmrzlin",
                                "nutell", "sirup", "pancake", "muffin", "koblih", "jahodov", "borůvk", "boruvk",
-                               "sladk", "skoric", "cokolad", "panna cotta", "tiramisu", "cheesecake", "brownie"]) and not maso
+                               "sladk", "skoric", "cokolad", "panna cotta", "tiramisu", "cheesecake", "brownie"]) and not maso and j["kategorie"] != "Polévka"
     f["sladke"] = f["sladke"] or j["kategorie"] == "Dezert"
     f["vege"] = not maso and not ryba
     f["tezka"] = obsahuje(t, ["knedl", "hranol", "kase", "kroket", "testovin", "penne", "spaget", "lasagn",
@@ -334,66 +335,152 @@ def vlastnosti(j):
     return {k: bool(v) for k, v in f.items()}
 
 def odhad_maker(j, f):
-    """Hrubý odhad podle typu masa, gramáže a přílohy. Jen orientační!"""
+    """Odhad maker pro polední restaurační porci: maso + tuk na vaření + příloha + omáčka + sýr/vejce/luštěniny + zelenina.
+    Hodnoty jsou pro běžné restaurační porce (např. 250 g vařené rýže, 5–6 knedlíků, 180 g hranolek)."""
     t = bez_diakritiky(j["nazev"])
+    has = lambda *k: any(x in t for x in k)
     vaha = None
     if j.get("vaha"):
-        m = re.match(r"(\d+)g", j["vaha"].replace(" ", "").lower())
-        if m:
-            vaha = int(m.group(1))
+        mv = re.match(r"(\d+)g", j["vaha"].replace(" ", "").lower())
+        if mv:
+            vaha = int(mv.group(1))
+    P = C = F = 0.0
     if f["polevka"]:
-        b = 5 + (7 if f["maso"] or f["ryba"] else 0) + (5 if obsahuje(t, ["cock", "fazol", "hrach", "cizrn"]) else 0)
-        s = 12 + (8 if obsahuje(t, ["bramb", "cock", "fazol", "nudl", "tarhon", "kroup", "knedl"]) else 0)
-        tuk = 5 + (8 if f["smetana"] else 0) + (5 if obsahuje(t, ["uzenin", "klobas", "slanin"]) else 0)
-    elif f["sladke"]:
-        b = 12 + (10 if obsahuje(t, ["tvaroh"]) else 0)
-        s = 85
-        tuk = 20 + (10 if obsahuje(t, ["slehac", "karamel", "maslo", "maslov"]) else 0)
+        P, C, F = 5, 8, 4
+        if has("krem", "smetan", "kulajd"): F += 10; C += 6
+        if f["maso"] or f["ryba"]: P += 8; F += 3
+        if has("cock", "fazol", "hrach", "cizrn"): P += 6; C += 12
+        if has("bramb", "nudl", "tarhon", "kroup", "knedl", "rize", "ryz"): C += 12
+        if has("gulas", "drstk", "uzen", "klobas", "slanin"): F += 8
+    elif f["sladke"] or j["kategorie"] == "Dezert":
+        P, C, F = 6, 55, 18
+        if has("slehac", "smetan", "mascarpon", "panna cotta", "tvaroh", "cheesecake", "maslo", "karamel"): F += 8
+        if has("palacin", "livan", "knedlik", "buchtick", "vdol", "kolac"): C += 20; P += 6
+    elif has("lasagn"):
+        P, C, F = (20, 55, 25) if f["vege"] else (36, 55, 38)
+    elif has("pizza"):
+        P, C, F = 32, 100, 34
     else:
-        b, tuk = 0, 0
+        # --- maso / ryba
         if f["maso"] or f["ryba"]:
-            if vaha and vaha <= 250:
+            if vaha and vaha <= 260:
                 masa = vaha
             elif vaha:
-                masa = vaha * 0.35           # např. 300g salát/těstoviny = celková porce
+                masa = vaha * 0.35
+            elif has("testovin", "penne", "spaget", "nudl", "tagliat", "halusk", "noky", "gnocchi", "rizot", "salat", "wrap", "tortil", "burrito", "quesad", "sandwich", "bowl", "kari", "curry", "chilli", "ragu", "biriyani", "biryani"):
+                masa = 110
             else:
                 masa = 130
-            if obsahuje(t, ["gulas", "lasagn", "testovin", "penne", "nudl", "plnen", "rizot", "salat", "tortil"]) and not (vaha and vaha <= 250):
-                masa *= 0.8
-            if obsahuje(t, ["mlet", "karbanat", "sekan", "klobas", "uzenin", "parek"]):
-                b += masa * 0.16
+            if has("mlet", "karbanat", "sekan", "klobas", "uzenin", "parek", "burger", "cevap", "kofta"):
+                pf, ff = 0.16, 0.18
+            elif has("krkovic", "bucek", "pork belly", "zebr", "kach", "vypeck", "konfit"):
+                pf, ff = 0.18, 0.22
+            elif has("losos", "makrel"):
+                pf, ff = 0.20, 0.13
+            elif f["ryba"]:
+                pf, ff = 0.19, 0.03
+            elif has("kure", "kuri", "krut", "chicken", "drubez"):
+                pf, ff = 0.23, (0.09 if has("stehn", "trhan", "kridl", "wings") else 0.03)
+            elif has("hovez", "rosten", "roast", "svickov", "steak", "biftek", "flank", "ptacek", "znojem", "segedin", "gulas"):
+                pf, ff = 0.21, 0.09
+            elif has("danci", "kanc", "jelen", "srnc", "zverin"):
+                pf, ff = 0.22, 0.05
+            else:                                   # vepřové a ostatní
+                pf, ff = 0.20, 0.10
+            P += masa * pf; F += masa * ff
+        # --- obalování a smažení (hranolky se počítají jako příloha, ne tady)
+        t_bez = t
+        for k in ("smazene bramborove hranol", "smazenymi hranol", "smazene hranol", "smazene bram", "smazena cibul",
+                  "smazenou cibul", "smazene cibul", "smazena kari ryze", "smazena ryze"):
+            t_bez = t_bez.replace(k, " ")
+        obalovane = any(k in t_bez for k in ("smaz", "obalov", "trojobal", "rizek", "rizeck", "strips", "cornflak",
+                                               "nugget", "tonkatsu", "cordon", "v testicku", "fritovan", "langos"))
+        if obalovane:
+            F += 28; C += 22; P += 6
+        else:
+            F += 10                                 # tuk na vaření / máslo do omáčky
+        if has("smazena cibul", "smazenou cibul", "smazene cibul"):
+            F += 8; C += 6
+        C += 8                                      # zelenina, zahuštění
+        # --- příloha (hlavní naplno, další na 60 %)
+        PRILOHY = [
+            (("bramborov knedl", "bramborove knedl", "bramborovymi knedl"), (75, 2, 5)),
+            (("knedl",), (85, 3, 12)),
+            (("halusk",), (80, 4, 8)),
+            (("noky", "gnocchi"), (75, 4, 6)),
+            (("testovin", "penne", "spaget", "nudl", "tagliat", "pasta", "makaron", "soba"), (80, 3, 13)),
+            (("rizot",), (75, 12, 8)),
+            (("ryz", "biriyani", "biryani", "pilaf"), (75, 3, 6)),
+            (("kuskus", "bulgur", "pohank", "quinoa", "kroup"), (60, 3, 9)),
+            (("hranol", "chips", "chipsy", "batatove hranol"), (60, 25, 6)),
+            (("americke bramb",), (50, 16, 5)),
+            (("gratin",), (35, 25, 8)),
+            (("bramborovy salat", "bramborovym salat", "bramborovy salat"), (40, 22, 4)),
+            (("kroket",), (45, 22, 5)),
+            (("kase", "pyre", "stouchan"), (40, 14, 5)),
+            (("pecene bramb", "pecenymi bramb", "pecenym bramb", "grenaill", "opecene bramb", "opeceny bramb", "rozmarynov"), (45, 12, 4)),
+            (("bramb",), (45, 1, 4)),
+            (("tortil", "wrap", "burrito", "quesad"), (50, 10, 9)),
+            (("burger", "sandwich", "bageta", "bulk", "houska", "chleb", "topink", "pita", "toast"), (45, 6, 8)),
+        ]
+        nalez = []
+        zbyle = t
+        for klice, hodn in PRILOHY:
+            if any(k in zbyle for k in klice):
+                nalez.append(hodn)
+                for k in klice:
+                    zbyle = zbyle.replace(k, " ")
+        nalez.sort(key=lambda h: -(4 * h[0] + 9 * h[1] + 4 * h[2]))
+        PORCE = 0.85                                # polední porce bývají menší než "plný talíř"
+        for i, (c, fat, p) in enumerate(nalez):
+            k = PORCE * (1.0 if i == 0 else 0.6)
+            C += c * k; F += fat * k; P += p * k
+        if not nalez:
+            C += 10
+        if has("s maslem", "maslov", "na masle") and nalez:
+            F += 8
+        # --- omáčky a dresinky
+        if has("smetan", "krem", "svickov", "koprov", "stroganof", "syrov", "gorgonzol", "carbonar", "bechamel", "na pepri", "hribkov", "houbov", "na houbach") and not has("gratin", "zakysan"):
+            F += 22; C += 10; P += 3
+        elif has("demi", "stav", "omack", "ragu", "sipkov", "svestkov", "brusink", "na cesneku", "na paprice", "po cikansku"):
+            F += 8; C += 10
+        if has("rajsk", "rajcat", "bolognes", "boloňs", "arrabbiat", "pomodor"):
+            F += 6; C += 10
+        if has("kokos", "curry", "kari", "masala", "korma"):
+            F += 18; C += 8
+        if has("bbq", "teriyaki", "sladkokysel", "gochujang", "kung pao", "medov", "sweet chilli", "chutney"):
+            C += 15; F += 6
+        if has("majonez", "tatarsk", "aioli", "dresink", "ranch", "remoulad", "caesar"):
+            F += 20; C += 2
+        if has("tzatzik", "tzaziki", "raita", "zakysan", "jogurt"):
+            F += 5; C += 4; P += 3
+        # --- další bílkoviny
+        if has("hermelin", "eidam", "gouda", "camembert", "mozzarel", "cheddar", "parmez", "grana", "feta", "halloum", "syr", "gran-moravia", "gran moravia"):
+            if f["vege"] and not has("syrov"):
+                P += 18; F += 20
             else:
-                b += masa * (0.19 if f["ryba"] else 0.21)
-            if obsahuje(t, ["krkovic", "bucek", "zebr", "kach", "klobas", "slanin", "kanc", "vypeck", "uzen", "sekan", "karbanat", "mlet"]):
-                tuk += masa * 0.18
-            elif obsahuje(t, ["losos", "makrel"]):
-                tuk += masa * 0.13
-            elif obsahuje(t, ["vepr", "gulas"]):
-                tuk += masa * 0.11
-            elif obsahuje(t, ["hovez", "rosten", "roast", "svickov", "steak", "biftek"]):
-                tuk += masa * 0.08
-            else:
-                tuk += masa * 0.05
-        if obsahuje(t, ["vejc", "vejce"]): b += 7; tuk += 6
-        if obsahuje(t, ["cock", "cizrn", "dhal", "hrach"]) or ("fazol" in t and "fazolk" not in t): b += 15
-        if obsahuje(t, ["tofu", "tempeh", "tvaroh", "cottage"]): b += 14; tuk += 6
-        if obsahuje(t, ["hermelin", "eidam", "syr", "parmez", "grana", "cheddar", "mozzarel", "halloum"]):
-            b += 12 if f["vege"] else 5; tuk += 18 if f["vege"] else 7
-        prilohy = [("knedl", 65), ("testovin", 80), ("penne", 80), ("spaget", 80), ("lasagn", 55), ("nudl", 70),
-                   ("noky", 70), ("gnocchi", 70), ("halusk", 70), ("ryz", 65), ("rizot", 65), ("hranol", 45),
-                   ("kroket", 40), ("kase", 35), ("bramb", 40), ("chleb", 35), ("tortil", 40), ("houska", 35),
-                   ("kroup", 45), ("bulgur", 45), ("kuskus", 50), ("plack", 50), ("pizza", 90)]
-        nalez = sorted({v for k, v in prilohy if k in t}, reverse=True)
-        s = (nalez[0] + 0.3 * sum(nalez[1:])) if nalez else 20
-        if f["vege"] and not nalez and obsahuje(t, ["salat"]):
-            s = 15
-        s += 8                                           # omáčky, zelenina
-        b += 6                                           # bílkoviny z přílohy
-        tuk += 8
-        if f["smazene"]: tuk += 22; s += 15
-        if f["smetana"]: tuk += 12
-    kcal = 4 * b + 4 * s + 9 * tuk
-    return {"b": round(b), "s": round(s), "t": round(tuk), "kcal": int(round(kcal, -1))}
+                P += 7; F += 10
+        if has("vejce", "vejci", "vajic", "vajick"):
+            P += 7; F += 7
+            if has("sazen"): F += 4
+        if has("cock", "cizrn", "dhal", "hrach") or ("fazol" in t and "fazolk" not in t):
+            P += 15; C += 35; F += 3
+        if has("edamame"):
+            P += 8; C += 6; F += 4
+        if has("tofu", "tempeh", "seitan"):
+            P += 15; F += 9; C += 4
+        if has("slanin", "sunk", "prosciut", "saltimbocc", "pancett") and not (f["maso"] and has("sunkofle")):
+            P += 6; F += 8
+        if has("sunkofle"):
+            C += 60; F += 10
+        if has("orech", "arasid", "kesu", "slunecnic", "semin", "piniov"):
+            F += 10; P += 4
+        if has("avokad", "guacamol"):
+            F += 12
+        if has("olivy", "olivami", "olivov"):
+            F += 5
+    kcal = 4 * P + 4 * C + 9 * F
+    return {"b": round(P), "s": round(C), "t": round(F), "kcal": int(round(kcal, -1))}
 
 # ---------------------------------------------------------------- hlavní běh
 def zpracuj(r, dnes, debug):
