@@ -105,22 +105,23 @@ CZ
 EN
 Naším posláním je neustále zlepšovat kvalitu každodenního života našich zákazníků. Proto pro Vás připravujeme jídlo, na kterém si nejen pochutnáte, ale které Vám zároveň dodá energii potřebnou pro Váš lepší den.
 Jídelní lístek
-Dnešní nabídka jídelního lístku: Pondělí 7. 12. 2026
+Dnešní nabídka jídelního lístku: Úterý 8. 12. 2026
 Jídelní lístek na celý týden zde
 Cena porce | Alergeny
 Polévka
-Čínská hot a sour s kuřecím masem | 53 Kč
+Hovězí vývar s masem, zeleninou a nudlemi | 53 Kč
 Polévka
-Valašská kyselica, zelí, brambory, houby | 53 Kč
+Jihočeská kulajda, houby, brambory, vejce, kopr | 53 Kč
 Menu 1
-200g
-Holandský řízek, bramborová kaše, kyselá okurka | 186 Kč
+Halušky s trhaným kachním masem, hříbky a zelím, pažitka | 189 Kč
 Menu 2
-Cajunské krémové penne s grilovanou vepřovou panenkou a pečenou paprikou | 194 Kč
+150g
+Grilovaný flank steak, pečené grenaille brambůrky, výběr omáček | 215 Kč
 Heart dish
-Indické Biriyani s kuřecím masem, okurková raita, vejce | 194 Kč
+150g
+Korejský Gochujang Tuňák Bowl, jasmínová rýže, okurky, edamame, ředkvičky, aioli omáčka, sezam | 215 Kč
 Vegetarian meal
-Portobelo-kuskus Bowl, pečená zelenina, olivy, šlehaná zauzená feta | 189 Kč
+Veggie lasagne, lilek, rajčata, červená čočka, omáčka romesco, rukola | 186 Kč
 Alergeny:
 Alergenní a nesnášenlivé látky dle nařízení EU č. 1169 / 2011
 Kontakty a provozní doba
@@ -406,31 +407,6 @@ Denní menu
 Speciální nabídka
 Jídelní lístek
 Nápojový lístek
-Pondělí 7. 12. 2026
-Monday
-7. 12. 2026
-Montag
-7. 12. 2026
-Poniedziałek
-7. 12. 2026
-Polévka Soup Suppe Zupa
-0,3l Hovězí vývar s masem a zeleninou, polévkové nudličky
-Beef broth with meat and vegetables, soup noodles | 69 Kč
-0,3l Květáková polévka s kari a chilli
-Cauliflower soup with curry and chili | 69 Kč
-Hlavní jídlo Main meal Hauptmahlzeit Danie główne
-150g Kuřecí prso na paprice s těstovinou a čerstvou petrželkou
-Chicken breast in paprika sauce with pasta and fresh parsley | 195 Kč
-300g Mexické fazole se zeleninou a náším podmáslovým chlebem
-Mexican-style beans with vegetables and our buttermilk bread | 185 Kč
-200g Masové špejle, vařený brambor s máslem a petrželkou, salátek tzaziki
-Meat skewers, boiled potatoes with butter and parsley, small tzatziki salad | 215 Kč
-Specialita Speciality Spezialität Specjalność
-150g Kuřecí CLUB sandwich se slaninou a česnekovou majonézou, smažené bram. Chipsy
-Chicken Club sandwich with bacon and garlic mayonnaise, potato chips | 255 Kč
-Dezert Dessert Nachtisch Deser
-100g Piškotový dort s jahodami
-Sponge cake with strawberries | 115 Kč
 Úterý 8. 12. 2026
 Tuesday
 8. 12. 2026
@@ -764,3 +740,28 @@ Martini Dry 15% | 85 Kč
 0,1l | Campari | 85 Kč
 Prosecco/šumivá vína/champagne
 0,15l / 0,75
+Prosecco Borga DOC extra dry
+90 / 430 Kč
+0,75l | Bohemi demi sec/ Nealko | 350/250 Kč
+0,75l | G. H. Mumm Champagne Brut | 1950 Kč
+0,15 / 0,75 | Prosecco Luna, rosé | 90 / 450 Kč
+Bílá Vína
+0,15l | Chardonnay Borga, Itálie, suché | 75 Kč
+0,15l / 0,75
+Rulandské šedé Sedlák, ČR, pozdní sběr, suché
+90 / 430 Kč
+0,75l | Sauvignon Thaya, ČR, suché | 490 Kč
+0,75l | Tramín Červený Thaya, ČR, polosuché | 490 Kč
+0,75l | Chardonnay Thaya, ČR, suché | 490 Kč
+0,75 | Riesling Espenhof, Německo, suché | 560 Kč
+Růžová vína
+0,75l | Frankovka rosé, Filiberk, ČR | 570 Kč
+0,15l/0,75l | Zweigeltrebe rosé, Špalek ČR, polosuché | 85/425 Kč
+Čerevná vína
+0,15l | Primitivo Borga, Itálie, suché | 75 Kč
+0,15 /
+0,75l
+Frankovka Mádl, ČR, pozdní sběr, suché
+90 / | 430 Kč
+0,75l | Pinot Noir Kraus, ČR, suché | 490 Kč
+0,75l | Primitivo Cantina Sava, Itálie, suché | 510 Kč
