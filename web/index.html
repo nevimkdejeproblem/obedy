@@ -26,8 +26,9 @@ main{padding:14px 18px 60px;max-width:1500px;margin:0 auto}
 .j .top{display:flex;gap:8px}.j .nm{flex:1}.j .cn{font-weight:600;white-space:nowrap;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
 .j .meta{font-size:12px;color:var(--mut);margin-top:3px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
 .j.multi{box-shadow:none}
-.legenda{display:grid;margin:auto -8px 0;padding-top:8px;font-size:11px;font-weight:600;text-align:center;color:var(--mut)}
-.legenda span{padding:3px 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-bottom:2px solid var(--line)}
+.legenda{display:grid;margin:auto -8px 0;padding-top:10px;font-size:14px;font-weight:700;text-align:center;color:var(--ink)}
+.legenda span{padding:4px 4px 5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-bottom:2px solid var(--ink)}
+.legenda span+span{border-left:2px solid var(--ink)}
 .drahe{background:#f4d3cc;color:#a3311e;border:1px solid #c8402a;border-radius:5px;padding:0 6px}
 .chip{font-size:11px;border-radius:4px;padding:1px 6px;background:#efede7}
 .chip.neg{background:#f4d3cc;color:#a3311e;font-weight:600}.chip.pos{background:var(--goodbg);color:var(--good)}
@@ -191,7 +192,11 @@ function render(){
       let styl="", mFuj=false, drahoKdo=[];
       if(multi&&!soup){
         const xs=profs.map(pp=>skore(j,pp)), n=xs.length;
-        styl=`background:linear-gradient(to right,${xs.map((x,k)=>`${BARVY[barva(x)]} ${(k*100/n).toFixed(2)}% ${((k+1)*100/n).toFixed(2)}%`).join(",")})`;
+        // pruhy s tenkou tmavou čarou mezi lidmi
+        const st=[]; xs.forEach((x,k)=>{const a=(k*100/n).toFixed(3), b=((k+1)*100/n).toFixed(3), c=BARVY[barva(x)];
+          st.push(`${c} ${k?`calc(${a}% + 1px)`:"0%"}`, `${c} ${k<n-1?`calc(${b}% - 1px)`:"100%"}`);
+          if(k<n-1) st.push(`#1d1d1b calc(${b}% - 1px)`, `#1d1d1b calc(${b}% + 1px)`);});
+        styl=`background:linear-gradient(to right,${st.join(",")})`;
         cls="multi"; hv=top.has(ri+"/"+ji); mFuj=xs.some(x=>x.fuj);
       }
       if(multi) drahoKdo=profs.filter(pp=>pp.max_cena&&j.cena>pp.max_cena).map(pp=>pp.jmeno);
