@@ -1,5 +1,7 @@
+(prohlížeč selhal: Error; stránka ukazovala: '')
+
 ===== Khlasickej Green (https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden)
-Jídelní lístek pro týden 7.12. – 13.12.2026
+Jídelní lístek na týden: 7.12.2026 - 13.12.2026
 Pondělí Úterý Středa Čtvrtek Pátek
 Polévka Čínská hot a sour
 s kuřecím masem
@@ -105,22 +107,24 @@ CZ
 EN
 Naším posláním je neustále zlepšovat kvalitu každodenního života našich zákazníků. Proto pro Vás připravujeme jídlo, na kterém si nejen pochutnáte, ale které Vám zároveň dodá energii potřebnou pro Váš lepší den.
 Jídelní lístek
-Dnešní nabídka jídelního lístku: Středa 9. 12. 2026
-Jídelní lístek na celý týden zde
+Dnešní nabídka jídelního lístku: Čtvrtek 10. 12. 2026
+Jídelní lístek na další dny zde
 Cena porce | Alergeny
 Polévka
-Belgická rybí | 53 Kč
+Kuřecí vývar s masem, zeleninou a kapáním | 53 Kč
 Polévka
-Česnečka, brambory, vejce, sýr, čerstvá majoránka | 53 Kč
+Brokolicový krém | 53 Kč
 Menu 1
-180g
-Grilovaný vepřový kotlet, zelené fazolky, pečené brambory, ranch dresink | 189 Kč
+150g
+Vepřové maso v mrkvi, vařený brambor | 184 Kč
 Menu 2
-Smetanové bramborovo-celerové gratinky, hovězí konfit, smažená cibulka, pažitka | 196 Kč
+150g
+Kuřecí roláda se sušenými rajčaty, bramborová kaše, listový salátek | 189 Kč
 Heart dish
-Chilli con carne z krůtího masa, dušená rýže, zakysaná smetana, koriandr | 194 Kč
+150g
+Hovězí maso po sečuansku, sojová omáčka, pepř, zelí bílé, česnek, chilli, jasmínová rýže | 194 Kč
 Vegetarian meal
-Smažená kari rýže se zeleninou, pečené tofu, vejce, jarní cibulka | 186 Kč
+Špagety aglio olio peperoncino, parmezán | 184 Kč
 Alergeny:
 Alergenní a nesnášenlivé látky dle nařízení EU č. 1169 / 2011
 Kontakty a provozní doba
@@ -392,31 +396,6 @@ Denní menu
 Speciální nabídka
 Jídelní lístek
 Nápojový lístek
-Středa 9. 12. 2026
-Wednesday
-9. 12. 2026
-Mittwoch
-9. 12. 2026
-Środa
-9. 12. 2026
-Polévka Soup Suppe Zupa
-0,3l Hovězí vývar s masem a zeleninou, polévkové nudličky
-Beef broth with meat and vegetables, soup noodles | 69 Kč
-0,3l Mrkvový krém se zázvorem a chilli
-Creamy carrot soup with ginger and chili | 69 Kč
-Hlavní jídlo Main meal Hauptmahlzeit Danie główne
-200g Pštrosí vejce s máslovou bramborovou kaší a okurkovým slaátkem
-Czech-style Scotch egg with buttery mashed potatoes and cucumber salad | 215 Kč
-180g Pikantní vepřový bůček na čočkovém salátku s restovanou zeleninou
-Spicy pork belly on a lentil salad with sautéed vegetables | 195 Kč
-150g Caesar wrap s kuřecí masem a smaženými hranolkami
-Caesar wrap with chicken and french fries | 235 Kč
-Specialita Speciality Spezialität Specjalność
-150g Kuřecí CLUB sandwich se slaninou a česnekovou majonézou, smažené bram. Chipsy
-Chicken Club sandwich with bacon and garlic mayonnaise, potato chips | 255 Kč
-Dezert Dessert Nachtisch Deser
-100g Piškotový dort s jahodami
-Sponge cake with strawberries | 115 Kč
 Čtvrtek 10. 12. 2026
 Thursday
 10. 12. 2026
@@ -749,4 +728,29 @@ Lihoviny / Rumy
 Bartida Original Tuzemák | 85 Kč
 0,04l
 Božkov Republika Reserva | 90 Kč
+0,04l
+Bumbu Original 40% | 115 Kč
+0,04l
+Ron Zacapa 23YO 40% | 145 Kč
+0,04l
+Diplomatico Reserva Exclusive 12y 40% | 135 Kč
+0,04l
+Plantation | 120 Kč
+0,04l
+Dictador 20y 40% | 235 Kč
+0,04l
+Ron Abuelo 7y 40% | 90 Kč
+0,04l
+Legendario Elixir 7y 34% | 85 Kč
+0,04l
+Pyrat XO | 105 Kč
+0,04l | Don Papa 7y 40% | 135 Kč
+0,04l | Don Papa MassKara 40% | 135 Kč
+0,04l
+Havana 7y | 95 Kč
+0,04l
+Malteco 15y | 100 Kč
+Giny, vodky, destiláty
+0,04l
+Gordon's Premium Pink Gin 37,5% | 90 Kč
 0,04l
