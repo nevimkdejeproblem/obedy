@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-10T07:38",
+ "nacteno": "2026-12-10T10:02",
  "dnes": "2026-12-10",
  "restaurace": [
   {
@@ -783,118 +783,6 @@
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
    "dny": {
-    "2026-12-09": [
-     {
-      "nazev": "Slepičí vývar s masem a zeleninou",
-      "cena": 65,
-      "vaha": "250ml",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 8,
-       "t": 7,
-       "kcal": 150
-      }
-     },
-     {
-      "nazev": "Dančí plec se švestkovou omáčkou, žemlovým knedlíkem s perníkem a bylinkami",
-      "cena": 265,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 50,
-       "s": 90,
-       "t": 30,
-       "kcal": 830
-      }
-     },
-     {
-      "nazev": "Vepřový řízek s vařeným bramborem a kyselou okurkou",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 45,
-       "s": 68,
-       "t": 47,
-       "kcal": 880
-      }
-     },
-     {
-      "nazev": "Kuřecí plátek na houbách s jasmínovou rýží",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 50,
-       "s": 82,
-       "t": 40,
-       "kcal": 880
-      }
-     },
-     {
-      "nazev": "Špagety aglio-olio peperoncino",
-      "cena": 185,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 11,
-       "s": 76,
-       "t": 13,
-       "kcal": 460
-      }
-     }
-    ],
     "2026-12-10": [
      {
       "nazev": "Krém z červené čočky s chilli a koriandrem",
@@ -1195,7 +1083,7 @@
       }
      },
      {
-      "nazev": "Pečený věpřový vrabec s červeným zelím a houskovým knedlíkem",
+      "nazev": "Pečený věpřový vrabec s červeným zelím a bramborovým knedlíkem",
       "cena": 185,
       "vaha": "150g",
       "kategorie": "Hlavní jídlo",
@@ -1210,10 +1098,10 @@
        "smetana": false
       },
       "makra": {
-       "b": 40,
-       "s": 80,
+       "b": 42,
+       "s": 103,
        "t": 28,
-       "kcal": 730
+       "kcal": 830
       }
      },
      {

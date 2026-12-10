@@ -294,21 +294,14 @@ Denní nabídka tří kvalitních jídel
 Možnost rodinných a firemních oslav, catering
 Počet míst v restauraci: 60
 Týdenní menu
-9. 12. - 11. 12.
+10. 12. - 11. 12.
 Načítám menu...
 Pondělí
 Množství | Pokrm | Cena
 Úterý
 Množství | Pokrm | Cena
 Středa
-9. 12.
 Množství | Pokrm | Cena
-250ml | Slepičí vývar s masem a zeleninou 1, 3, 9 | 65 Kč
-180g | Dančí plec se švestkovou omáčkou, žemlovým knedlíkem s perníkem a bylinkami 1, 3, 7, 9, 10 | 265 Kč
-180g | Vepřový řízek s vařeným bramborem a kyselou okurkou 1, 3, 7 | 189 Kč
-180g | Kuřecí plátek na houbách s jasmínovou rýží 3, 7 | 189 Kč
-300g | Špagety aglio-olio peperoncino 1, 3, 7 | 185 Kč
-1ks | Dezert dle denní nabídky | 75 Kč
 Čtvrtek
 10. 12.
 Množství | Pokrm | Cena
@@ -413,8 +406,8 @@ Hlavní jídlo Main meal Hauptmahlzeit Danie główne
 Bean and rice burrito, pico de gallo salsa | 225 Kč
 180g Sekaný máslový řízek s bramborovou kaší a okurkovým salátkem
 Chopped buttered cutlet with mashed potatoes and cucumber salad | 195 Kč
-150g Pečený věpřový vrabec s červeným zelím a houskovým knedlíkem
-Roasted pork pieces with red cabbage and bread dumplings | 185 Kč
+150g Pečený věpřový vrabec s červeným zelím a bramborovým knedlíkem
+Roasted pork chunks with red cabbage and potato dumplings | 185 Kč
 Specialita Speciality Spezialität Specjalność
 150g Kuřecí CLUB sandwich se slaninou a česnekovou majonézou, smažené bram. Chipsy
 Chicken Club sandwich with bacon and garlic mayonnaise, potato chips | 255 Kč
