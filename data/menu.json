@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-13T14:01",
+ "nacteno": "2026-12-13T17:59",
  "dnes": "2026-12-13",
  "restaurace": [
   {
@@ -647,99 +647,8 @@
    "id": "abatis",
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
-   "dny": {
-    "2026-12-11": [
-     {
-      "nazev": "Dršťková polévka",
-      "cena": 65,
-      "vaha": "250ml",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 5,
-       "s": 8,
-       "t": 12,
-       "kcal": 160
-      }
-     },
-     {
-      "nazev": "Španělský ptáček s jasmínovou rýží",
-      "cena": 265,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 43,
-       "s": 72,
-       "t": 29,
-       "kcal": 720
-      }
-     },
-     {
-      "nazev": "Kuřecí špíz se zeleninou s pečenými bramborami a chipotle majonézou",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 45,
-       "s": 48,
-       "t": 46,
-       "kcal": 780
-      }
-     },
-     {
-      "nazev": "Koprová omáčka s vajíčkem a houskovým knedlíkem",
-      "cena": 179,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 20,
-       "s": 90,
-       "t": 42,
-       "kcal": 820
-      }
-     }
-    ]
-   },
-   "chyba": null
+   "dny": {},
+   "chyba": "Načtení selhalo: Page.content: Unable to retrieve content because the page is navigating and changing the content."
   },
   {
    "id": "waltrovka",
