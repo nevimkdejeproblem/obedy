@@ -31,10 +31,11 @@ Klčo:
 
 Tomáš V.:
   chce: vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího)
-  spíš ano: kopr, houby (žampiony, hříbky, hlíva, lišky), cibule (cibulka, cibulový), kmín, červená řepa (řepa, řepy, řepou), kysané zelí (zelí, zelný), kuřecí (kuře), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí), knedlíky, rýže (rizoto), těstoviny (špagety, penne, nudle, lasagne, gnocchi), smetanové omáčky (smetanová, smetaně, svíčková), luštěniny (čočka, fazole, cizrna)
-  spíš ne: sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), vnitřnosti (játra, jazyk, dršťky), česnek, losos, hranolky (krokety), smažené
-  nejí: olivy, plísňové sýry (hermelín, niva, gorgonzola, plísňový), avokádo (guacamole), brambory (kaše, pyré)
+  spíš ano: kopr, houby (žampiony, hříbky, hlíva, lišky), cibule (cibulka, cibulový), kmín, červená řepa (řepa, řepy, řepou), kysané zelí (zelí, zelný), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí), knedlíky, rýže (rizoto), těstoviny (špagety, penne, nudle, lasagne, gnocchi), smetanové omáčky (smetanová, smetaně, svíčková), luštěniny (čočka, fazole, cizrna)
+  spíš ne: sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), vnitřnosti (játra, jazyk, dršťky), česnek, losos, brambory (kaše, pyré), hranolky (krokety), smažené
+  nejí: olivy, plísňové sýry (hermelín, niva, gorgonzola, plísňový), avokádo (guacamole)
   NEEXISTUJE: koriandr, mořské plody (krevety, mušle, kalamáry, chobotnice)
+  max cena: 210
 
 Petra H.:
   chce: kopr, olivy, houby (žampiony, hříbky, hlíva, lišky), sýrové omáčky (sýrová, sýrovou, gorgonzola, čtyři sýry), plísňové sýry (hermelín, niva, gorgonzola, plísňový), mořské plody (krevety, mušle, kalamáry, chobotnice), avokádo (guacamole), kuřecí (kuře), vepřové (krkovička, panenka, bůček, výpečky), hovězí (svíčková, roštěná, roastbeef, hovězího), zvěřina a kachna (zvěřina, kachna, kachní, kančí, jelení, dančí)
