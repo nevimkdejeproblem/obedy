@@ -1852,5 +1852,29 @@
 "kategorie": "Menu",
 "vaha": null,
 "zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Čevabčiči, vařený brambor, hořčice, cibule, okurky",
+"kategorie": "Menu",
+"vaha": "200g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Rozlítaný španělský ptáček, houskový knedlík",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Indické kuřecí Vindaloo, basmati rýže, koriandr",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Krémové šafránové risotto s pečenou barevnou mrkví a sýrem feta",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]

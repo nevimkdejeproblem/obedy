@@ -1,13 +1,148 @@
 {
- "nacteno": "2026-12-13T21:16",
- "dnes": "2026-12-13",
+ "nacteno": "2026-12-14T07:56",
+ "dnes": "2026-12-14",
  "restaurace": [
   {
    "id": "sodexo",
    "nazev": "Khlasickej Green",
    "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
-   "dny": {},
-   "chyba": "Menu se nepodařilo najít (možná se změnil web restaurace)."
+   "dny": {
+    "2026-12-14": [
+     {
+      "nazev": "Kapustová s uzeninou a brambory",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 13,
+       "s": 20,
+       "t": 15,
+       "kcal": 270
+      }
+     },
+     {
+      "nazev": "Zeleninová Minestrone",
+      "cena": 53,
+      "vaha": null,
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 5,
+       "s": 8,
+       "t": 4,
+       "kcal": 90
+      }
+     },
+     {
+      "nazev": "Čevabčiči, vařený brambor, hořčice, cibule, okurky",
+      "cena": 186,
+      "vaha": "200g",
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 3,
+       "s": 46,
+       "t": 11,
+       "kcal": 300
+      }
+     },
+     {
+      "nazev": "Rozlítaný španělský ptáček, houskový knedlík",
+      "cena": 192,
+      "vaha": "150g",
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 42,
+       "s": 80,
+       "t": 26,
+       "kcal": 720
+      }
+     },
+     {
+      "nazev": "Indické kuřecí Vindaloo, basmati rýže, koriandr",
+      "cena": 194,
+      "vaha": "150g",
+      "kategorie": "Heart dish",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 40,
+       "s": 72,
+       "t": 17,
+       "kcal": 600
+      }
+     },
+     {
+      "nazev": "Krémové šafránové risotto s pečenou barevnou mrkví a sýrem feta",
+      "cena": 189,
+      "vaha": null,
+      "kategorie": "Vegetariánské",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 21,
+       "s": 28,
+       "t": 52,
+       "kcal": 660
+      }
+     }
+    ]
+   },
+   "chyba": null
   },
   {
    "id": "automata",
@@ -746,7 +881,7 @@
    "nazev": "Turnovská Pivnice Waltrovka",
    "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
    "dny": {
-    "2026-12-13": [
+    "2026-12-20": [
      {
       "nazev": "Hovězí tatarák z našeho vyzrálého masa, chlebové chipsy, topinky 100g …",
       "cena": 285,
