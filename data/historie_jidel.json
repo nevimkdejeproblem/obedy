@@ -1876,5 +1876,197 @@
 "kategorie": "Vegetariánské",
 "vaha": null,
 "zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Hovězí svíčková s petrželovým knedlíkem, brusinky",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Vepřové výpečky s bílým zelím a houskovým knedlíkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí prso na paprice s tarhoňou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Linguine s pestem ze sušených rajčat a parmazánem",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Caesar salát s kuřecím masem a parmazánem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Smažená gouda s hranolkami a tatarskou omáčkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Zelná s klobásou",
+"kategorie": "Hlavní jídlo",
+"vaha": "250ml",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Pečená krkovice s bramborovou lepenicí",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Smažená Tilápie v bylinkové strouhance, bramborová kaše a hrášek na másle",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Míchaný salát s pečenou řepou, feta sýrem, ořechy a hořčicovo-medovým dresingem",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Steak z lososa s pečeným fenyklem a omáčkou z kerblíku",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Hovězí na česneku, krémový špenát a bramborový knedlík",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Záhorácký závitek se šťouchanými bramborami s libečkem a cibulí",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Boloňské špagety s bazalkou a parmezánem",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Wrap plněný ragů z bílých fazolí s kimchi a čerstvým koriandrem, hranolky a majonéza",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Pikantní kuřecí nudličky se zeleninou a našimi bramboráčky",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Špagety à la carbonara se sýrem grana padano",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Medailonky z vepřové panenky se švestkovou omáčkou a brambůrky Grenaille",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Hovězí Flank steak s grilovanou kořenovou zeleninou, grenaille a omáčka chimichurri",
+"kategorie": "Specialita",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Palačinky se skořicí v pomerančové omáčce s koňakem",
+"kategorie": "Dezert",
+"vaha": "100g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Řízečky z kuřecích prsou s máslovou bramborovou kaší, citron",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Vepřový guláš s houskovým knedlíkem, červenou cibulkou a feferonkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Krémové rizoto s červenou řepou, kozím sýrem a rukolou",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Lasagne Bolognese s omáčkou z drcených rajčat, sýr grana-padano a rukola",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Ćevapčići with boiled potatoes, mustard, and onion",
+"kategorie": "Hlavní jídlo",
+"vaha": null,
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Panenka balená v anglicke slanině se šťouchaným bramborem a omáčkou demi-glace",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Hovězí na česneku s bramborovým knedlíkem a smetanovým špenátem",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Steak z vepřové krkovičky s opečeným bramborem a hořčičnou omáčkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Míchaný salát s čerstvou zeleninou a grilovaným sýrem halloumi, house dresink",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Hovězí burger se slaninovou marmeládou a zeleninou, smažené hranolky, česnekový dip",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Salát s kuřecím masem a olivami, máslová kukuřice, čerstvá zelenina a vinaigrette dresink",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Trhané hovězí maso v našem bramboráku s chilli",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
 }
 ]
