@@ -2068,5 +2068,35 @@
 "kategorie": "Hlavní jídlo",
 "vaha": "150g",
 "zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Smažený telecí řízek, tradiční bramborový salát",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Tagliatelle Alfredo s grilovaným kuřecím masem, smetana, sýr Grand Moravia",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Pečené krůtí prso na tymiánu, kaštanová nádivka, glazovaná zelenina, pečené brambory + batáty",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Francouzský Quiche, dýně, kozí sýr, marinované brusinky, listový salátek",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Kuřecí medailonky s grilovanou zeleninou, grenaille a omáčka demi-glace",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
 }
 ]
