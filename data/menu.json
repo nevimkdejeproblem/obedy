@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-16T11:18",
+ "nacteno": "2026-12-16T12:15",
  "dnes": "2026-12-16",
  "restaurace": [
   {
@@ -783,118 +783,6 @@
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
    "dny": {
-    "2026-12-15": [
-     {
-      "nazev": "Rajčatová polévka s bazalkou",
-      "cena": 55,
-      "vaha": "250ml",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 5,
-       "s": 8,
-       "t": 4,
-       "kcal": 90
-      }
-     },
-     {
-      "nazev": "Hovězí svíčková s petrželovým knedlíkem, brusinky",
-      "cena": 265,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 51,
-       "s": 90,
-       "t": 51,
-       "kcal": 1020
-      }
-     },
-     {
-      "nazev": "Caesar salát s kuřecím masem a parmazánem",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 41,
-       "s": 20,
-       "t": 35,
-       "kcal": 560
-      }
-     },
-     {
-      "nazev": "Smažená gouda s hranolkami a tatarskou omáčkou",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 29,
-       "s": 93,
-       "t": 97,
-       "kcal": 1360
-      }
-     },
-     {
-      "nazev": "Linguine s pestem ze sušených rajčat a parmazánem",
-      "cena": 185,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 0,
-       "s": 28,
-       "t": 16,
-       "kcal": 260
-      }
-     }
-    ],
     "2026-12-16": [
      {
       "nazev": "Zelná s klobásou",
@@ -1210,7 +1098,8 @@
      }
     ]
    },
-   "chyba": null
+   "chyba": null,
+   "zaloha": "2026-12-16T11:18"
   },
   {
    "id": "waltrovka",
