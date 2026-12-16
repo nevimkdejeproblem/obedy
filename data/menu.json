@@ -1,37 +1,37 @@
 {
- "nacteno": "2026-12-15T13:02",
- "dnes": "2026-12-15",
+ "nacteno": "2026-12-16T06:29",
+ "dnes": "2026-12-16",
  "restaurace": [
   {
    "id": "sodexo",
    "nazev": "Khlasickej Green",
    "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
    "dny": {
-    "2026-12-15": [
+    "2026-12-16": [
      {
-      "nazev": "Drůbeží vývar s masem, zeleninou a nudlemi",
+      "nazev": "Čočková s párkem",
       "cena": 53,
       "vaha": null,
       "kategorie": "Polévka",
       "f": {
        "polevka": true,
        "smazene": false,
-       "maso": true,
+       "maso": false,
        "ryba": false,
        "sladke": false,
-       "vege": false,
-       "tezka": true,
+       "vege": true,
+       "tezka": false,
        "smetana": false
       },
       "makra": {
-       "b": 13,
+       "b": 11,
        "s": 20,
-       "t": 7,
-       "kcal": 200
+       "t": 4,
+       "kcal": 160
       }
      },
      {
-      "nazev": "Žampionový krém",
+      "nazev": "Tomatový krém",
       "cena": 53,
       "vaha": null,
       "kategorie": "Polévka",
@@ -53,31 +53,9 @@
       }
      },
      {
-      "nazev": "Smažený telecí řízek, tradiční bramborový salát",
-      "cena": 205,
+      "nazev": "Štěpánská hovězí pečeně, dušená rýže",
+      "cena": 192,
       "vaha": "150g",
-      "kategorie": "Menu",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 39,
-       "s": 64,
-       "t": 62,
-       "kcal": 970
-      }
-     },
-     {
-      "nazev": "Tagliatelle Alfredo s grilovaným kuřecím masem, smetana, sýr Grand Moravia",
-      "cena": 186,
-      "vaha": null,
       "kategorie": "Menu",
       "f": {
        "polevka": false,
@@ -87,17 +65,39 @@
        "sladke": false,
        "vege": false,
        "tezka": false,
-       "smetana": true
+       "smetana": false
       },
       "makra": {
-       "b": 46,
-       "s": 86,
-       "t": 48,
-       "kcal": 960
+       "b": 37,
+       "s": 72,
+       "t": 26,
+       "kcal": 670
       }
      },
      {
-      "nazev": "Pečené krůtí prso na tymiánu, kaštanová nádivka, glazovaná zelenina, pečené brambory + batáty",
+      "nazev": "Pšeničné nudle s vepřovým masem, sojová omáčka, zelí, mrkev, jarní cibulka",
+      "cena": 184,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 37,
+       "s": 109,
+       "t": 35,
+       "kcal": 900
+      }
+     },
+     {
+      "nazev": "Grilované kuřecí prso, čočkové ragů, hrášek, mrkev, grenaille brambůrky, kuřecí stock",
       "cena": 194,
       "vaha": "150g",
       "kategorie": "Heart dish",
@@ -112,32 +112,32 @@
        "smetana": false
       },
       "makra": {
-       "b": 38,
-       "s": 46,
-       "t": 25,
-       "kcal": 560
+       "b": 55,
+       "s": 114,
+       "t": 36,
+       "kcal": 1000
       }
      },
      {
-      "nazev": "Francouzský Quiche, dýně, kozí sýr, marinované brusinky, listový salátek",
-      "cena": 189,
+      "nazev": "Smažený květák, vařený brambor, tatarská omáčka, listový salátek",
+      "cena": 186,
       "vaha": null,
       "kategorie": "Vegetariánské",
       "f": {
        "polevka": false,
-       "smazene": false,
+       "smazene": true,
        "maso": false,
        "ryba": false,
        "sladke": false,
        "vege": true,
        "tezka": false,
-       "smetana": false
+       "smetana": true
       },
       "makra": {
-       "b": 18,
-       "s": 28,
-       "t": 38,
-       "kcal": 530
+       "b": 9,
+       "s": 80,
+       "t": 57,
+       "kcal": 870
       }
      }
     ]
@@ -783,118 +783,6 @@
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
    "dny": {
-    "2026-12-15": [
-     {
-      "nazev": "Rajčatová polévka s bazalkou",
-      "cena": 55,
-      "vaha": "250ml",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 5,
-       "s": 8,
-       "t": 4,
-       "kcal": 90
-      }
-     },
-     {
-      "nazev": "Hovězí svíčková s petrželovým knedlíkem, brusinky",
-      "cena": 265,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 51,
-       "s": 90,
-       "t": 51,
-       "kcal": 1020
-      }
-     },
-     {
-      "nazev": "Caesar salát s kuřecím masem a parmazánem",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 41,
-       "s": 20,
-       "t": 35,
-       "kcal": 560
-      }
-     },
-     {
-      "nazev": "Smažená gouda s hranolkami a tatarskou omáčkou",
-      "cena": 189,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 29,
-       "s": 93,
-       "t": 97,
-       "kcal": 1360
-      }
-     },
-     {
-      "nazev": "Linguine s pestem ze sušených rajčat a parmazánem",
-      "cena": 185,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 0,
-       "s": 28,
-       "t": 16,
-       "kcal": 260
-      }
-     }
-    ],
     "2026-12-16": [
      {
       "nazev": "Zelná s klobásou",
@@ -1210,169 +1098,14 @@
      }
     ]
    },
-   "chyba": null
+   "chyba": null,
+   "zaloha": "2026-12-15T13:02"
   },
   {
    "id": "waltrovka",
    "nazev": "Turnovská Pivnice Waltrovka",
    "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
    "dny": {
-    "2026-12-15": [
-     {
-      "nazev": "Hovězí vývar s masem a zeleninou, bylinkový svítek",
-      "cena": 69,
-      "vaha": "0,3l",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 8,
-       "t": 7,
-       "kcal": 150
-      }
-     },
-     {
-      "nazev": "Gulášová polévka",
-      "cena": 69,
-      "vaha": "0,3l",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 8,
-       "t": 15,
-       "kcal": 220
-      }
-     },
-     {
-      "nazev": "Řízečky z kuřecích prsou s máslovou bramborovou kaší, citron",
-      "cena": 195,
-      "vaha": "150g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 44,
-       "s": 68,
-       "t": 41,
-       "kcal": 820
-      }
-     },
-     {
-      "nazev": "Vepřový guláš s houskovým knedlíkem, červenou cibulkou a feferonkou",
-      "cena": 185,
-      "vaha": "150g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": false
-      },
-      "makra": {
-       "b": 46,
-       "s": 103,
-       "t": 29,
-       "kcal": 860
-      }
-     },
-     {
-      "nazev": "Krémové rizoto s červenou řepou, kozím sýrem a rukolou",
-      "cena": 215,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 28,
-       "s": 82,
-       "t": 62,
-       "kcal": 1000
-      }
-     },
-     {
-      "nazev": "Hovězí Flank steak s grilovanou kořenovou zeleninou, grenaille a omáčka chimichurri",
-      "cena": 395,
-      "vaha": "200g",
-      "kategorie": "Specialita",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 45,
-       "s": 56,
-       "t": 46,
-       "kcal": 820
-      }
-     },
-     {
-      "nazev": "Palačinky se skořicí v pomerančové omáčce s koňakem",
-      "cena": 85,
-      "vaha": "100g",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 75,
-       "t": 18,
-       "kcal": 510
-      }
-     }
-    ],
     "2026-12-16": [
      {
       "nazev": "Hovězí vývar s masem a zeleninou, bylinkový svítek",

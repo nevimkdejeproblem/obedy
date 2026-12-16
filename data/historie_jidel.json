@@ -2098,5 +2098,29 @@
 "kategorie": "Hlavní jídlo",
 "vaha": "150g",
 "zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Štěpánská hovězí pečeně, dušená rýže",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Pšeničné nudle s vepřovým masem, sojová omáčka, zelí, mrkev, jarní cibulka",
+"kategorie": "Menu",
+"vaha": null,
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Grilované kuřecí prso, čočkové ragů, hrášek, mrkev, grenaille brambůrky, kuřecí stock",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Smažený květák, vařený brambor, tatarská omáčka, listový salátek",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]
