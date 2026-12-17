@@ -2122,5 +2122,29 @@
 "kategorie": "Vegetariánské",
 "vaha": null,
 "zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Hovězí Tokáň na červeném víně, dušená rýže / těstoviny",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Pečené kuřecí paličky, chilli, med, limeta, libanonské brambory batata harra",
+"kategorie": "Menu",
+"vaha": "250g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Thajské červené Curry s krevetami, kokosové mléko, fazolky, paprika, jasmínová rýže, koriandr",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Veggie Musaka, brambory, lilek, rajčata, červená čočka, mozzarella, listový salátek",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]
