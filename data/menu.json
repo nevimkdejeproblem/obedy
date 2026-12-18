@@ -1,43 +1,21 @@
 {
- "nacteno": "2026-12-17T12:11",
- "dnes": "2026-12-17",
+ "nacteno": "2026-12-18T06:29",
+ "dnes": "2026-12-18",
  "restaurace": [
   {
    "id": "sodexo",
    "nazev": "Khlasickej Green",
    "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
    "dny": {
-    "2026-12-17": [
+    "2026-12-18": [
      {
-      "nazev": "Krůtí vývar s masem, zeleninou a kapáním",
+      "nazev": "Frankfurtská s párkem a brambory",
       "cena": 53,
       "vaha": null,
       "kategorie": "Polévka",
       "f": {
        "polevka": true,
        "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 8,
-       "t": 7,
-       "kcal": 150
-      }
-     },
-     {
-      "nazev": "Hrachová s osmaženou houstičkou",
-      "cena": 53,
-      "vaha": null,
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": true,
        "maso": false,
        "ryba": false,
        "sladke": false,
@@ -46,17 +24,61 @@
        "smetana": false
       },
       "makra": {
-       "b": 11,
+       "b": 5,
        "s": 20,
        "t": 4,
-       "kcal": 160
+       "kcal": 140
       }
      },
      {
-      "nazev": "Hovězí Tokáň na červeném víně, dušená rýže / těstoviny",
-      "cena": 192,
-      "vaha": "150g",
+      "nazev": "Ukrajinské Holubce s mletým masem, zakysaná smetana, kváskový chléb",
+      "cena": 186,
+      "vaha": null,
       "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 31,
+       "s": 50,
+       "t": 44,
+       "kcal": 710
+      }
+     },
+     {
+      "nazev": "Wrap s vepřovými nugetami, ledovým salátem a majonézou, bramborové chipsy",
+      "cena": 192,
+      "vaha": null,
+      "kategorie": "Menu",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": true
+      },
+      "makra": {
+       "b": 34,
+       "s": 109,
+       "t": 68,
+       "kcal": 1180
+      }
+     },
+     {
+      "nazev": "Indonéský Nasi Goreng s krůtím masem, vejce, okurky, jarní cibulka",
+      "cena": 194,
+      "vaha": null,
+      "kategorie": "Heart dish",
       "f": {
        "polevka": false,
        "smazene": false,
@@ -68,59 +90,15 @@
        "smetana": false
       },
       "makra": {
-       "b": 46,
-       "s": 114,
-       "t": 28,
-       "kcal": 890
-      }
-     },
-     {
-      "nazev": "Pečené kuřecí paličky, chilli, med, limeta, libanonské brambory batata harra",
-      "cena": 189,
-      "vaha": "250g",
-      "kategorie": "Menu",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 61,
+       "b": 44,
        "s": 46,
-       "t": 18,
+       "t": 26,
        "kcal": 590
       }
      },
      {
-      "nazev": "Thajské červené Curry s krevetami, kokosové mléko, fazolky, paprika, jasmínová rýže, koriandr",
-      "cena": 215,
-      "vaha": "150g",
-      "kategorie": "Heart dish",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": true,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 34,
-       "s": 80,
-       "t": 35,
-       "kcal": 770
-      }
-     },
-     {
-      "nazev": "Veggie Musaka, brambory, lilek, rajčata, červená čočka, mozzarella, listový salátek",
-      "cena": 186,
+      "nazev": "Dukátové buchtičky, vanilkový krém, čerstvé ovoce",
+      "cena": 179,
       "vaha": null,
       "kategorie": "Vegetariánské",
       "f": {
@@ -128,16 +106,16 @@
        "smazene": false,
        "maso": false,
        "ryba": false,
-       "sladke": false,
+       "sladke": true,
        "vege": true,
        "tezka": false,
        "smetana": true
       },
       "makra": {
-       "b": 36,
-       "s": 91,
-       "t": 40,
-       "kcal": 870
+       "b": 12,
+       "s": 75,
+       "t": 18,
+       "kcal": 510
       }
      }
     ]
@@ -783,118 +761,6 @@
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
    "dny": {
-    "2026-12-17": [
-     {
-      "nazev": "Boršč s uzeným žebrem",
-      "cena": 55,
-      "vaha": "250ml",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 8,
-       "t": 15,
-       "kcal": 220
-      }
-     },
-     {
-      "nazev": "Steak z lososa s pečeným fenyklem a omáčkou z kerblíku",
-      "cena": 265,
-      "vaha": "150g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": true,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 30,
-       "s": 28,
-       "t": 38,
-       "kcal": 570
-      }
-     },
-     {
-      "nazev": "Hovězí na česneku, krémový špenát a bramborový knedlík",
-      "cena": 210,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 53,
-       "s": 113,
-       "t": 51,
-       "kcal": 1130
-      }
-     },
-     {
-      "nazev": "Záhorácký závitek se šťouchanými bramborami s libečkem a cibulí",
-      "cena": 179,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 65,
-       "t": 22,
-       "kcal": 490
-      }
-     },
-     {
-      "nazev": "Míchaný salát s pečenou řepou, feta sýrem, ořechy a hořčicovo-medovým dresingem",
-      "cena": 185,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 22,
-       "s": 33,
-       "t": 46,
-       "kcal": 630
-      }
-     }
-    ],
     "2026-12-18": [
      {
       "nazev": "Květáková polévka s krutony",
@@ -986,169 +852,14 @@
      }
     ]
    },
-   "chyba": null
+   "chyba": null,
+   "zaloha": "2026-12-17T12:11"
   },
   {
    "id": "waltrovka",
    "nazev": "Turnovská Pivnice Waltrovka",
    "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
    "dny": {
-    "2026-12-17": [
-     {
-      "nazev": "Hovězí vývar s masem a zeleninou, bylinkový svítek",
-      "cena": 69,
-      "vaha": "0,3l",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 8,
-       "t": 7,
-       "kcal": 150
-      }
-     },
-     {
-      "nazev": "Zelná bílá polévka s uzeninou",
-      "cena": 69,
-      "vaha": "0,3l",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 8,
-       "t": 15,
-       "kcal": 220
-      }
-     },
-     {
-      "nazev": "Hovězí na česneku s bramborovým knedlíkem a smetanovým špenátem",
-      "cena": 215,
-      "vaha": "150g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 47,
-       "s": 113,
-       "t": 49,
-       "kcal": 1080
-      }
-     },
-     {
-      "nazev": "Kuřecí medailonky s grilovanou zeleninou, grenaille a omáčka demi-glace",
-      "cena": 215,
-      "vaha": "150g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 38,
-       "s": 56,
-       "t": 33,
-       "kcal": 670
-      }
-     },
-     {
-      "nazev": "Míchaný salát s čerstvou zeleninou a grilovaným sýrem halloumi, house dresink",
-      "cena": 225,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 18,
-       "s": 20,
-       "t": 50,
-       "kcal": 600
-      }
-     },
-     {
-      "nazev": "Hovězí Flank steak s grilovanou kořenovou zeleninou, grenaille a omáčka chimichurri",
-      "cena": 395,
-      "vaha": "200g",
-      "kategorie": "Specialita",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 45,
-       "s": 56,
-       "t": 46,
-       "kcal": 820
-      }
-     },
-     {
-      "nazev": "Palačinky se skořicí v pomerančové omáčce s koňakem",
-      "cena": 85,
-      "vaha": "100g",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 12,
-       "s": 75,
-       "t": 18,
-       "kcal": 510
-      }
-     }
-    ],
     "2026-12-18": [
      {
       "nazev": "Hovězí vývar s masem a zeleninou, bylinkový svítek",
