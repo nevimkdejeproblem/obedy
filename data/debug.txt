@@ -1,98 +1,33 @@
 (prohlížeč selhal: Error; stránka ukazovala: '')
 
 ===== Khlasickej Green (https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden)
-Jídelní lístek na týden: 14.12.2026 - 20.12.2026
-Pondělí Úterý Středa Čtvrtek Pátek
-Polévka Kapustová s uzeninou
-a brambory
-53 Drůbeží vývar s masem,
-zeleninou a nudlemi
-53 Čočková s párkem 53 Krůtí vývar s masem,
-zeleninou a kapáním
-53 Frankfurtská s párkem
-a brambory
-53
-Polévka Zeleninová Minestrone 53 Žampionový krém 53 Tomatový krém 53 Hrachová s osmaženou
-houstičkou
-53
-Menu 1 200g Čevabčiči, vařený
-brambor, hořčice, cibule,
-okurky
-186 150g Smažený telecí
-řízek, tradiční
-bramborový salát
-205 150g Štěpánská hovězí
-pečeně, dušená rýže
-192 150g Hovězí Tokáň na
-červeném víně, dušená
-rýže / těstoviny
-192 Ukrajinské Holubce
-s mletým masem,
-zakysaná smetana,
-kváskový chléb
-186
-Menu 2 150g Rozlítaný španělský
-ptáček, houskový knedlík
-192 Tagliatelle Alfredo
-s grilovaným kuřecím
-masem, smetana, sýr
-Grand Moravia
-186 Pšeničné nudle
-s vepřovým masem,
-sojová omáčka, zelí,
-mrkev, jarní cibulka
-184 250g Pečené kuřecí
-paličky, chilli, med,
-limeta, libanonské
-brambory batata harra
-189 Wrap s vepřovými
-nugetami, ledovým
-salátem a majonézou,
-bramborové chipsy
-192
-Heart dish 150g Indické kuřecí
-Vindaloo, basmati rýže,
-koriandr
-194 150g Pečené krůtí prso
-na tymiánu, kaštanová
-nádivka, glazovaná
-zelenina, pečené
-brambory + batáty
-194 150g Grilované kuřecí
-prso, čočkové ragů,
-hrášek, mrkev, grenaille
-brambůrky, kuřecí stock
-194 150g Thajské červené
-Curry s krevetami,
-kokosové mléko, fazolky,
-paprika, jasmínová rýže,
-koriandr
-215 Indonéský Nasi Goreng
-s krůtím masem, vejce,
-okurky, jarní cibulka
-194
+Jídelní lístek na týden: 21.12.2026 - 27.12.2026
+Pondělí Úterý Středa
+Polévka Kaštanovo - dýňový krém 53 Tom Yum Goong, krevety, kokosové mléko,
+limetové listy
+53 Gulášová s brambory 53
+Menu 1 150g Pečená vánoční šunka s jablky, medem
+a hřebíčkem, bramborová kaše
+186 150g Kuřecí Kaarage, japonský zelný salát,
+jasmínová rýže, kewpie majonéza, koření
+Togarashi, citron
+189 Špagety Bolognese, parmezán 186
+Heart dish 150g Kuřecí Hummus Bowl, kuskus, rajčata,
+okurky, cizrna, baby špenát, olivy, šlehaný sýr
+feta
+194 150g Grilovaná vepřová panenka, pepřová
+omáčka, gratinované smetanové brambory
+198 150g Roštěná paní Klárky, sázené vejce,
+pečené brambory, hořčičná majonéza
+205
 Vegetarian
 meal
-Krémové šafránové
-risotto s pečenou
-barevnou mrkví a sýrem
-feta
-189 Francouzský Quiche,
-dýně, kozí sýr,
-marinované brusinky,
-listový salátek
-189 Smažený květák, vařený
-brambor, tatarská
-omáčka, listový salátek
-186 Veggie Musaka,
-brambory, lilek, rajčata,
-červená čočka,
-mozzarella, listový
-salátek
-186 Dukátové buchtičky,
-vanilkový krém, čerstvé
-ovoce
-179
+Koprová omáčka, vejce, vařený brambor 179 Krémové kroupové risotto s hříbkami, hlívou
+ústřičnou a listovým špenátem, sýr Grand
+Moravia
+186 Mrs. Klárka’s roast beef, fried egg, roasted
+potatoes, mustard mayonnaise
+192
 * Ceny jsou uvedeny v Kč
 
 ===== Khlasickej Green – další zdroj (https://johnson-johnson.portal.sodexo.cz/)
@@ -103,19 +38,9 @@ CZ
 EN
 Naším posláním je neustále zlepšovat kvalitu každodenního života našich zákazníků. Proto pro Vás připravujeme jídlo, na kterém si nejen pochutnáte, ale které Vám zároveň dodá energii potřebnou pro Váš lepší den.
 Jídelní lístek
-Dnešní nabídka jídelního lístku: Pátek 18. 12. 2026
+Dnešní nabídka jídelního lístku: Neděle 20. 12. 2026
 Jídelní lístek na další dny zde
-Cena porce | Alergeny
-Polévka
-Frankfurtská s párkem a brambory | 53 Kč
-Menu 1
-Ukrajinské Holubce s mletým masem, zakysaná smetana, kváskový chléb | 186 Kč
-Menu 2
-Wrap s vepřovými nugetami, ledovým salátem a majonézou, bramborové chipsy | 192 Kč
-Heart dish
-Indonéský Nasi Goreng s krůtím masem, vejce, okurky, jarní cibulka | 194 Kč
-Vegetarian meal
-Dukátové buchtičky, vanilkový krém, čerstvé ovoce | 179 Kč
+Dnešní nabídka jídelního lístku není dostupná.
 Alergeny:
 Alergenní a nesnášenlivé látky dle nařízení EU č. 1169 / 2011
 Kontakty a provozní doba
@@ -144,51 +69,52 @@ Kam na oběd v Jinonicích? Navštivte stylový Automat Aviatica
 Přejít k obsahu
 Facebook
 Instagram
-V pondělí 28. 9. bude restaurace zavřená.
+Od 21. 12. 2026 do 3. 1. 2027 máme zavřeno.
+Znovu otevíráme v pondělí 4. 1. 2027.
 Týdenní menu
-PONDĚLÍ - 14. 12. 2026
+PONDĚLÍ - 04. 01. 2027
 POLÉVKA:
 Drůbeží vývar se zeleninou a masem – 53 Kč (9)
-Hráškový krém se smetanou – 53 Kč (1,7,9)
+Čočková polévka s uzeninou – 53 Kč (1,7,9,12)
 MENU:
-RETRO: Vepřové rizoto se zeleninou, strouhaným sýrem a kyselou okurkou – 169 Kč (7,9)
-Sečuánské kuřecí nudličky, jasmínová rýže – 179 Kč (5,6,11)
-Smažený Camembert, petrželový brambor, tatarská omáčka – 169 Kč (1,3,7,10,12)
-Obalovaná treska v cereální strouhance, dýňové pyré se smetanou, máslový hrášek – 225 Kč (1,3,4,7)
-ÚTERÝ - 15. 12. 2026
+Segedínský vepřový guláš, houskový knedlík – 175 Kč (1,3,7,9,12)
+Kuřecí wok s bambusem a houbami, rýže basmati – 179 Kč (4,5,6,12)
+Obalovaný květák, petrželový brambor, tatarská omáčka – 169 Kč (1,3,7,10,12)
+Minutkový katův šleh z vepřové panenky, cheddar a hranolky – 229 Kč (7,9,12)
+ÚTERÝ - 05. 01. 2027
 POLÉVKA:
 Drůbeží vývar se zeleninou a masem – 53 Kč (9)
-Staročeská kulajda – 53 Kč (1,3,7,9,12)
+Pórková polévka – 53 Kč (1,3,7,9)
 MENU:
-Moravský vrabec, dušené zelí a bramborové knedlíky – 179 Kč (1,3,7,9,12)
-Penne pomodoro s mozzarellou – 169 Kč (1,3,7,9,12)
-Chilli con carne se zakysanou smetanou, jalapenos, basmati rýže – 189 Kč (6,7,9,12)
-Obalovaná treska v cereální strouhance, dýňové pyré se smetanou, máslový hrášek – 225 Kč (1,3,4,7)
-STŘEDA - 16. 12. 2026
+Pečené kuřecí stehno ala kachna, kysané zelí, bramborové knedlíky – 175 Kč (1,3,7,12)
+Mexické vege fazole, sázené vejce a podmáslový chléb – 169 Kč (1,3,6,7)
+Smažený holandský řízek, nakládaná okurka, bramborová kaše s máslem – 189 Kč (1,3,7,10,12)
+Minutkový katův šleh z vepřové panenky, cheddar a hranolky – 229 Kč (7,9,12)
+STŘEDA - 06. 01. 2027
 POLÉVKA:
 Drůbeží vývar se zeleninou a masem – 53 Kč (9)
-Jemný rybí krém – 53 Kč (1,7,9)
+Gulášová polévka – 53 Kč (1,9)
 MENU:
-Butter chicken s koriandrem a rýží Basmati – 185 Kč (7)
-Penne aglio olio peperoncino s rukolou a sýrem Grana Padano – 165 Kč (1,3,7)
-Pikantní vepřové nudličky se zeleninou, hranolky – 175 Kč (1,6,10)
-Obalovaná treska v cereální strouhance, dýňové pyré se smetanou, máslový hrášek – 225 Kč (1,3,4,7)
-ČTVRTEK - 17. 12. 2026
+Hovězí pečeně s koprovou omáčkou a houskovými knedlíky – 189 Kč (1,3,7,9,12)
+Indický dhál z červené čočky a rýže basmati – 169 Kč (7,9)
+Kuřecí steak zapečený šunkou a sýrem, hranolky a tatarská omáčka – 179 Kč (1,3,7,10,12)
+Minutkový katův šleh z vepřové panenky, cheddar a hranolky – 229 Kč (7,9,12)
+ČTVRTEK - 07. 01. 2027
 POLÉVKA:
 Drůbeží vývar se zeleninou a masem – 53 Kč (9)
-Krémová česnečka – 53 Kč (1,7,9)
+Zelná s uzeninou – 53 Kč (1,7,9,12)
 MENU:
-Drůbeží játra na cibulce s majoránkou, rýže – 169 Kč (1,7)
-Cizrna pečená v tomatech s kořením Garam Masala – 169 Kč (1,7)
-Steak z vepřové pečeně, sázené vejce, hranolky a tatarská omáčka – 189 Kč (1,3,7)
-Obalovaná treska v cereální strouhance, dýňové pyré se smetanou, máslový hrášek – 225 Kč (1,3,4,7)
-PÁTEK - 18. 12. 2026
+Bramborové knedlíky plněné uzeným masem, kysané zelí a cibulka – 175 Kč (1,3,7,12)
+Kuřecí maso v teriyaki omáčce, brokolice a dušená rýže – 179 Kč (1,6,8,9,12)
+Obalovaná gouda, tatarská omáčka, petrželkový brambor – 169 Kč (1,3,7,10,12)
+Minutkový katův šleh z vepřové panenky, cheddar a hranolky – 229 Kč (7,9,12)
+PÁTEK - 08. 01. 2027
 POLÉVKA:
 Drůbeží vývar se zeleninou a masem – 53 Kč (9)
 MENU:
-Domácí dukátové buchtičky s vanilkovým krémem a slaným karamelem – 175 Kč (1,3,7,12)
-Pečená vinná klobása, bramborová kaše a kyselá okurka – 169 Kč (1,7,10,12)
-Obalovaná treska v cereální strouhance, dýňové pyré se smetanou, máslový hrášek – 225 Kč (1,3,4,7)
+Masové kuličky v rajské omáčce, těstoviny – 175 Kč (1,3,7,9,12)
+Kuřecí řízečky obalené v bylinkové strouhance, bramborová kaše – 169 Kč (1,3,7,10,11,12)
+Minutkový katův šleh z vepřové panenky, cheddar a hranolky – 229 Kč (7,9,12)
 Změna jídelního lístku vyhrazena
 Alergeny v menu co znamenají čísla 1–14
 1 Obiloviny s lepkem
@@ -373,38 +299,6 @@ Denní menu
 Speciální nabídka
 Jídelní lístek
 Nápojový lístek
-Pátek 18. 12. 2026
-Friday
-18. 12. 2026
-Freitag
-18. 12. 2026
-Piątek
-18. 12. 2026
-Polévka Soup Suppe Zupa
-0,3l Hovězí vývar s masem a zeleninou, bylinkový svítek
-Beef broth with meat and vegetables, herbal roll | 69 Kč
-0,3l Čočková polévka s uzeninou
-Lentil soup with sausage | 69 Kč
-Hlavní jídlo Main meal Hauptmahlzeit Danie główne
-150g Hovězí burger se slaninovou marmeládou a zeleninou, smažené hranolky, česnekový dip
-Beef burger with bacon marmalade and vegetables, fries, garlic | 285 Kč
-300g Salát s kuřecím masem a olivami, máslová kukuřice, čerstvá zelenina a vinaigrette dresink
-Salad with chicken and olives, butter corn, fresh vegetables and vinaigrette dressing | 215 Kč
-150g Trhané hovězí maso v našem bramboráku s chilli
-Shredded beef in our potato pancake with chili | 195 Kč
-Specialita Speciality Spezialität Specjalność
-200g Hovězí Flank steak s grilovanou kořenovou zeleninou, grenaille a omáčka chimichurri
-Beef flank steak with grilled root vegetables, baby potatoes, and chimichurri sauce | 395 Kč
-Dezert Dessert Nachtisch Deser
-100g Palačinky se skořicí v pomerančové omáčce s koňakem
-Cinnamon crêpes in an orange and cognac sauce | 85 Kč
-Sobota 19. 12. 2026
-Saturday
-19. 12. 2026
-Samstag
-19. 12. 2026
-Sobota
-19. 12. 2026
 Neděle 20. 12. 2026
 Sunday
 20. 12. 2026
@@ -731,3 +625,35 @@ Bartida Original Vaječňák 17% | 85 Kč
 Fernet Stock original | 65 Kč
 0,04l
 Fernet Stock Citrus 27% | 65 Kč
+0,04l
+Jägermeister 35% | 80 Kč
+0,04l
+Karlovarská Becherovka 38% | 80 Kč
+0,04l | Jack Daniels Honey 35% | 105 Kč
+0,04l | Legendario Elixir de Cuba 7y 35% | 95 Kč
+0,04l | Dlabka Zázvorka 25% | 75 Kč
+0,04l | Dlabka Černý Rybíz 25% | 70 Kč
+0,04l | Dlabka Kmínka 35% | 85 Kč
+0,04l | Dlabka Ořechovka 25% | 75 Kč
+Whiskey a bourbon
+0,04l
+Jameson 40% | 95 Kč
+0,04l
+Jack Daniel's No. 7 40% | 105 Kč
+0,04l | Jack Daniel's Single Barrel 45% | 125 Kč
+0,04l
+Talisker 40% | 125 Kč
+0,04l
+Johnie Walker Black Label 12y 40% | 115 Kč
+0,04l | Tullamor Dew 40% | 95 Kč
+0,04l | Bulleit Bourbon 45% | 125 Kč
+0,04l | Dlabka Whisky | 200 Kč
+Všechny ceny jsou uvedeny v Kč včetně DPH.
+Všechny akce
+Kontakt
+Areál Waltrovka
++420 273 130 776
+waltrovka@turnovskapivnice.cz​
+Walterovo nám. 329/2,
+158 00 Praha 5
+Otevírací doba
