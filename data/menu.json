@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-20T13:35",
+ "nacteno": "2026-12-20T17:46",
  "dnes": "2026-12-20",
  "restaurace": [
   {
@@ -647,8 +647,99 @@
    "id": "abatis",
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
-   "dny": {},
-   "chyba": "Načtení selhalo: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+   "dny": {
+    "2026-12-18": [
+     {
+      "nazev": "Květáková polévka s krutony",
+      "cena": 55,
+      "vaha": "250ml",
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 13,
+       "s": 8,
+       "t": 7,
+       "kcal": 150
+      }
+     },
+     {
+      "nazev": "Steak z lososa s pečeným fenyklem a omáčkou z kerblíku",
+      "cena": 265,
+      "vaha": "150g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": true,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 30,
+       "s": 28,
+       "t": 38,
+       "kcal": 570
+      }
+     },
+     {
+      "nazev": "Boloňské špagety s bazalkou a parmezánem",
+      "cena": 179,
+      "vaha": "300g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 29,
+       "s": 76,
+       "t": 33,
+       "kcal": 710
+      }
+     },
+     {
+      "nazev": "Wrap plněný ragů z bílých fazolí s kimchi a čerstvým koriandrem, hranolky a majonéza",
+      "cena": 185,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": true
+      },
+      "makra": {
+       "b": 61,
+       "s": 132,
+       "t": 85,
+       "kcal": 1540
+      }
+     }
+    ]
+   },
+   "chyba": null
   },
   {
    "id": "waltrovka",
