@@ -38,9 +38,19 @@ CZ
 EN
 Naším posláním je neustále zlepšovat kvalitu každodenního života našich zákazníků. Proto pro Vás připravujeme jídlo, na kterém si nejen pochutnáte, ale které Vám zároveň dodá energii potřebnou pro Váš lepší den.
 Jídelní lístek
-Dnešní nabídka jídelního lístku: Neděle 20. 12. 2026
+Dnešní nabídka jídelního lístku: Pondělí 21. 12. 2026
 Jídelní lístek na další dny zde
-Dnešní nabídka jídelního lístku není dostupná.
+Cena porce | Alergeny
+Polévka
+Kaštanovo - dýňový krém | 53 Kč
+Menu 1
+150g
+Pečená vánoční šunka s jablky, medem a hřebíčkem, bramborová kaše | 186 Kč
+Heart dish
+150g
+Kuřecí Hummus Bowl, kuskus, rajčata, okurky, cizrna, baby špenát, olivy, šlehaný sýr feta | 194 Kč
+Vegetarian meal
+Koprová omáčka, vejce, vařený brambor | 179 Kč
 Alergeny:
 Alergenní a nesnášenlivé látky dle nařízení EU č. 1169 / 2011
 Kontakty a provozní doba
@@ -299,13 +309,55 @@ Denní menu
 Speciální nabídka
 Jídelní lístek
 Nápojový lístek
-Neděle 20. 12. 2026
+Pondělí 21. 12. 2026
+Monday
+21. 12. 2026
+Montag
+21. 12. 2026
+Poniedziałek
+21. 12. 2026
+Úterý 22. 12. 2026
+Tuesday
+22. 12. 2026
+Dienstag
+22. 12. 2026
+Wtorek
+22. 12. 2026
+Středa 23. 12. 2026
+Wednesday
+23. 12. 2026
+Mittwoch
+23. 12. 2026
+Środa
+23. 12. 2026
+Čtvrtek 24. 12. 2026
+Thursday
+24. 12. 2026
+Donnerstag
+24. 12. 2026
+Czwartek
+24. 12. 2026
+Pátek 25. 12. 2026
+Friday
+25. 12. 2026
+Freitag
+25. 12. 2026
+Piątek
+25. 12. 2026
+Sobota 26. 12. 2026
+Saturday
+26. 12. 2026
+Samstag
+26. 12. 2026
+Sobota
+26. 12. 2026
+Neděle 27. 12. 2026
 Sunday
-20. 12. 2026
+27. 12. 2026
 Sonntag
-20. 12. 2026
+27. 12. 2026
 Niedziela
-20. 12. 2026
+27. 12. 2026
 Budeme se těšit na vaši návštěvu.
 Tým Turnovských pivnic
 PŘEDKRMY
@@ -615,45 +667,3 @@ Tequila Tres Alegres Compadres Blanco, Reposado 38% | 70 Kč
 0,04l
 Metaxa 5* 40% | 90 Kč
 0,04l | Martell VSOP 40% | 150 Kč
-Likéry
-0,04l
-Bartida Original Zelená | 85 Kč
-0,04l
-Bartida Original Vaječňák 17% | 85 Kč
-0,04l | Bartida Griotka 20% | 85 Kč
-0,04l
-Fernet Stock original | 65 Kč
-0,04l
-Fernet Stock Citrus 27% | 65 Kč
-0,04l
-Jägermeister 35% | 80 Kč
-0,04l
-Karlovarská Becherovka 38% | 80 Kč
-0,04l | Jack Daniels Honey 35% | 105 Kč
-0,04l | Legendario Elixir de Cuba 7y 35% | 95 Kč
-0,04l | Dlabka Zázvorka 25% | 75 Kč
-0,04l | Dlabka Černý Rybíz 25% | 70 Kč
-0,04l | Dlabka Kmínka 35% | 85 Kč
-0,04l | Dlabka Ořechovka 25% | 75 Kč
-Whiskey a bourbon
-0,04l
-Jameson 40% | 95 Kč
-0,04l
-Jack Daniel's No. 7 40% | 105 Kč
-0,04l | Jack Daniel's Single Barrel 45% | 125 Kč
-0,04l
-Talisker 40% | 125 Kč
-0,04l
-Johnie Walker Black Label 12y 40% | 115 Kč
-0,04l | Tullamor Dew 40% | 95 Kč
-0,04l | Bulleit Bourbon 45% | 125 Kč
-0,04l | Dlabka Whisky | 200 Kč
-Všechny ceny jsou uvedeny v Kč včetně DPH.
-Všechny akce
-Kontakt
-Areál Waltrovka
-+420 273 130 776
-waltrovka@turnovskapivnice.cz​
-Walterovo nám. 329/2,
-158 00 Praha 5
-Otevírací doba

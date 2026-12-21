@@ -2194,5 +2194,23 @@
 "kategorie": "Menu",
 "vaha": null,
 "zdroj": "Automat Aviatica"
+},
+{
+"nazev": "Pečená vánoční šunka s jablky, medem a hřebíčkem, bramborová kaše",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Kuřecí Hummus Bowl, kuskus, rajčata, okurky, cizrna, baby špenát, olivy, šlehaný sýr feta",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Koprová omáčka, vejce, vařený brambor",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]
