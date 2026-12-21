@@ -2212,5 +2212,65 @@
 "kategorie": "Vegetariánské",
 "vaha": null,
 "zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Vepřový řízek z krkovičky, vařený brambor s máslem a petrželkou, kyselá okurka",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Wrap s trhaným vepřovým masem, asijský salátek a hoisin omáčka",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Kuřecí KUNG-PAO se zeleninou a restovanými arašídy, pečená jasmínová rýže",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Cheeseburger s cheddarem, čerstvou zeleninou, hranolkami a česnekovou majonézou",
+"kategorie": "Specialita",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Čokoládový fondán s višňovou omáčkou",
+"kategorie": "Dezert",
+"vaha": "100g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Salát caprese s bazalkovým pestem, rajčaty, mozzarelou a opečenou bagetkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Vepřové výpečky s bramborovým knedlíkem, smetanový špenát",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Kuřecí špíz s klobásou a zeleninou, smažené bramborové hranolky, chipotle majonéza",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Smažený holandský řízek s máslovou bramborovou kaší, salátek coleslaw",
+"kategorie": "Hlavní jídlo",
+"vaha": "200g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Vepřová krkovička s grilovanou kořenovou zeleninou, bylinkový demi-glace",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
 }
 ]

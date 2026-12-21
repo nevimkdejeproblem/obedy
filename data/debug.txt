@@ -316,6 +316,23 @@ Montag
 21. 12. 2026
 Poniedziałek
 21. 12. 2026
+Polévka Soup Suppe Zupa
+0,3l Brokolicový krém s máslovými krutony
+Broccoli cream with butter croutons | 69 Kč
+0,3l Kuřecí vývar s masem a zeleninou, fritátové nudle, čerstvá petrželka
+Chicken broth with meat and vegetables, frittata noodles | 69 Kč
+Hlavní jídlo Main meal Hauptmahlzeit Danie główne
+150g Vepřový řízek z krkovičky, vařený brambor s máslem a petrželkou, kyselá okurka
+Pork neck schnitzel, boiled potatoes with butter and parsley and pickled cucumber | 185 Kč
+150g Wrap s trhaným vepřovým masem, asijský salátek a hoisin omáčka
+Wrap with pulled pork, Asian salad and hoisin sauce | 215 Kč
+150g Kuřecí KUNG-PAO se zeleninou a restovanými arašídy, pečená jasmínová rýže
+Chicken KUNG-PAO with vegetables and roasted peanuts, baked jasmine rice | 195 Kč
+Specialita Speciality Spezialität Specjalność
+150g Cheeseburger s cheddarem, čerstvou zeleninou, hranolkami a česnekovou majonézou | 325 Kč
+Dezert Dessert Nachtisch Deser
+100g Čokoládový fondán s višňovou omáčkou
+Chocolate fondant with sour cherry sauce | 125 Kč
 Úterý 22. 12. 2026
 Tuesday
 22. 12. 2026
@@ -323,6 +340,23 @@ Dienstag
 22. 12. 2026
 Wtorek
 22. 12. 2026
+Polévka Soup Suppe Zupa
+0,3l Francouzská cibulačka se sýrovým toastem
+French onion soup with cheese toast | 69 Kč
+0,3l Kuřecí vývar s masem a zeleninou, fritátové nudle, čerstvá petrželka
+Chicken broth with meat and vegetables, frittata noodles | 69 Kč
+Hlavní jídlo Main meal Hauptmahlzeit Danie główne
+300g Salát caprese s bazalkovým pestem, rajčaty, mozzarelou a opečenou bagetkou
+Caprese salad with basil pesto, tomatoes, mozzarella and toasted baguette | 195 Kč
+150g Vepřové výpečky s bramborovým knedlíkem, smetanový špenát
+Pork roast with potato dumplings and creamed spinach | 185 Kč
+200g Kuřecí špíz s klobásou a zeleninou, smažené bramborové hranolky, chipotle majonéza
+Chicken skewer with sausage and vegetables, fried potato chips, chipotle mayonnaise | 215 Kč
+Specialita Speciality Spezialität Specjalność
+150g Cheeseburger s cheddarem, čerstvou zeleninou, hranolkami a česnekovou majonézou | 325 Kč
+Dezert Dessert Nachtisch Deser
+100g Čokoládový fondán s višňovou omáčkou
+Chocolate fondant with sour cherry sauce | 125 Kč
 Středa 23. 12. 2026
 Wednesday
 23. 12. 2026
@@ -330,6 +364,21 @@ Mittwoch
 23. 12. 2026
 Środa
 23. 12. 2026
+Polévka Soup Suppe Zupa
+0,3l Jihočeská kulajda se zastřeným vejcem
+South Bohemian kulajda with poached egg, dill and potatoes | 69 Kč
+0,3l Kuřecí vývar s masem a zeleninou, fritátové nudle, čerstvá petrželka
+Chicken broth with meat and vegetables, frittata noodles | 69 Kč
+Hlavní jídlo Main meal Hauptmahlzeit Danie główne
+200g Smažený holandský řízek s máslovou bramborovou kaší, salátek coleslaw
+Fried Dutch schnitzel with buttery mashed potatoes, coleslaw | 185 Kč
+150g Vepřová krkovička s grilovanou kořenovou zeleninou, bylinkový demi-glace
+Pork neck with grilled root vegetables and herb demi-glace | 225 Kč
+Specialita Speciality Spezialität Specjalność
+150g Cheeseburger s cheddarem, čerstvou zeleninou, hranolkami a česnekovou majonézou | 325 Kč
+Dezert Dessert Nachtisch Deser
+100g Čokoládový fondán s višňovou omáčkou
+Chocolate fondant with sour cherry sauce | 125 Kč
 Čtvrtek 24. 12. 2026
 Thursday
 24. 12. 2026
@@ -618,52 +667,3 @@ Dlabka Slivovice 45% | 120 Kč
 0,04l
 Dlabka Višňovice 45% | 120 Kč
 0,04l
-Dlabka Hruškovice z dubového sudu 45% | 140 Kč
-0,04l
-Dlabka Jablkovice z dubového sudu 45% | 140 Kč
-Lihoviny / Rumy
-0,04l
-Bartida Original Tuzemák | 85 Kč
-0,04l
-Božkov Republika Reserva | 90 Kč
-0,04l
-Bumbu Original 40% | 115 Kč
-0,04l
-Ron Zacapa 23YO 40% | 145 Kč
-0,04l
-Diplomatico Reserva Exclusive 12y 40% | 135 Kč
-0,04l
-Plantation | 120 Kč
-0,04l
-Dictador 20y 40% | 235 Kč
-0,04l
-Ron Abuelo 7y 40% | 90 Kč
-0,04l
-Legendario Elixir 7y 34% | 85 Kč
-0,04l
-Pyrat XO | 105 Kč
-0,04l | Don Papa 7y 40% | 135 Kč
-0,04l | Don Papa MassKara 40% | 135 Kč
-0,04l
-Havana 7y | 95 Kč
-0,04l
-Malteco 15y | 100 Kč
-Giny, vodky, destiláty
-0,04l
-Gordon's Premium Pink Gin 37,5% | 90 Kč
-0,04l
-Tanqueray Gin | 100 Kč
-0,04l
-Tanqueray Flor de Sevilla Gin 41,3% | 100 Kč
-0,04l | Dlabka Summer Gin 45% | 120 Kč
-0,04l | Smirnoff Red Vodka 37,5% | 60 Kč
-0,04l
-Sky Vodka 40% | 70 Kč
-0,04l
-Amundsen Vodka Deep Blue 40% | 60 Kč
-0,04l
-Tequila Tres Alegres Compadres Blanco, Reposado 38% | 70 Kč
-0,04l | Tequila Herradura Reposado 40% | 105 Kč
-0,04l
-Metaxa 5* 40% | 90 Kč
-0,04l | Martell VSOP 40% | 150 Kč
