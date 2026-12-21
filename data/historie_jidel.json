@@ -2272,5 +2272,53 @@
 "kategorie": "Hlavní jídlo",
 "vaha": "150g",
 "zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Hovězí guláš z kližky s houskovým knedlíkem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Vepřová plec na slanině s jasmínovou rýží",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí řízek s bramborovou kaší a okurkovým salátem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Bramborové noky se špenátem a gorgonzolou",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Butter chicken s jasmínovou rýží a koriandrem",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Karbanátky se šťouchanými bramborami, hořčicí a okurkou",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Holandský řízek se šťouchanými bramborami",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Abatis"
+},
+{
+"nazev": "Italské rizoto s hráškem a parmazánem",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Abatis"
 }
 ]
