@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-22T08:54",
+ "nacteno": "2026-12-22T09:43",
  "dnes": "2026-12-22",
  "restaurace": [
   {
@@ -920,7 +920,8 @@
      }
     ]
    },
-   "chyba": null
+   "chyba": null,
+   "zaloha": "2026-12-22T08:54"
   },
   {
    "id": "waltrovka",
