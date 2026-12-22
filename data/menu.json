@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-22T06:38",
+ "nacteno": "2026-12-22T07:40",
  "dnes": "2026-12-22",
  "restaurace": [
   {
@@ -739,6 +739,118 @@
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
    "dny": {
+    "2026-12-21": [
+     {
+      "nazev": "Pórková polévka s vajíčkem",
+      "cena": 55,
+      "vaha": "250ml",
+      "kategorie": "Polévka",
+      "f": {
+       "polevka": true,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 13,
+       "s": 8,
+       "t": 7,
+       "kcal": 150
+      }
+     },
+     {
+      "nazev": "Hovězí guláš z kližky s houskovým knedlíkem",
+      "cena": 235,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 48,
+       "s": 80,
+       "t": 29,
+       "kcal": 770
+      }
+     },
+     {
+      "nazev": "Vepřová plec na slanině s jasmínovou rýží",
+      "cena": 189,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 47,
+       "s": 72,
+       "t": 39,
+       "kcal": 820
+      }
+     },
+     {
+      "nazev": "Kuřecí řízek s bramborovou kaší a okurkovým salátem",
+      "cena": 189,
+      "vaha": "180g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": true,
+       "maso": true,
+       "ryba": false,
+       "sladke": false,
+       "vege": false,
+       "tezka": false,
+       "smetana": false
+      },
+      "makra": {
+       "b": 51,
+       "s": 68,
+       "t": 34,
+       "kcal": 780
+      }
+     },
+     {
+      "nazev": "Bramborové noky se špenátem a gorgonzolou",
+      "cena": 185,
+      "vaha": "300g",
+      "kategorie": "Hlavní jídlo",
+      "f": {
+       "polevka": false,
+       "smazene": false,
+       "maso": false,
+       "ryba": false,
+       "sladke": false,
+       "vege": true,
+       "tezka": true,
+       "smetana": false
+      },
+      "makra": {
+       "b": 10,
+       "s": 105,
+       "t": 36,
+       "kcal": 780
+      }
+     }
+    ],
     "2026-12-22": [
      {
       "nazev": "Kuřecí vývar s játrovými knedlíčky",
@@ -920,8 +1032,7 @@
      }
     ]
    },
-   "chyba": null,
-   "zaloha": "2026-12-21T12:14"
+   "chyba": null
   },
   {
    "id": "waltrovka",
