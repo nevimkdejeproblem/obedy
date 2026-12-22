@@ -2320,5 +2320,23 @@
 "kategorie": "Hlavní jídlo",
 "vaha": "300g",
 "zdroj": "Abatis"
+},
+{
+"nazev": "Kuřecí Kaarage, japonský zelný salát, jasmínová rýže, kewpie majonéza, koření Togarashi, citron",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Grilovaná vepřová panenka, pepřová omáčka, gratinované smetanové brambory",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Krémové kroupové risotto s hříbkami, hlívou ústřičnou a listovým špenátem, sýr Grand Moravia",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]
