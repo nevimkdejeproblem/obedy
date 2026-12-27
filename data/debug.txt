@@ -1,33 +1,50 @@
 (prohlížeč selhal: Error; stránka ukazovala: '')
 
 ===== Khlasickej Green (https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden)
-Jídelní lístek na týden: 21.12.2026 - 27.12.2026
-Pondělí Úterý Středa
-Polévka Kaštanovo - dýňový krém 53 Tom Yum Goong, krevety, kokosové mléko,
-limetové listy
-53 Gulášová s brambory 53
-Menu 1 150g Pečená vánoční šunka s jablky, medem
-a hřebíčkem, bramborová kaše
-186 150g Kuřecí Kaarage, japonský zelný salát,
-jasmínová rýže, kewpie majonéza, koření
-Togarashi, citron
-189 Špagety Bolognese, parmezán 186
-Heart dish 150g Kuřecí Hummus Bowl, kuskus, rajčata,
-okurky, cizrna, baby špenát, olivy, šlehaný sýr
-feta
-194 150g Grilovaná vepřová panenka, pepřová
-omáčka, gratinované smetanové brambory
-198 150g Roštěná paní Klárky, sázené vejce,
-pečené brambory, hořčičná majonéza
-205
+Jídelní lístek na týden: 28.12.2026 - 3.1.2027
+Pondělí Úterý Středa Čtvrtek
+Polévka Bramborový krém s hříbky 53 Hot a sour s kuřecím masem
+a shitake
+53 Dršťková polévka 53 Hovězí vývar s masem, zeleninou
+a játrovými knedlíčky
+53
+Menu 1 Penne Arrabiata s kuřecím
+masem, sýr Grana Padano
+186 150g Kančí výpečky, červené
+zelí, bramborový knedlík
+192 150g Hovězí Stroganov,
+žampiony, okurky, dušená rýže
+192 150g Svíčková na smetaně,
+houskový knedlík, brusinky
+192
+Heart dish 150g Vepřové Kung Pao, paprika,
+pórek, cibule, arašídy, chilli,
+jasmínová rýže
+192 150g Řecký Bowl s grilovaným
+kuřecím masem, pečené
+brambory s oregánem, rajčata,
+okurky, olivy, sýr feta
+194 150g Kuřecí steak Caprese,
+rajčata, mozzarella, grenaille
+brambůrky, bazalková majonéza
+194 150g Caesar Wrap s kuřecím
+masem, pečené brambory
+192
 Vegetarian
 meal
-Koprová omáčka, vejce, vařený brambor 179 Krémové kroupové risotto s hříbkami, hlívou
-ústřičnou a listovým špenátem, sýr Grand
-Moravia
-186 Mrs. Klárka’s roast beef, fried egg, roasted
-potatoes, mustard mayonnaise
-192
+Mexická Veggie Chimichanga,
+mozzarella, fazole, kukuřice,
+paprika, rajčatová salsa, chipotle
+majonéza, avokádo
+189 Sweet a sour Tofu sezam,
+paprika, mrkev, kešu ořechy,
+jasmínová rýže
+186 Pečený hermelín s blumami
+a vlašskými ořechy, listový salát,
+opečená bageta
+189 Ravioli ricotta, špenát, šalvějové
+máslo, parmezán
+186
 * Ceny jsou uvedeny v Kč
 
 ===== Khlasickej Green – další zdroj (https://johnson-johnson.portal.sodexo.cz/)
@@ -38,7 +55,7 @@ CZ
 EN
 Naším posláním je neustále zlepšovat kvalitu každodenního života našich zákazníků. Proto pro Vás připravujeme jídlo, na kterém si nejen pochutnáte, ale které Vám zároveň dodá energii potřebnou pro Váš lepší den.
 Jídelní lístek
-Dnešní nabídka jídelního lístku: Pátek 25. 12. 2026
+Dnešní nabídka jídelního lístku: Neděle 27. 12. 2026
 Jídelní lístek na další dny zde
 Dnešní nabídka jídelního lístku není dostupná.
 Alergeny:
@@ -298,20 +315,6 @@ Denní menu
 Speciální nabídka
 Jídelní lístek
 Nápojový lístek
-Pátek 25. 12. 2026
-Friday
-25. 12. 2026
-Freitag
-25. 12. 2026
-Piątek
-25. 12. 2026
-Sobota 26. 12. 2026
-Saturday
-26. 12. 2026
-Samstag
-26. 12. 2026
-Sobota
-26. 12. 2026
 Neděle 27. 12. 2026
 Sunday
 27. 12. 2026
@@ -656,3 +659,17 @@ Jack Daniel's No. 7 40% | 105 Kč
 0,04l | Jack Daniel's Single Barrel 45% | 125 Kč
 0,04l
 Talisker 40% | 125 Kč
+0,04l
+Johnie Walker Black Label 12y 40% | 115 Kč
+0,04l | Tullamor Dew 40% | 95 Kč
+0,04l | Bulleit Bourbon 45% | 125 Kč
+0,04l | Dlabka Whisky | 200 Kč
+Všechny ceny jsou uvedeny v Kč včetně DPH.
+Všechny akce
+Kontakt
+Areál Waltrovka
++420 273 130 776
+waltrovka@turnovskapivnice.cz​
+Walterovo nám. 329/2,
+158 00 Praha 5
+Otevírací doba
