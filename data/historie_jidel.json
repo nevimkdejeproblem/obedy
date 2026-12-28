@@ -2374,5 +2374,59 @@
 "kategorie": "Vegetariánské",
 "vaha": null,
 "zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Vepřová panenka marinovaná v bylinkách, lyonské brambory, demi-glace",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Salát s čerstvou zeleninou, grilovaný hermelín balený v anglické slanině od našich řezníků",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Ovocná panna-cotta",
+"kategorie": "Dezert",
+"vaha": "100g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Smažený hermelín s bramborovými hranolkami, naše tatarská omáčka",
+"kategorie": "Hlavní jídlo",
+"vaha": "100g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Naše bramborové noky s vepřovou panenkou, sušené rajčata, grilovaná cuketa, grana padano",
+"kategorie": "Hlavní jídlo",
+"vaha": "300g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Kuřecí plátek zapečený se šunkou a sýrem, smažené bramborové hranolky, kuřecí šťáva",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Smažené žampiony, vařený brambor s máslem a petrželkou, tatarská omáčka",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Smažený vepřový řízek z krkovice, máslová bramborová kaše, citron",
+"kategorie": "Hlavní jídlo",
+"vaha": "180g",
+"zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Kuřecí steak s rajčaty zapečený mozzarelou, šťouchané brambory, bazalková omáčka",
+"kategorie": "Hlavní jídlo",
+"vaha": "150g",
+"zdroj": "Turnovská Pivnice Waltrovka"
 }
 ]
