@@ -307,7 +307,8 @@ def vlastnosti(j):
     f["smazene"] = (obsahuje(t, ["smaz", "obalov", "hranol", "kroket", "tonkatsu", "nugget", "v testicku",
                                  "fritovan", "trojobal", "langos", "cordon", "strips"])
                     or ("rizek" in t and "prirodni" not in t))
-    maso = obsahuje(t, ["vepr", "hovez", "kure", "kuri", "krut", "kach", "kanc", "zverin", "steak", "rosten",
+    t_maso = re.sub(r"kukuric\w*|krutonk\w*|kruton\w*|omelet\w*|omlet\w*", " ", t)   # kukuřice ≠ kuře, krutony ≠ krůtí
+    maso = obsahuje(t_maso, ["vepr", "hovez", "kure", "kuri", "krut", "kach", "kanc", "zverin", "steak", "rosten",
                         "panenk", "krkovic", "gulas", "svickov", "roast", "stehn", "prsa", "prsou", "plec",
                         "zebr", "telec", "jehne", "slanin", "sunk", "sekan", "karbanat", "mlet", "uzenin",
                         "klobas", "burger", "cevap", "bucek", "kotlet", "libov", "vypeck", "biftek", "tatarak",
@@ -316,7 +317,7 @@ def vlastnosti(j):
                         "kralik", "husa", "husi", "kozli", "ragu", "bolognes", "chili con", "kuratk", "jaternic",
                         "jelit", "tlacenk", "prejt", "kapsalon", "wings", "kridla", "kridel", "pulled", "ptacek", "ptacky", "kare", "kyta", "flank", "medailon", "saltimbocc",
                         "pork", "belly", "plec", "konfit", "biriyani s kur", "spiz", "spejl", "kotlet", "stroganof"]) \
-           or re.search(r"\bmas(o|a|em|ove|ovy|ou)\b", t) is not None
+           or re.search(r"\bmas(o|a|em|ove|ovy|ou)\b", t_maso) is not None
     ryba = obsahuje(t, ["losos", "tresk", "ryb", "tunak", "pstruh", "candat", "kapr", "tilapi", "krevet",
                         "makrel", "sled", "pangas", "morsk", "okoun", "dorad"])
     f["maso"] = bool(maso)
@@ -420,7 +421,7 @@ def odhad_maker(j, f):
             (("kase", "pyre", "stouchan"), (40, 14, 5)),
             (("pecene bramb", "pecenymi bramb", "pecenym bramb", "grenaill", "opecene bramb", "opeceny bramb", "rozmarynov"), (45, 12, 4)),
             (("bramb",), (45, 1, 4)),
-            (("tortil", "wrap", "burrito", "quesad"), (50, 10, 9)),
+            (("tortil", "wrap", "burrito", "quesad", "chimichang", "enchilad", "taco", "fajit"), (50, 10, 9)),
             (("burger", "sandwich", "bageta", "bulk", "houska", "chleb", "topink", "pita", "toast"), (45, 6, 8)),
         ]
         nalez = []
@@ -456,15 +457,21 @@ def odhad_maker(j, f):
             F += 5; C += 4; P += 3
         # --- další bílkoviny
         if has("hermelin", "eidam", "gouda", "camembert", "mozzarel", "cheddar", "parmez", "grana", "feta", "halloum", "syr", "gran-moravia", "gran moravia"):
-            if f["vege"] and not has("syrov"):
+            hlavni_syr = f["smazene"] or re.match(r"\s*(smazen\w* |obalovan\w* |grilovan\w* |peceny |pecena )?(syr|hermelin|eidam|gouda|camembert|halloum|feta|niva|cottage)", t)
+            if f["vege"] and hlavni_syr and not has("syrov"):
                 P += 18; F += 20
+            elif f["vege"] and not has("syrov"):
+                P += 9; F += 10
             else:
                 P += 7; F += 10
         if has("vejce", "vejci", "vajic", "vajick"):
             P += 7; F += 7
             if has("sazen"): F += 4
         if has("cock", "cizrn", "dhal", "hrach") or ("fazol" in t and "fazolk" not in t):
-            P += 15; C += 35; F += 3
+            if re.match(r"\s*(\w+ ){0,2}(cock|cizrn|fazol|dhal|hrach)", t):      # luštěniny jsou základ jídla
+                P += 15; C += 35; F += 3
+            else:                                                            # jen jedna ze složek
+                P += 10; C += 24; F += 2
         if has("edamame"):
             P += 8; C += 6; F += 4
         if has("tofu", "tempeh", "seitan"):
