@@ -41,6 +41,10 @@ jobs:
           pip install -r scraper/requirements.txt
           python -m playwright install --with-deps chromium
 
+      - name: Kontrola rozpoznávání jídel (testy)
+        continue-on-error: true
+        run: python scraper/test_kategorie.py
+
       - name: Stáhnout menu
         run: python scraper/scrape.py
 

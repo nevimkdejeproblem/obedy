@@ -131,8 +131,10 @@ function hlasuj(jidlo,h){
 /* ---------- hodnocení ---------- */
 function skore(j,p){
   if(!p) return {s:0,why:[],fuj:false,neji:false};
-  const u=uceni(p.jmeno), n=norm(j.nazev);
-  const vyj=p.slova.find(w=>w.vyj&&w.k.some(k=>n.includes(k)));
+  const u=uceni(p.jmeno), n=norm(j.nazev), slovaJ=n.split(/[^a-z0-9]+/);
+  // slovo z preferencí musí sedět na ZAČÁTEK slova v názvu (zelí → zelím, ne zelenina; kuře → kuřecí, ne kukuřice)
+  const sedi=k=>k.includes(" ")?n.includes(k):slovaJ.some(s=>s.startsWith(k));
+  const vyj=p.slova.find(w=>w.vyj&&w.k.some(sedi));
   let s=0, fuj=false, neji=false; const plus=[], minus=[];
   // skupiny (smažené, maso, bezmasé…) – výjimka ruší jejich záporné body i zákaz
   for(const [k,v] of Object.entries(j.f||{})) if(v){
@@ -145,7 +147,7 @@ function skore(j,p){
     if(j.f?.maso||j.f?.ryba){ if(g>=40) plus.push("+hodně bílkovin"); }
     else if(b>=0.5) plus.push("+bílkoviny"); }
   // konkrétní slova (houby, kopr…) – výjimka je neruší
-  for(const w of p.slova) if(!w.vyj && w.k.some(k=>n.includes(k))){
+  for(const w of p.slova) if(!w.vyj && w.k.some(sedi)){
     s+=w.z*(w.z>0?2:6); (w.z>0?plus:minus).push((w.z>0?"+":"−")+w.t); if(w.fuj) fuj=true; if(w.z<=-1) neji=true}
   if(vyj){ s+=2; plus.push("+"+vyj.t+" (výjimka)"); }
   return {s:Math.round(s*10)/10, why:[...plus,...minus], fuj, neji};

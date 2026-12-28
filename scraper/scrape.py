@@ -300,39 +300,88 @@ def rozparsuj_sodexo_tyden(radky, dnes: dt.date):
 def obsahuje(t, slova):
     return any(s in t for s in slova)
 
+# Kořeny slov se porovnávají se ZAČÁTKEM slova (kuř → kuřecí, kuře; ne kukuřice).
+# Víceslovné výrazy (s mezerou) se hledají jako souvislý text.
+def zacina(t, koreny):
+    slova = re.findall(r"[a-z0-9]+", t)
+    for k in koreny:
+        if " " in k:
+            if k in t:
+                return True
+        elif any(s.startswith(k) for s in slova):
+            return True
+    return False
+
+MASO_JISTE = ["vepr", "hovez", "kure", "kuri", "kurat", "krut", "kach", "kanc", "zverin", "rosten", "panenk", "krkovic",
+              "stehn", "prsa", "prso", "prsou", "plec", "zebr", "telec", "jehne", "jehnec", "slanin", "sunk", "uzenin", "uzene maso",
+              "klobas", "bucek", "kotlet", "libov", "vypeck", "biftek", "tatarak", "jatr", "srnc", "jelen", "drubez",
+              "bacon", "salam", "parek", "park", "danci", "hrbet", "bazant", "kralik", "husa", "husi", "kozli",
+              "jaternic", "jelit", "tlacenk", "prejt", "wings", "kridl", "kridel", "ptacek", "ptacky", "kare", "kyta",
+              "saltimbocc", "pork", "beef", "chicken", "belly", "roastbeef", "mlet", "mas", "chorizo", "pancett",
+              "prosciut", "pastram", "salsic", "kuratk", "drstk", "jazyk", "tlacen", "mortadel", "salami", "steakhouse",
+              "burt", "vrabec", "vrabc", "guancial", "amatrician", "cheeseburger", "hamburger", "pstrosi vejce",
+              "hot dog", "hotdog", "cigar", "spekacek", "spekack", "ribs", "zebirk", "kuraci", "carne"]
+# typy jídel, které bývají s masem, ale existují i bez něj (celerový řízek, fazolový guláš, květákový steak…)
+MASO_TYP = ["gulas", "svickov", "steak", "rizek", "rizec", "sekan", "karbanat", "burger", "cevap", "gyros", "kebab",
+            "ragu", "bolognes", "chili con carne", "spiz", "spejl", "stroganof", "medailon", "pulled", "konfit",
+            "kapsalon", "roast", "teriyaki s kur", "kofta", "masov", "nudlick", "roladk", "rolad", "flank",
+            "bolonsk", "cevab", "zavitek", "zavitk", "carbonar", "sekana", "sekanou", "plnen paprik", "musak", "moussak",
+            "lasagne bolog", "tacos", "fajitas", "kotlet"]
+# slovo PŘÍMO u typu jídla, které z něj dělá bezmasou variantu (celerový řízek, ragú z fazolí)
+VEGE_SLOZKA = ["cockov", "cizrn", "fazol", "sojov", "soj", "tofu", "seitan", "tempeh", "houbov", "hlivov", "zampion",
+               "zeleninov", "celerov", "kvetakov", "cuketov", "lilkov", "dynov", "brokolic", "falafel", "jackfruit",
+               "quorn", "syrov", "mrkvov", "repov", "spenatov", "cock", "hub", "zeleniny", "lusteni", "veget", "vegan",
+               "batat", "kesu", "orech", "tofu"]
+RYBA = ["losos", "tresk", "ryb", "tunak", "tuna", "pstruh", "candat", "kapr", "tilapi", "krevet", "makrel", "sled",
+        "pangas", "morsk", "okoun", "dorad", "chobot", "kalamar", "musl", "sardin", "ancovi", "mahi", "halibut",
+        "sumec", "stik", "platyz", "kambal", "surimi", "sepi"]
+
 def vlastnosti(j):
     t = bez_diakritiky(j["nazev"])
+    slova = re.findall(r"[a-z0-9]+", t)
     f = {}
     f["polevka"] = j["kategorie"] == "Polévka"
-    f["smazene"] = (obsahuje(t, ["smaz", "obalov", "hranol", "kroket", "tonkatsu", "nugget", "v testicku",
-                                 "fritovan", "trojobal", "langos", "cordon", "strips"])
-                    or ("rizek" in t and "prirodni" not in t))
-    t_maso = re.sub(r"kukuric\w*|krutonk\w*|kruton\w*|omelet\w*|omlet\w*", " ", t)   # kukuřice ≠ kuře, krutony ≠ krůtí
-    maso = obsahuje(t_maso, ["vepr", "hovez", "kure", "kuri", "krut", "kach", "kanc", "zverin", "steak", "rosten",
-                        "panenk", "krkovic", "gulas", "svickov", "roast", "stehn", "prsa", "prsou", "plec",
-                        "zebr", "telec", "jehne", "slanin", "sunk", "sekan", "karbanat", "mlet", "uzenin",
-                        "klobas", "burger", "cevap", "bucek", "kotlet", "libov", "vypeck", "biftek", "tatarak",
-                        "gyros", "kebab", "chicken", "beef", "pork", "jatr", "srnci", "jelen", "masov",
-                        "drubez", "teriyaki s kur", "bacon", "salam", "parek", "rizek", "danci", "hrbet", "bazant",
-                        "kralik", "husa", "husi", "kozli", "ragu", "bolognes", "chili con", "kuratk", "jaternic",
-                        "jelit", "tlacenk", "prejt", "kapsalon", "wings", "kridla", "kridel", "pulled", "ptacek", "ptacky", "kare", "kyta", "flank", "medailon", "saltimbocc",
-                        "pork", "belly", "plec", "konfit", "biriyani s kur", "spiz", "spejl", "kotlet", "stroganof"]) \
-           or re.search(r"\bmas(o|a|em|ove|ovy|ou)\b", t_maso) is not None
-    ryba = obsahuje(t, ["losos", "tresk", "ryb", "tunak", "pstruh", "candat", "kapr", "tilapi", "krevet",
-                        "makrel", "sled", "pangas", "morsk", "okoun", "dorad"])
+    f["smazene"] = (zacina(t, ["smaz", "obalov", "hranol", "kroket", "tonkatsu", "nugget", "v testicku", "fritovan",
+                               "trojobal", "langos", "cordon", "strips", "cornflak", "schnitz", "tempur", "panko",
+                               "nuget", "karaag", "kaarag", "katsu", "fish and chips", "tempura"])
+                    or (zacina(t, ["rizek", "rizec", "rizk"]) and not zacina(t, ["prirodn"])))
+    vege_znacka = any(w in ("vege", "veggie", "vegan", "vegani") or w.startswith(("vegetarian", "vegansk", "bezmas"))
+                      for w in slova)
+    # "mas" musí být samostatné slovo maso/masa/masem/masový…, ne "máslo"
+    jiste = [k for k in MASO_JISTE if k != "mas" and zacina(t, [k])]
+    if any(re.fullmatch(r"mas(o|a|e|em|ove|ovy|ova|ovou|ovym|ovych|ou)", s) for s in slova):
+        jiste.append("maso")
+    jiste = [k for k in jiste if not (k == "krut" and zacina(t, ["kruton"]))]
+    # typ jídla (řízek, guláš, ragú…) = maso, pokud u něj přímo nestojí bezmasá surovina
+    typ = False
+    vic = [k for k in MASO_TYP if " " in k and k in t]
+    if vic:
+        typ = True
+    for i, w in enumerate(slova):
+        if any(w.startswith(k) for k in MASO_TYP if " " not in k):
+            okoli = slova[max(0, i - 1):i] + [x for x in slova[i + 1:i + 4] if x not in ("z", "ze", "s", "se", "a", "na", "bilych", "cervene", "cervenych")][:1]
+            if not any(o.startswith(tuple(VEGE_SLOZKA)) for o in okoli):
+                typ = True
+    maso = bool(jiste) or typ
+    ryba = zacina(t, RYBA)
+    if vege_znacka:                      # "vege/veggie/vegan/vegetariánské/bezmasé" = nikdy maso ani ryba
+        maso = ryba = False
+    if ryba and not jiste:               # tuňákový steak, rybí karbanátek = ryba, ne maso
+        maso = False
     f["maso"] = bool(maso)
-    f["ryba"] = ryba
-    f["sladke"] = obsahuje(t, ["palacin", "livan", "vdolek", "buchtick", "dukatov", "karamel", "povidl",
-                               "slehac", "slehack", "krupicov", "ovocne knedl", "strudl", "kolac", "dort", "zmrzlin",
-                               "nutell", "sirup", "pancake", "muffin", "koblih", "jahodov", "borůvk", "boruvk",
-                               "sladk", "skoric", "cokolad", "panna cotta", "tiramisu", "cheesecake", "brownie"]) and not maso and j["kategorie"] != "Polévka"
+    f["ryba"] = bool(ryba)
+    f["sladke"] = zacina(t, ["palacin", "livan", "vdolk", "vdolek", "buchtick", "dukatov", "karamel", "povidl",
+                             "slehac", "slehack", "krupicov", "ovocne knedl", "strudl", "kolac", "dort", "zmrzlin",
+                             "nutell", "sirup", "pancake", "muffin", "koblih", "jahodov", "boruvkov", "sladk", "skoric",
+                             "cokolad", "panna cotta", "tiramisu", "cheesecake", "brownie", "pudink", "lavakak"]) \
+                  and not maso and j["kategorie"] != "Polévka"
     f["sladke"] = f["sladke"] or j["kategorie"] == "Dezert"
     f["vege"] = not maso and not ryba
-    f["tezka"] = obsahuje(t, ["knedl", "hranol", "kase", "kroket", "testovin", "penne", "spaget", "lasagn",
-                              "nudl", "noky", "gnocchi", "halusk", "plack", "tortil", "pizza", "chleb", "bulk"])
-    f["smetana"] = obsahuje(t, ["smetan", "koprov", "svickov", "syrov", "gratin", "zapec", "zapek", "majonez",
-                                "tatarsk", "carbonar", "hollandaise", "bechamel", "krem", "hermelin", "eidam",
-                                "parmez", "cheddar", "mozzarel", "grana", "smazeny syr", "dresink"])
+    f["tezka"] = zacina(t, ["knedl", "hranol", "kase", "kroket", "testovin", "penne", "spaget", "lasagn", "nudl",
+                            "noky", "gnocchi", "halusk", "plack", "tortil", "pizza", "chleb", "bulk", "bulc"])
+    f["smetana"] = zacina(t, ["smetan", "koprov", "svickov", "syrov", "gratin", "zapec", "zapek", "majonez", "tatarsk",
+                              "carbonar", "hollandaise", "bechamel", "krem", "hermelin", "eidam", "parmez", "cheddar",
+                              "mozzarel", "grana", "dresink", "gorgonzol"])
     return {k: bool(v) for k, v in f.items()}
 
 def odhad_maker(j, f):
