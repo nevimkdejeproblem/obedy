@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-28T10:31",
+ "nacteno": "2026-12-28T11:32",
  "dnes": "2026-12-28",
  "restaurace": [
   {
@@ -82,18 +82,18 @@
       "f": {
        "polevka": false,
        "smazene": false,
-       "maso": true,
+       "maso": false,
        "ryba": false,
        "sladke": false,
-       "vege": false,
+       "vege": true,
        "tezka": false,
        "smetana": true
       },
       "makra": {
-       "b": 52,
-       "s": 65,
-       "t": 65,
-       "kcal": 1050
+       "b": 27,
+       "s": 86,
+       "t": 68,
+       "kcal": 1070
       }
      }
     ]
