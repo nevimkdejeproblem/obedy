@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-28T09:20",
+ "nacteno": "2026-12-28T10:31",
  "dnes": "2026-12-28",
  "restaurace": [
   {
@@ -739,7 +739,7 @@
    "nazev": "Abatis",
    "url": "https://abatis.cz/restaurant/",
    "dny": {},
-   "chyba": "Načtení selhalo: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+   "chyba": "Menu se nepodařilo najít (možná se změnil web restaurace)."
   },
   {
    "id": "waltrovka",
