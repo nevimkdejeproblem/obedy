@@ -2428,5 +2428,23 @@
 "kategorie": "Hlavní jídlo",
 "vaha": "150g",
 "zdroj": "Turnovská Pivnice Waltrovka"
+},
+{
+"nazev": "Kančí výpečky, červené zelí, bramborový knedlík",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Řecký Bowl s grilovaným kuřecím masem, pečené brambory s oregánem, rajčata, okurky, olivy, sýr feta",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Sweet a sour Tofu sezam, paprika, mrkev, kešu ořechy, jasmínová rýže",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]

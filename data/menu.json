@@ -1,39 +1,39 @@
 {
- "nacteno": "2026-12-28T11:42",
- "dnes": "2026-12-28",
+ "nacteno": "2026-12-29T07:15",
+ "dnes": "2026-12-29",
  "restaurace": [
   {
    "id": "sodexo",
    "nazev": "Khlasickej Green",
    "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
    "dny": {
-    "2026-12-28": [
+    "2026-12-29": [
      {
-      "nazev": "Bramborový krém s hříbky",
+      "nazev": "Hot a sour s kuřecím masem a shitake",
       "cena": 53,
       "vaha": null,
       "kategorie": "Polévka",
       "f": {
        "polevka": true,
        "smazene": false,
-       "maso": false,
+       "maso": true,
        "ryba": false,
        "sladke": false,
-       "vege": true,
+       "vege": false,
        "tezka": false,
-       "smetana": true
+       "smetana": false
       },
       "makra": {
-       "b": 5,
-       "s": 26,
-       "t": 14,
-       "kcal": 250
+       "b": 13,
+       "s": 8,
+       "t": 7,
+       "kcal": 150
       }
      },
      {
-      "nazev": "Penne Arrabiata s kuřecím masem, sýr Grana Padano",
-      "cena": 186,
-      "vaha": null,
+      "nazev": "Kančí výpečky, červené zelí, bramborový knedlík",
+      "cena": 192,
+      "vaha": "150g",
       "kategorie": "Menu",
       "f": {
        "polevka": false,
@@ -43,18 +43,18 @@
        "sladke": false,
        "vege": false,
        "tezka": true,
-       "smetana": true
+       "smetana": false
       },
       "makra": {
-       "b": 43,
-       "s": 76,
-       "t": 26,
-       "kcal": 710
+       "b": 39,
+       "s": 103,
+       "t": 46,
+       "kcal": 980
       }
      },
      {
-      "nazev": "Vepřové Kung Pao, paprika, pórek, cibule, arašídy, chilli, jasmínová rýže",
-      "cena": 192,
+      "nazev": "Řecký Bowl s grilovaným kuřecím masem, pečené brambory s oregánem, rajčata, okurky, olivy, sýr feta",
+      "cena": 194,
       "vaha": "150g",
       "kategorie": "Heart dish",
       "f": {
@@ -68,15 +68,15 @@
        "smetana": false
       },
       "makra": {
-       "b": 39,
-       "s": 87,
-       "t": 44,
-       "kcal": 900
+       "b": 45,
+       "s": 56,
+       "t": 46,
+       "kcal": 820
       }
      },
      {
-      "nazev": "Mexická Veggie Chimichanga, mozzarella, fazole, kukuřice, paprika, rajčatová salsa, chipotle majonéza, avokádo",
-      "cena": 189,
+      "nazev": "Sweet a sour Tofu sezam, paprika, mrkev, kešu ořechy, jasmínová rýže",
+      "cena": 186,
       "vaha": null,
       "kategorie": "Vegetariánské",
       "f": {
@@ -87,13 +87,13 @@
        "sladke": false,
        "vege": true,
        "tezka": false,
-       "smetana": true
+       "smetana": false
       },
       "makra": {
-       "b": 27,
-       "s": 86,
-       "t": 68,
-       "kcal": 1070
+       "b": 24,
+       "s": 76,
+       "t": 32,
+       "kcal": 680
       }
      }
     ]
@@ -746,96 +746,6 @@
    "nazev": "Turnovská Pivnice Waltrovka",
    "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
    "dny": {
-    "2026-12-28": [
-     {
-      "nazev": "Hovězí vývar se zeleninou a játrovou rýží",
-      "cena": 69,
-      "vaha": "0,3l",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 20,
-       "t": 7,
-       "kcal": 200
-      }
-     },
-     {
-      "nazev": "Vepřová panenka marinovaná v bylinkách, lyonské brambory, demi-glace",
-      "cena": 195,
-      "vaha": "150g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 30,
-       "s": 56,
-       "t": 52,
-       "kcal": 810
-      }
-     },
-     {
-      "nazev": "Salát s čerstvou zeleninou, grilovaný hermelín balený v anglické slanině od našich řezníků",
-      "cena": 215,
-      "vaha": "300g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 34,
-       "s": 18,
-       "t": 38,
-       "kcal": 550
-      }
-     },
-     {
-      "nazev": "Ovocná panna-cotta",
-      "cena": 85,
-      "vaha": "100g",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 55,
-       "t": 18,
-       "kcal": 410
-      }
-     }
-    ],
     "2026-12-29": [
      {
       "nazev": "Hovězí vývar se zeleninou a játrovou rýží",
