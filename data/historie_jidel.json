@@ -2446,5 +2446,23 @@
 "kategorie": "Vegetariánské",
 "vaha": null,
 "zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Hovězí Stroganov, žampiony, okurky, dušená rýže",
+"kategorie": "Menu",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Kuřecí steak Caprese, rajčata, mozzarella, grenaille brambůrky, bazalková majonéza",
+"kategorie": "Heart dish",
+"vaha": "150g",
+"zdroj": "Khlasickej Green"
+},
+{
+"nazev": "Pečený hermelín s blumami a vlašskými ořechy, listový salát, opečená bageta",
+"kategorie": "Vegetariánské",
+"vaha": null,
+"zdroj": "Khlasickej Green"
 }
 ]
