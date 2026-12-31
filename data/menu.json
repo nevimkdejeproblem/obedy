@@ -1,15 +1,15 @@
 {
- "nacteno": "2026-12-30T11:35",
- "dnes": "2026-12-30",
+ "nacteno": "2026-12-31T06:41",
+ "dnes": "2026-12-31",
  "restaurace": [
   {
    "id": "sodexo",
    "nazev": "Khlasickej Green",
    "url": "https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden",
    "dny": {
-    "2026-12-30": [
+    "2026-12-31": [
      {
-      "nazev": "Dršťková polévka",
+      "nazev": "Hovězí vývar s masem, zeleninou a játrovými knedlíčky",
       "cena": 53,
       "vaha": null,
       "kategorie": "Polévka",
@@ -20,18 +20,18 @@
        "ryba": false,
        "sladke": false,
        "vege": false,
-       "tezka": false,
+       "tezka": true,
        "smetana": false
       },
       "makra": {
        "b": 13,
-       "s": 8,
-       "t": 15,
-       "kcal": 220
+       "s": 20,
+       "t": 7,
+       "kcal": 200
       }
      },
      {
-      "nazev": "Hovězí Stroganov, žampiony, okurky, dušená rýže",
+      "nazev": "Svíčková na smetaně, houskový knedlík, brusinky",
       "cena": 192,
       "vaha": "150g",
       "kategorie": "Menu",
@@ -42,19 +42,19 @@
        "ryba": false,
        "sladke": false,
        "vege": false,
-       "tezka": false,
-       "smetana": false
+       "tezka": true,
+       "smetana": true
       },
       "makra": {
-       "b": 37,
-       "s": 72,
-       "t": 26,
-       "kcal": 670
+       "b": 45,
+       "s": 90,
+       "t": 48,
+       "kcal": 970
       }
      },
      {
-      "nazev": "Kuřecí steak Caprese, rajčata, mozzarella, grenaille brambůrky, bazalková majonéza",
-      "cena": 194,
+      "nazev": "Caesar Wrap s kuřecím masem, pečené brambory",
+      "cena": 192,
       "vaha": "150g",
       "kategorie": "Heart dish",
       "f": {
@@ -65,18 +65,18 @@
        "sladke": false,
        "vege": false,
        "tezka": false,
-       "smetana": true
+       "smetana": false
       },
       "makra": {
-       "b": 47,
-       "s": 81,
-       "t": 61,
-       "kcal": 1060
+       "b": 44,
+       "s": 75,
+       "t": 49,
+       "kcal": 920
       }
      },
      {
-      "nazev": "Pečený hermelín s blumami a vlašskými ořechy, listový salát, opečená bageta",
-      "cena": 189,
+      "nazev": "Ravioli ricotta, špenát, šalvějové máslo, parmezán",
+      "cena": 186,
       "vaha": null,
       "kategorie": "Vegetariánské",
       "f": {
@@ -90,10 +90,10 @@
        "smetana": true
       },
       "makra": {
-       "b": 29,
-       "s": 46,
-       "t": 45,
-       "kcal": 710
+       "b": 9,
+       "s": 18,
+       "t": 20,
+       "kcal": 290
       }
      }
     ]
@@ -746,96 +746,6 @@
    "nazev": "Turnovská Pivnice Waltrovka",
    "url": "https://turnovskapivnice.cz/nase-podniky/waltrovka",
    "dny": {
-    "2026-12-30": [
-     {
-      "nazev": "Hovězí vývar se zeleninou a játrovou rýží",
-      "cena": 69,
-      "vaha": "0,3l",
-      "kategorie": "Polévka",
-      "f": {
-       "polevka": true,
-       "smazene": false,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 13,
-       "s": 20,
-       "t": 7,
-       "kcal": 200
-      }
-     },
-     {
-      "nazev": "Kuřecí plátek zapečený se šunkou a sýrem, smažené bramborové hranolky, kuřecí šťáva",
-      "cena": 185,
-      "vaha": "150g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": true,
-       "ryba": false,
-       "sladke": false,
-       "vege": false,
-       "tezka": true,
-       "smetana": true
-      },
-      "makra": {
-       "b": 55,
-       "s": 92,
-       "t": 62,
-       "kcal": 1150
-      }
-     },
-     {
-      "nazev": "Smažené žampiony, vařený brambor s máslem a petrželkou, tatarská omáčka",
-      "cena": 175,
-      "vaha": "180g",
-      "kategorie": "Hlavní jídlo",
-      "f": {
-       "polevka": false,
-       "smazene": true,
-       "maso": false,
-       "ryba": false,
-       "sladke": false,
-       "vege": true,
-       "tezka": false,
-       "smetana": true
-      },
-      "makra": {
-       "b": 9,
-       "s": 80,
-       "t": 65,
-       "kcal": 940
-      }
-     },
-     {
-      "nazev": "Ovocná panna-cotta",
-      "cena": 85,
-      "vaha": "100g",
-      "kategorie": "Dezert",
-      "f": {
-       "polevka": false,
-       "smazene": false,
-       "maso": false,
-       "ryba": false,
-       "sladke": true,
-       "vege": true,
-       "tezka": false,
-       "smetana": false
-      },
-      "makra": {
-       "b": 6,
-       "s": 55,
-       "t": 18,
-       "kcal": 410
-      }
-     }
-    ],
     "2026-12-31": [
      {
       "nazev": "Hovězí vývar se zeleninou a játrovou rýží",
