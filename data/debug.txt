@@ -1,50 +1,109 @@
 (prohlížeč selhal: Error; stránka ukazovala: '')
 
 ===== Khlasickej Green (https://johnson-johnson.portal.sodexo.cz/jidelni-listek-na-cely-tyden)
-Jídelní lístek na týden: 28.12.2026 - 3.1.2027
-Pondělí Úterý Středa Čtvrtek
-Polévka Bramborový krém s hříbky 53 Hot a sour s kuřecím masem
-a shitake
-53 Dršťková polévka 53 Hovězí vývar s masem, zeleninou
-a játrovými knedlíčky
+Jídelní lístek na týden: 4.1.2027 - 10.1.2027
+Pondělí Úterý Středa Čtvrtek Pátek
+Polévka Indická s kuřecím
+masem, kokosové mléko,
+červená čočka, vejce
+53 Drůbeží vývar s masem,
+zeleninou a kapáním
+53 Vietnamská rybí 53 Krůtí vývar s masem,
+zeleninou a nudlemi
+53 Boršč, zakysaná smetana 53
+Polévka Celerový krém s čedarem 53 Zelná s klobásou
+a houbami
+53 Mrkvový krém s červenou
+kari pastou a kokosovým
+mlékem
+53 Krémová s hlívou
+ústřičnou
 53
-Menu 1 Penne Arrabiata s kuřecím
-masem, sýr Grana Padano
-186 150g Kančí výpečky, červené
-zelí, bramborový knedlík
-192 150g Hovězí Stroganov,
-žampiony, okurky, dušená rýže
-192 150g Svíčková na smetaně,
-houskový knedlík, brusinky
+Menu 1 150g Kuřecí maso na
+paprice, dušená rýže /
+těstoviny
+186 Krémové bramborové
+gnocchi s lanýžovou
+pastou a listovým
+špenátem, konfitovaná
+hovězí roštěná
+205 Srbské rizoto, strouhaný
+sýr, kyselá okurka
+184 150g Švédské masové
+kuličky, hrášek, brusinky,
+bramborová kaše
+189 Těstoviny strozzapretti se
+sýrovou omáčkou,
+grilovanou vepřovou
+panenkou a hráškem,
+rukola
 192
-Heart dish 150g Vepřové Kung Pao, paprika,
-pórek, cibule, arašídy, chilli,
-jasmínová rýže
-192 150g Řecký Bowl s grilovaným
-kuřecím masem, pečené
-brambory s oregánem, rajčata,
-okurky, olivy, sýr feta
-194 150g Kuřecí steak Caprese,
-rajčata, mozzarella, grenaille
-brambůrky, bazalková majonéza
-194 150g Caesar Wrap s kuřecím
-masem, pečené brambory
+Menu 2 Thajské Pad Kra Pao,
+vepřové maso, vejce,
+bazalka, jasmínová rýže
+186 180g Kuřecí gyros, pita
+chleba, čerstvá zelenina,
+tzatziky
+196 180g Grilovaný vepřový
+kotlet, zelené fazolky se
+slaninou, pečené
+brambory, rukola, ranch
+dresink
+189 350g Pečená hovězí
+žebra BBQ, coleslaw
+salátek, pečené
+brambory
+235 150g Hovězí maso na
+pepři, dušená rýže
 192
+Heart dish 150g Krevetový Taco
+Bowl, dušená rýže,
+kukuřice, fazole, okurky,
+rajčata, ředkvičky,
+chipotle omáčka
+215 150g Grilované kachní
+prso, vinná omáčka,
+pomerančové coulis,
+zelené fazolky,
+bramborové krokety
+209 150g Kuřecí Yakitori špíz,
+med, citron, sojová
+omáčka, černý pepř,
+grilovaný kukuřičný klas,
+pečené půlky brambor
+194 150g Kuřecí Satay Curry,
+arašídové máslo,
+kokosové mléko,
+citronová tráva,
+jasmínová rýže, koriandr
+194 Japonský Ramen
+s kuřecím masem,
+pšeničné nudle, vejce,
+shitake, řasa nori, jarní
+cibulka
+194
 Vegetarian
 meal
-Mexická Veggie Chimichanga,
-mozzarella, fazole, kukuřice,
-paprika, rajčatová salsa, chipotle
-majonéza, avokádo
-189 Sweet a sour Tofu sezam,
-paprika, mrkev, kešu ořechy,
-jasmínová rýže
-186 Pečený hermelín s blumami
-a vlašskými ořechy, listový salát,
-opečená bageta
-189 Ravioli ricotta, špenát, šalvějové
-máslo, parmezán
-186
+Řecký pečený lilek,
+rajčatová omáčka,
+grilované půlky brambor,
+cizrna popcorn
+186 Chilli Sin Carne, červená
+čočka, dušená rýže,
+čedar, nachos chips,
+zakysaná smetana
+184 Špagety pomodoro,
+bazalka, sýr burrata,
+pečené olivy Taggiasca
+186 Čočka na kyselo, sázené
+vejce, cibulka, kyselá
+okurka
+182 Avokádový toast,
+grilovaný halloumi,
+pošírované vejce, cherry
+rajčátka, listy salátu,
+dýňová semínka
+192
 * Ceny jsou uvedeny v Kč
 
 ===== Khlasickej Green – další zdroj (https://johnson-johnson.portal.sodexo.cz/)
@@ -55,19 +114,9 @@ CZ
 EN
 Naším posláním je neustále zlepšovat kvalitu každodenního života našich zákazníků. Proto pro Vás připravujeme jídlo, na kterém si nejen pochutnáte, ale které Vám zároveň dodá energii potřebnou pro Váš lepší den.
 Jídelní lístek
-Dnešní nabídka jídelního lístku: Čtvrtek 31. 12. 2026
+Dnešní nabídka jídelního lístku: Pátek 1. 1. 2027
 Jídelní lístek na další dny zde
-Cena porce | Alergeny
-Polévka
-Hovězí vývar s masem, zeleninou a játrovými knedlíčky | 53 Kč
-Menu 1
-150g
-Svíčková na smetaně, houskový knedlík, brusinky | 192 Kč
-Heart dish
-150g
-Caesar Wrap s kuřecím masem, pečené brambory | 192 Kč
-Vegetarian meal
-Ravioli ricotta, špenát, šalvějové máslo, parmezán | 186 Kč
+Dnešní nabídka jídelního lístku není dostupná.
 Alergeny:
 Alergenní a nesnášenlivé látky dle nařízení EU č. 1169 / 2011
 Kontakty a provozní doba
@@ -319,24 +368,6 @@ Denní menu
 Speciální nabídka
 Jídelní lístek
 Nápojový lístek
-Čtvrtek 31. 12. 2026
-Thursday
-31. 12. 2026
-Donnerstag
-31. 12. 2026
-Czwartek
-31. 12. 2026
-Polévka Soup Suppe Zupa
-0,3l Hovězí vývar se zeleninou a játrovou rýží
-Beef broth with vegetables and liver dumplings | 69 Kč
-Hlavní jídlo Main meal Hauptmahlzeit Danie główne
-180g Smažený vepřový řízek z krkovice, máslová bramborová kaše, citron
-Fried pork collar schnitzel, buttery mashed potatoes, lemon | 185 Kč
-150g Kuřecí steak s rajčaty zapečený mozzarelou, šťouchané brambory, bazalková omáčka
-Chicken steak with tomatoes baked with mozzarella, mashed potatoes and basil sauce | 185 Kč
-Dezert Dessert Nachtisch Deser
-100g Ovocná panna-cotta
-Fruit Panna Cotta | 85 Kč
 Pátek 1. 1. 2027
 Friday
 1. 1. 2027
@@ -677,3 +708,8 @@ Počet míst vnitřních prostor : 150
 Počet míst zahrádek : 150
 Rezervace míst na zahrádce nepřijímáme!
 Poptávkový formulář
+Odběr novinek
+Cookies
+Ochrana osobních údajů
+created by UVM
+Login
